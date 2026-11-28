@@ -1,0 +1,2899 @@
+{
+ "players": [
+  {
+   "slug": "athena-sophia-abbu",
+   "name": "Athena Sophia Abbu",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "11",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ABBU-CAP-AFCPS.png"
+  },
+  {
+   "slug": "pierre-abellana",
+   "name": "Pierre Abellana",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ABELLANA-FFF-AFCPS.png"
+  },
+  {
+   "slug": "judith-abil",
+   "name": "Judith Abil",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "10",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Abil-AKA-AFCPS.png"
+  },
+  {
+   "slug": "klarisa-abriam",
+   "name": "Klarisa Abriam",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "15",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Abriam-chd.png"
+  },
+  {
+   "slug": "jacqueline-acu-a",
+   "name": "Jacqueline Acuña",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "11",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ACUNA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "kristine-claire-adante",
+   "name": "Kristine Claire Adante",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ADANTE-KC.png"
+  },
+  {
+   "slug": "ma-shaya-adorador",
+   "name": "Ma. Shaya Adorador",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "23",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ADORADOR-CAP-AFCPS.png"
+  },
+  {
+   "slug": "christine-agno",
+   "name": "Christine Agno",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/AGNO-UAA.png"
+  },
+  {
+   "slug": "rongomaipapa-amy-ahomiro",
+   "name": "Rongomaipapa Amy Ahomiro",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "16",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_16_Ahomiro,_R.png"
+  },
+  {
+   "slug": "marionne-angelique-alba",
+   "name": "Marionne Angelique Alba",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Alba-AKA-AFCPS.png"
+  },
+  {
+   "slug": "angelica-alcantara",
+   "name": "Angelica Alcantara",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "16",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ALCANTARA-HSH-OT.png"
+  },
+  {
+   "slug": "marianne-alo-a",
+   "name": "Marianne Aloña",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/3-ALONA.png"
+  },
+  {
+   "slug": "maria-shola-may-luna-alvarez",
+   "name": "Maria Shola May Luna Alvarez",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ALVAREZ-GTH-AFCPS.png"
+  },
+  {
+   "slug": "mailey-amante",
+   "name": "Mailey Amante",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/AMANTE-MALIEY.png"
+  },
+  {
+   "slug": "celia-cindy-amutan",
+   "name": "Celia Cindy Amutan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHD_12_Amutan,_C.png"
+  },
+  {
+   "slug": "sharya-nicole-ancheta",
+   "name": "Sharya Nicole Ancheta",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "25",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Ancheta-AKA-AFCPS.png"
+  },
+  {
+   "slug": "julia-angeles",
+   "name": "Julia Angeles",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "6",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/ANGELES-GTH-AFCPS.png"
+  },
+  {
+   "slug": "arianna-may-angustia",
+   "name": "Arianna May Angustia",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF_8_Angustia,_A.png"
+  },
+  {
+   "slug": "corrine-allyson-apostol",
+   "name": "Corrine Allyson Apostol",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/apostol.png"
+  },
+  {
+   "slug": "kathleen-faith-arado",
+   "name": "Kathleen Faith Arado",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "8",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/ARADO-HSH-OT.png"
+  },
+  {
+   "slug": "angeli-pauline-araneta",
+   "name": "Angeli Pauline Araneta",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Araneta-chd.png"
+  },
+  {
+   "slug": "fianne-istle-ariola",
+   "name": "Fianne Istle Ariola",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ARIOLA-HSH-OT.png"
+  },
+  {
+   "slug": "lalaine-arizapa",
+   "name": "Lalaine Arizapa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Arizapa-DRAFT.png"
+  },
+  {
+   "slug": "regine-anne-a-arocha---taneo",
+   "name": "Regine Anne A. Arocha - Taneo",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "21",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/AROCHA-CMF-AFCPS.png"
+  },
+  {
+   "slug": "chinnie-pia-arroyo",
+   "name": "Chinnie Pia Arroyo",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "10",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ARROYO-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "jean-asis",
+   "name": "Jean Asis",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/J.ASIS-GTH-AFCPS.png"
+  },
+  {
+   "slug": "ann-roselle-asis",
+   "name": "Ann Roselle Asis",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/A.ASIS-GTH-AFCPS.png"
+  },
+  {
+   "slug": "jaila-marie-d-atienza",
+   "name": "Jaila Marie D. Atienza",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "15",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ATIENZA-CMF-AFCPS.png"
+  },
+  {
+   "slug": "kyla-llana-atienza",
+   "name": "Kyla Llana Atienza",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "11",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/ATIENZA-CCS-AFCPS.png"
+  },
+  {
+   "slug": "kayce-balingit",
+   "name": "Kayce Balingit",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/4-BALINGIT.png"
+  },
+  {
+   "slug": "roselle-baliton",
+   "name": "Roselle Baliton",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "12",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/BALITON-GTH-AFCPS.png"
+  },
+  {
+   "slug": "maricar-baloaloa",
+   "name": "Maricar Baloaloa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_18_Baloaloa,_M.png"
+  },
+  {
+   "slug": "mary-jean-balse-pabayo",
+   "name": "Mary Jean Balse-Pabayo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BALSE-PABAYO-UAA.png"
+  },
+  {
+   "slug": "baby-love-barbon",
+   "name": "Baby Love Barbon",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "7",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/BARBON-GTH-AFCPS.png"
+  },
+  {
+   "slug": "mary-joy-baron",
+   "name": "Mary Joy Baron",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BARON-HSH-OT.png"
+  },
+  {
+   "slug": "chenae-basarte",
+   "name": "Chenae Basarte",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "2",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BASARTE-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "javen-basas",
+   "name": "Javen Basas",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/womensplaceholder.png"
+  },
+  {
+   "slug": "khreiszantha-gayle-batara",
+   "name": "Khreiszantha Gayle Batara",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "36",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/36-BATARA.png"
+  },
+  {
+   "slug": "michelle-joyce-baterina",
+   "name": "Michelle Joyce Baterina",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/22-BATERINA.png"
+  },
+  {
+   "slug": "nerissa-bautista",
+   "name": "Nerissa Bautista",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/bautista.png"
+  },
+  {
+   "slug": "angelica-bautista",
+   "name": "Angelica Bautista",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/BAUTISTA-LYKA.png"
+  },
+  {
+   "slug": "winnie-beda-a",
+   "name": "Winnie Bedaña",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "4",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BEDANA-HSH-OT.png"
+  },
+  {
+   "slug": "kiesha-dazzie-bedonia",
+   "name": "Kiesha Dazzie Bedonia",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/BEDONIA-HSH-OT.png"
+  },
+  {
+   "slug": "charleen-abigaile-behag",
+   "name": "Charleen Abigaile Behag",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/behag-f2-2023.png"
+  },
+  {
+   "slug": "mhicaela-belen",
+   "name": "Mhicaela Belen",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/BELEN-CAP-AFCPS.png"
+  },
+  {
+   "slug": "princess-bello",
+   "name": "Princess Bello",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/bello-army.png"
+  },
+  {
+   "slug": "laizah-ann-bendong",
+   "name": "Laizah Ann Bendong",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BPL_14_Bendong,_L.png"
+  },
+  {
+   "slug": "jewelle-bermillo",
+   "name": "Jewelle Bermillo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "2",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Bermillo-DRAFT.png"
+  },
+  {
+   "slug": "lorie-lyn-bernardo",
+   "name": "Lorie Lyn Bernardo",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "9",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/BERNARDO-CCS-AFCPS.png"
+  },
+  {
+   "slug": "katherine-adrielle-bersola",
+   "name": "Katherine Adrielle Bersola",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/womensplaceholder.png"
+  },
+  {
+   "slug": "mary-grace-berte",
+   "name": "Mary Grace Berte",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Berte-gerflor.png"
+  },
+  {
+   "slug": "alyssa-bertolano",
+   "name": "Alyssa Bertolano",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/BERTOLANO-GTH-AFCPS.png"
+  },
+  {
+   "slug": "alina-royce-r-bicar",
+   "name": "Alina Royce R. Bicar",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "9",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BICAR-CMF-AFCPS.png"
+  },
+  {
+   "slug": "eika-bucog",
+   "name": "Eika Bucog",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/BUCOG-EIKA.png"
+  },
+  {
+   "slug": "gregchelle-grace-cabadin",
+   "name": "Gregchelle Grace Cabadin",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "2",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/2-CABADIN.png"
+  },
+  {
+   "slug": "alexine-danielle-cabanos",
+   "name": "Alexine Danielle Cabanos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/FTL-6-CABANOS.png"
+  },
+  {
+   "slug": "joyme-cagande",
+   "name": "Joyme Cagande",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "18",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Cagande-AKA-AFCPS.png"
+  },
+  {
+   "slug": "rose-mary-cailing",
+   "name": "Rose Mary Cailing",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CAILING-ftl.png"
+  },
+  {
+   "slug": "kamille-cal",
+   "name": "Kamille Cal",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "3",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CAL-FFF-AFCPS.png"
+  },
+  {
+   "slug": "reinali-calisin",
+   "name": "Reinali Calisin",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CALISIN-RENUALI.png"
+  },
+  {
+   "slug": "pauline-maurice-cardiente",
+   "name": "Pauline Maurice Cardiente",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHD_6_Cardiente,_P.png"
+  },
+  {
+   "slug": "ennajie-cari-o",
+   "name": "Ennajie Cariño",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAURE-NXL-AFCPS.png"
+  },
+  {
+   "slug": "diana-mae-carlos",
+   "name": "Diana Mae Carlos",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "18",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/CARLOS-CCS-AFCPS.png"
+  },
+  {
+   "slug": "shane-carmona",
+   "name": "Shane Carmona",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CARMONA-SHANE.png"
+  },
+  {
+   "slug": "danya-jane-casi-o",
+   "name": "Danya Jane Casiño",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "11",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Casino-DRAFT.png"
+  },
+  {
+   "slug": "julienne-rose-castro",
+   "name": "Julienne Rose Castro",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "34",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/34-CASTRO.png"
+  },
+  {
+   "slug": "clydel-mae-catarig",
+   "name": "Clydel Mae Catarig",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/catarig.png"
+  },
+  {
+   "slug": "dawn-nicole-catindig",
+   "name": "Dawn Nicole Catindig",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CATINDIG-CMF-AFCPS.png"
+  },
+  {
+   "slug": "fille-saint-merced-cayetano",
+   "name": "Fille Saint Merced Cayetano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Cayetano-ccs.png"
+  },
+  {
+   "slug": "maria-angelica-cayuna",
+   "name": "Maria Angelica Cayuna",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "22",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CAYUNA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "fiola-ceballos",
+   "name": "Fiola Ceballos",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CEBALLOS-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "ma-dannica-celis",
+   "name": "Ma. Dannica Celis",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "15",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/CELIS-CCS-AFCPS.png"
+  },
+  {
+   "slug": "khy-cepada",
+   "name": "Khy Cepada",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "1",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CEPADA-CAP-AFCPS.png"
+  },
+  {
+   "slug": "zairyll-sky-chavez",
+   "name": "Zairyll Sky Chavez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "11",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/chavez-army.png"
+  },
+  {
+   "slug": "desiree-wynea-t-cheng",
+   "name": "Desiree Wynea T. Cheng",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "2",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHENG-CMF-AFCPS.png"
+  },
+  {
+   "slug": "djanel-welch-cheng",
+   "name": "Djanel Welch Cheng",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "2",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHENG-NXL-AFCPS.png"
+  },
+  {
+   "slug": "lhara-maye-clavano",
+   "name": "Lhara Maye Clavano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "13",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Clavano-Gerflor.png"
+  },
+  {
+   "slug": "vhima-condada",
+   "name": "Vhima Condada",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Condada-gerflor.png"
+  },
+  {
+   "slug": "julia-cyrille-coronel",
+   "name": "Julia Cyrille Coronel",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "15",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CORONEL-CAP-AFCPS.png"
+  },
+  {
+   "slug": "chlodia-eiriel-ysabella-cortez",
+   "name": "Chlodia Eiriel Ysabella Cortez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/FTL-14-CORTEZ.png"
+  },
+  {
+   "slug": "divine-grace-cortez",
+   "name": "Divine Grace Cortez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CORTEZ-DIVINE.png"
+  },
+  {
+   "slug": "leila-jane-cruz",
+   "name": "Leila Jane Cruz",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "22",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/CRUZ-HSH-AFCPS.png"
+  },
+  {
+   "slug": "rizza-cruz",
+   "name": "Rizza Cruz",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "9",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/CRUZ-FFF-AFCPS.png"
+  },
+  {
+   "slug": "cienne-mary-arielle-cruz",
+   "name": "Cienne Mary Arielle Cruz",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CRUZ-PGA.png"
+  },
+  {
+   "slug": "cherry-mae-cuenca",
+   "name": "Cherry Mae Cuenca",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CUENCA-CHERRY.png"
+  },
+  {
+   "slug": "zonxi-jane-dahab",
+   "name": "Zonxi Jane Dahab",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/DAHAB-ZONXI.png"
+  },
+  {
+   "slug": "mary-rhose-dapol",
+   "name": "Mary Rhose Dapol",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "1",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Dapol-AKA-AFCPS.png"
+  },
+  {
+   "slug": "rachel-anne-daquis",
+   "name": "Rachel Anne Daquis",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DAQUIS-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "savannah-dawn-davison",
+   "name": "Savannah Dawn Davison",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DAVISON-HSH-OT.png"
+  },
+  {
+   "slug": "sandra-beatrice-dayao",
+   "name": "Sandra Beatrice Dayao",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Dayao-DRAFT.png"
+  },
+  {
+   "slug": "julia-melissa-de-guzman",
+   "name": "Julia Melissa De Guzman",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-GUZMAN-CCS-AFCPS.png"
+  },
+  {
+   "slug": "lyann-marie-loise-de-guzman",
+   "name": "Lyann Marie Loise De Guzman",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "16",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-GUZMAN-NXL-AFCPS.png"
+  },
+  {
+   "slug": "jorella-marie-de-jesus",
+   "name": "Jorella Marie De Jesus",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "8",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-JESUS-CCS-AFCPS.png"
+  },
+  {
+   "slug": "isabel-beatriz-de-leon",
+   "name": "Isabel Beatriz De Leon",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-LEON-CCS-OT.png"
+  },
+  {
+   "slug": "jessey-laine-de-leon",
+   "name": "Jessey Laine De Leon",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "18",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-LEON-HSH-OT.png"
+  },
+  {
+   "slug": "rubie-de-leon",
+   "name": "Rubie De Leon",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_12_deLeon,_R.png"
+  },
+  {
+   "slug": "bay-anne-sophea-de-leon",
+   "name": "Bay Anne Sophea De Leon",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/De-Leon-DRAFT.png"
+  },
+  {
+   "slug": "jeannie-de-los-reyes",
+   "name": "Jeannie De Los Reyes",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-LOS-REYES-UAA.png"
+  },
+  {
+   "slug": "dana-gabrielle-del-rosario",
+   "name": "Dana Gabrielle Del Rosario",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/capital-delrosario.png"
+  },
+  {
+   "slug": "jolina-dela-cruz",
+   "name": "Jolina Dela Cruz",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "18",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DELA-CRUZ-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "lyca-ve-dela-pe-a",
+   "name": "Lyca Ve Dela Peña",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/10-DELA_PENA.png"
+  },
+  {
+   "slug": "erika-jin-deloria",
+   "name": "Erika Jin Deloria",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DELORIA-GTH-AFCPS.png"
+  },
+  {
+   "slug": "dhannylaine-mae-demonta-o",
+   "name": "Dhannylaine Mae Demontaño",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_7_DEMONTAÑO,_D.png"
+  },
+  {
+   "slug": "kirsty-destajo",
+   "name": "Kirsty Destajo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "29",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/29-DESTAJO.png"
+  },
+  {
+   "slug": "carmina-digal",
+   "name": "Carmina Digal",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Digal.png"
+  },
+  {
+   "slug": "von-aleina-dimaculangan",
+   "name": "Von Aleina Dimaculangan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/DIMACULANGAN-VON.png"
+  },
+  {
+   "slug": "charmina-di-o",
+   "name": "Charmina Diño",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Dino-DRAFT.png"
+  },
+  {
+   "slug": "kristine-joy-dionisio",
+   "name": "Kristine Joy Dionisio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "43",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/43-DIONISIO.png"
+  },
+  {
+   "slug": "johna-denise-dolorito",
+   "name": "Johna Denise Dolorito",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "33",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/33-DOLORITO.png"
+  },
+  {
+   "slug": "celine-elaiza-domingo",
+   "name": "Celine Elaiza Domingo",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "13",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Domingo-AKA-AFCPS.png"
+  },
+  {
+   "slug": "roselyn-doria-aquino",
+   "name": "Roselyn Doria-Aquino",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "2",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/AQUINO-FFF-AFCPS.png"
+  },
+  {
+   "slug": "roma-mae-doromal",
+   "name": "Roma Mae Doromal",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "19",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/DOROMAL-CAP-AFCPS.png"
+  },
+  {
+   "slug": "ria-beatriz-glenell-duremdes",
+   "name": "Ria Beatriz Glenell Duremdes",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "24",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/DUREmDEZ-FFF-AFCPS.png"
+  },
+  {
+   "slug": "dancel-jan-elizabeth-dusaran",
+   "name": "Dancel Jan Elizabeth Dusaran",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF_12_Dusaran,_D.png"
+  },
+  {
+   "slug": "kim-kianna-dy",
+   "name": "Kim Kianna Dy",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "11",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/DY-HSH-OT.png"
+  },
+  {
+   "slug": "lycha-ebon",
+   "name": "Lycha Ebon",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "23",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/EBON-GTH-AFCPS.png"
+  },
+  {
+   "slug": "necole-ebuen",
+   "name": "Necole Ebuen",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/ABM_12_Ebuen,_N.png"
+  },
+  {
+   "slug": "mary-christine-ecalla",
+   "name": "Mary Christine Ecalla",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "30",
+   "position": "OPS",
+   "photo": "https://dashboard.pvl.ph/assets/players/30-ECALLA.png"
+  },
+  {
+   "slug": "jewel-hannah-ysabelle-encarnacion",
+   "name": "Jewel Hannah Ysabelle Encarnacion",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "22",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ENCARNACION-CMF-AFCPS.png"
+  },
+  {
+   "slug": "rica-jane-enclona",
+   "name": "Rica Jane Enclona",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/PGZ_10_Enclona,_R.png"
+  },
+  {
+   "slug": "alyssa-eroa",
+   "name": "Alyssa Eroa",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "16",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/EROA-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "satrriani-espiritu",
+   "name": "Satrriani Espiritu",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "2",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Espiritu-gerflor.png"
+  },
+  {
+   "slug": "kim-alison-estenzo",
+   "name": "Kim Alison Estenzo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/estenzo.png"
+  },
+  {
+   "slug": "wielyn-estoque",
+   "name": "Wielyn Estoque",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ESTOQUE-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "jackielyn-estoquia",
+   "name": "Jackielyn Estoquia",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "9",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_9_Estoquia,_J.png"
+  },
+  {
+   "slug": "ma-arielle-estra-ero",
+   "name": "Ma. Arielle Estrañero",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Estranero-chd.png"
+  },
+  {
+   "slug": "lalaine-cj-evangelista",
+   "name": "Lalaine CJ Evangelista",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "40",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Evangelista-DRAFT.png"
+  },
+  {
+   "slug": "kim-fajardo",
+   "name": "Kim Fajardo",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "9",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/FAJARDO-HSH-OT.png"
+  },
+  {
+   "slug": "jovelyn-fernandez",
+   "name": "Jovelyn Fernandez",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "19",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/FERNANDEZ-NXL-AFCPS.png"
+  },
+  {
+   "slug": "bernadette-flora",
+   "name": "Bernadette Flora",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Flora-2023.png"
+  },
+  {
+   "slug": "jhan-pauline-fortuno",
+   "name": "Jhan Pauline Fortuno",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/FORTUNO-JHAN.png"
+  },
+  {
+   "slug": "jade-elizabeth-fuentes",
+   "name": "Jade Elizabeth Fuentes",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "16",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/16-FUENTES.png"
+  },
+  {
+   "slug": "takako-fujimoto",
+   "name": "Takako Fujimoto",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "27",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/27-FUJIMOTO.png"
+  },
+  {
+   "slug": "mariella-gabarda",
+   "name": "Mariella Gabarda",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/GABARDA-PGA.png"
+  },
+  {
+   "slug": "victonara-galang",
+   "name": "Victonara Galang",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GALANG-FFF-AFCPS.png"
+  },
+  {
+   "slug": "jessica-margarett-galanza",
+   "name": "Jessica Margarett Galanza",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "23",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GALANZA-CCS-AFCPS.png"
+  },
+  {
+   "slug": "kecelyn-galdones",
+   "name": "Kecelyn Galdones",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "12",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/GALDONES-CAP-AFCPS.png"
+  },
+  {
+   "slug": "angel-menadel-galinato",
+   "name": "Angel Menadel Galinato",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "32",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/32-GALINATO.png"
+  },
+  {
+   "slug": "michelle-gamit",
+   "name": "Michelle Gamit",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/GAMIT-CCS-AFCPS.png"
+  },
+  {
+   "slug": "vanessa-gandler",
+   "name": "Vanessa Gandler",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "5",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GANDLER-CAP-AFCPS.png"
+  },
+  {
+   "slug": "pauline-marie-monique-gaston",
+   "name": "Pauline Marie Monique Gaston",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "9",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/GASTON-CAP-AFCPS.png"
+  },
+  {
+   "slug": "jenny-gaviola",
+   "name": "Jenny Gaviola",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "17",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Gaviola-gerflor.png"
+  },
+  {
+   "slug": "jum-marie-grace-gayo",
+   "name": "Jum Marie Grace Gayo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/7-GAYO.png"
+  },
+  {
+   "slug": "danika-yolanda-gendrauli",
+   "name": "Danika Yolanda Gendrauli",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Gendrauli-gerflor.png"
+  },
+  {
+   "slug": "fatima-bia-general",
+   "name": "Fatima Bia General",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/GENERAL-FFF-AFCPS.png"
+  },
+  {
+   "slug": "jade-gentapa",
+   "name": "Jade Gentapa",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "25",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GENTAPA-GTH-AFCPS.png"
+  },
+  {
+   "slug": "kassandra-miren-gequillana",
+   "name": "Kassandra Miren Gequillana",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF_18_Equillana,_K.png"
+  },
+  {
+   "slug": "angeline-marie-gervacio",
+   "name": "Angeline Marie Gervacio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Gervacio.png"
+  },
+  {
+   "slug": "fiona-naomi-getigan",
+   "name": "Fiona Naomi Getigan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/getigan.png"
+  },
+  {
+   "slug": "mycah-go",
+   "name": "Mycah Go",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/GO-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "abilaine-ann-goc",
+   "name": "Abilaine Ann Goc",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Goc-DRAFT.png"
+  },
+  {
+   "slug": "jovelyn-gonzaga",
+   "name": "Jovelyn Gonzaga",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/GONZAGA-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "jan-miles-gregorio",
+   "name": "Jan Miles Gregorio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/GREGORIO-MILES.png"
+  },
+  {
+   "slug": "necelle-mae-gual",
+   "name": "Necelle Mae Gual",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CTC_12_Gual,_NM.png"
+  },
+  {
+   "slug": "xyza-gula",
+   "name": "Xyza Gula",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GULA-AKA-AFCPSS.png"
+  },
+  {
+   "slug": "michele-theresa-gumabao",
+   "name": "Michele Theresa Gumabao",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "7",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/GUMABAO-CCS-AFCPS.png"
+  },
+  {
+   "slug": "jem-nicole-gutierrez",
+   "name": "Jem Nicole Gutierrez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GUTIERREZ-UAA.png"
+  },
+  {
+   "slug": "irah-anika-jaboneta",
+   "name": "Irah Anika Jaboneta",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "6",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/JABONETA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "mary-angela-jackson",
+   "name": "Mary Angela Jackson",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "22",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/JACKSON-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "jimy-jean-jamili",
+   "name": "Jimy Jean Jamili",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "20",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/JAMILI-CCS-AFCPS.png"
+  },
+  {
+   "slug": "andrea-nieve-jardio",
+   "name": "Andrea Nieve Jardio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Jardio-DRAFT.png"
+  },
+  {
+   "slug": "karyla-rafaela-jasareno",
+   "name": "Karyla Rafaela Jasareno",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/JASARENO-KARYLA.png"
+  },
+  {
+   "slug": "ylizyeth-justine-jazareno",
+   "name": "Ylizyeth Justine Jazareno",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "4",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/Jazareno-AKA-AFCPS.png"
+  },
+  {
+   "slug": "ysabel-jamie-jimenez",
+   "name": "Ysabel Jamie Jimenez",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "21",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/JIMENEZ-CAP-AFCPS.png"
+  },
+  {
+   "slug": "rachel-victoria-jorvina",
+   "name": "Rachel Victoria Jorvina",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "3",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/JORVINA-CAP-AFCPS.png"
+  },
+  {
+   "slug": "bien-elaine-juanillo",
+   "name": "Bien Elaine Juanillo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "25",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Juanillo-gerflor.png"
+  },
+  {
+   "slug": "ayesha-tara-g-juegos",
+   "name": "Ayesha Tara G. Juegos",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "11",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/JUEGOS-CMF-AFCPS.png"
+  },
+  {
+   "slug": "shiela-mae-kiseo",
+   "name": "Shiela Mae Kiseo",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "2",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/KISEO-HSH-OT.png"
+  },
+  {
+   "slug": "ivy-keith-lacsina",
+   "name": "Ivy Keith Lacsina",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "16",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Lacsina-AKA-AFCPS.png"
+  },
+  {
+   "slug": "ma-rochelle-lalongisip",
+   "name": "Ma. Rochelle Lalongisip",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "21",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/LALONGISIP-CCS-AFCPS.png"
+  },
+  {
+   "slug": "camilla-victoria-lamina",
+   "name": "Camilla Victoria Lamina",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "13",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAMINA-GTH-AFCPS.png"
+  },
+  {
+   "slug": "maicah-larroza",
+   "name": "Maicah Larroza",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "10",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/LARROZA-FFF-AFCPS.png"
+  },
+  {
+   "slug": "pamela-tricia-lastimosa",
+   "name": "Pamela Tricia Lastimosa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_6_Lastimosa,_P.png"
+  },
+  {
+   "slug": "ejiya-c-laure",
+   "name": "Ejiya C. Laure",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "8",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAURE-CMF-AFCPS.png"
+  },
+  {
+   "slug": "jerry-lyn-laurente",
+   "name": "Jerry Lyn Laurente",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAURENTE-JERRLYN.png"
+  },
+  {
+   "slug": "jamie-isabelle-lavitoria",
+   "name": "Jamie Isabelle Lavitoria",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BLP_10_Lavitoria,_JI.png"
+  },
+  {
+   "slug": "maristela-genn-layug",
+   "name": "Maristela Genn Layug",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Layug-chd.png"
+  },
+  {
+   "slug": "dennise-michelle-lazaro-revilla",
+   "name": "Dennise Michelle Lazaro-Revilla",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "13",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/REVILLA-CCS-OT.png"
+  },
+  {
+   "slug": "angelique-ledesma",
+   "name": "Angelique Ledesma",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/LEDESMA-ANGELIQUE.png"
+  },
+  {
+   "slug": "julea-dawn-lopena",
+   "name": "Julea Dawn Lopena",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/LOPENA-JULEA-DAWN.png"
+  },
+  {
+   "slug": "ma-light-jericha-lopez",
+   "name": "Ma. Light Jericha Lopez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "31",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/31-LOPEZ.png"
+  },
+  {
+   "slug": "lian-maxine-eunice-macasiray",
+   "name": "Lian Maxine Eunice Macasiray",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Macasiray-DRAFT.png"
+  },
+  {
+   "slug": "krich-aeshelouz-macaslang",
+   "name": "Krich Aeshelouz Macaslang",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "7",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MACASLANG-NXL-AFCPS.png"
+  },
+  {
+   "slug": "madeleine-yrenea-a-madayag",
+   "name": "Madeleine Yrenea A. Madayag",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "7",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MADAYAG-CMF-AFCPS.png"
+  },
+  {
+   "slug": "princess-ezra-madrigal",
+   "name": "Princess Ezra Madrigal",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "8",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MADRIGAL-CAP-AFCPS.png"
+  },
+  {
+   "slug": "mikaela-alexa-magsombol",
+   "name": "Mikaela Alexa Magsombol",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/20-MAGSOMBOL.png"
+  },
+  {
+   "slug": "alleiah-jan-malaluan",
+   "name": "Alleiah Jan Malaluan",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "5",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MALALUAN-HSH-OT.png"
+  },
+  {
+   "slug": "aleona-denise-s-manabat",
+   "name": "Aleona Denise S. Manabat",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "6",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/MANABAT-CMF-AFCPS.png"
+  },
+  {
+   "slug": "ma-regina-agatha-mangulabnan",
+   "name": "Ma. Regina Agatha Mangulabnan",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "24",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/MANGULABNAN-GTH-AFCPS.png"
+  },
+  {
+   "slug": "kimberly-grace-manzano",
+   "name": "Kimberly Grace Manzano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Manzano-gerflor.png"
+  },
+  {
+   "slug": "janel-maraguinot",
+   "name": "Janel Maraguinot",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "6",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/MARAGUINOT-CAP-AFCPS.png"
+  },
+  {
+   "slug": "christina-marasigan",
+   "name": "Christina Marasigan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "42",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/42-MARASIGAN.png"
+  },
+  {
+   "slug": "aliah-marce",
+   "name": "Aliah Marce",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MARCE-ALIAH.png"
+  },
+  {
+   "slug": "robbie-mae-matawaran",
+   "name": "Robbie Mae Matawaran",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "42",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Matawaran_-Draft.png"
+  },
+  {
+   "slug": "daisy-melendres",
+   "name": "Daisy Melendres",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "43",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Melendres-DRAFT.png"
+  },
+  {
+   "slug": "mary-anne-b-mendrez",
+   "name": "Mary Anne B. Mendrez",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MENDREZ-CMF-AFCPS.png"
+  },
+  {
+   "slug": "marivic-velaine-meneses",
+   "name": "Marivic Velaine Meneses",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "18",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MENESES-FFF-AFCPS.png"
+  },
+  {
+   "slug": "alexis-ciarra-miner",
+   "name": "Alexis Ciarra Miner",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "15",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/MINER-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "maria-lina-isabel-m-molde",
+   "name": "Maria Lina Isabel M. Molde",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "1",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MOLDE-CMF-AFCPS.png"
+  },
+  {
+   "slug": "frances-xinia-molina",
+   "name": "Frances Xinia Molina",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "7",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MOLINA-FFF-AFCPS.png"
+  },
+  {
+   "slug": "julianne-monares",
+   "name": "Julianne Monares",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "20",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/MONARES-AKA-AFCPS.png"
+  },
+  {
+   "slug": "joan-marie-monares",
+   "name": "Joan Marie Monares",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MONARES-HSH-OT.png"
+  },
+  {
+   "slug": "cloanne-sophia-mondo-edo",
+   "name": "Cloanne Sophia Mondoñedo",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "21",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/MONDONEDO-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "ranya-musa",
+   "name": "Ranya Musa",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "15",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MUSA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "jasmine-nabor",
+   "name": "Jasmine Nabor",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "2",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/NABOR-CAP-AFCPS.png"
+  },
+  {
+   "slug": "erin-feliz-navarro",
+   "name": "Erin Feliz Navarro",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "37",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/37-NAVARRO.png"
+  },
+  {
+   "slug": "kyle-angela-negrito",
+   "name": "Kyle Angela Negrito",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "1",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/NEGRITO-CCS-AFCPS.png"
+  },
+  {
+   "slug": "sydney-mae-niegos",
+   "name": "Sydney Mae Niegos",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "16",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/NIEGOS-CAP-AFCPS.png"
+  },
+  {
+   "slug": "jennifer-nierva",
+   "name": "Jennifer Nierva",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "22",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/NIERVA-CCS-AFCPS.png"
+  },
+  {
+   "slug": "percae-darabella-nieva",
+   "name": "Percae Darabella Nieva",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "44",
+   "position": "OPP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Nieva-DRAFT.png"
+  },
+  {
+   "slug": "faith-janine-shirley-nisperos",
+   "name": "Faith Janine Shirley Nisperos",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Nisperos-AKA-AFCPS.png"
+  },
+  {
+   "slug": "riza-nogales",
+   "name": "Riza Nogales",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "19",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/NOGALES-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "zam-nolasco",
+   "name": "Zam Nolasco",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "12",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/NOLASCO-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "may-ann-nuique",
+   "name": "May Ann Nuique",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "20",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/NUIQUE-CAP-AFCPS.png"
+  },
+  {
+   "slug": "cherry-rose-nunag",
+   "name": "Cherry Rose Nunag",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "22",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/NUNAG-CAP-AFCPS.png"
+  },
+  {
+   "slug": "aduke-ogunsanya",
+   "name": "Aduke Ogunsanya",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "23",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/OGUNSANYA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "cristy-ondangan",
+   "name": "Cristy Ondangan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Ondangan.png"
+  },
+  {
+   "slug": "alyanna-nicole-ong",
+   "name": "Alyanna Nicole Ong",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ONG-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "ma-jessa-ordiales",
+   "name": "Ma. Jessa Ordiales",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "15",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/ORDIALES-HSH-OT.png"
+  },
+  {
+   "slug": "francis-yveian-orpiano",
+   "name": "Francis Yveian Orpiano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ORPIANO-YVEIAN.png"
+  },
+  {
+   "slug": "marjorie-orpilla",
+   "name": "Marjorie Orpilla",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "9",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/9-ORPILLA.png"
+  },
+  {
+   "slug": "mylene-paat-rezanova",
+   "name": "Mylene Paat-Rezanova",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/PAAT-FFF-AFCPS.png"
+  },
+  {
+   "slug": "myla-pablo",
+   "name": "Myla Pablo",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "8",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PABLO-NXL-AFCPS.png"
+  },
+  {
+   "slug": "genie-pabulayan",
+   "name": "Genie Pabulayan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PABULAYAN-UAA.png"
+  },
+  {
+   "slug": "mary-remy-joy-palma",
+   "name": "Mary Remy Joy Palma",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "16",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PALMA-FFF-AFCPS.png"
+  },
+  {
+   "slug": "dell-palomata",
+   "name": "Dell Palomata",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "13",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PALOMATA-HSH-OT.png"
+  },
+  {
+   "slug": "jeannette-panaga",
+   "name": "Jeannette Panaga",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "6",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PANAGA-CCS-AFCPS.png"
+  },
+  {
+   "slug": "erin-may-pangilinan",
+   "name": "Erin May Pangilinan",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "16",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PANGILINAN-CCS-AFCPS.png"
+  },
+  {
+   "slug": "florize-ann-papa",
+   "name": "Florize Ann Papa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "28",
+   "position": "OPS",
+   "photo": "https://dashboard.pvl.ph/assets/players/28-PAPA.png"
+  },
+  {
+   "slug": "donnalyn-mae-paralejas",
+   "name": "Donnalyn Mae Paralejas",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "10",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/PARALEJAS-CCS-AFCPS.png"
+  },
+  {
+   "slug": "gayle-pascual",
+   "name": "Gayle Pascual",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "9",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PASCUAL-GTH-AFCPS.png"
+  },
+  {
+   "slug": "lorraine-b-peca-a",
+   "name": "Lorraine B. Pecaña",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "17",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PECANA-CMF-AFCPS.png"
+  },
+  {
+   "slug": "renee-lou-pe-afiel",
+   "name": "Renee Lou Peñafiel",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "22",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PENAFIEL-FFF-AFCPS.png"
+  },
+  {
+   "slug": "ma-bernadett-pepito",
+   "name": "Ma. Bernadett Pepito",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "14",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/PEPITO-CAP-AFCPS.png"
+  },
+  {
+   "slug": "jonna-chris-perdido",
+   "name": "Jonna Chris Perdido",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "13",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PERDIDO-FFF-AFCPS.png"
+  },
+  {
+   "slug": "ivy-jisel-a-perez",
+   "name": "Ivy Jisel A. Perez",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/PEREZ-CMF-AFCPS.png"
+  },
+  {
+   "slug": "chiara-may-permentilla",
+   "name": "Chiara May Permentilla",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "9",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PERMENTILLA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "mar-jana-phillips",
+   "name": "Mar-Jana Phillips",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "13",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PHILLIPS-NXL-AFCPS.png"
+  },
+  {
+   "slug": "shiela-marie-pineda",
+   "name": "Shiela Marie Pineda",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/PINEDA-NXL-AFCPS.png"
+  },
+  {
+   "slug": "rose-joy-pinuela",
+   "name": "Rose Joy Pinuela",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PINUELA-ROSEJOY.png"
+  },
+  {
+   "slug": "alexa-polidario",
+   "name": "Alexa Polidario",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "1",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/POLIDARIO_-_ABM.png"
+  },
+  {
+   "slug": "tonnie-rose-f-ponce",
+   "name": "Tonnie Rose F. Ponce",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "16",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/PONCE-CMF-AFCPS.png"
+  },
+  {
+   "slug": "bernadeth-pons",
+   "name": "Bernadeth Pons",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "19",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CCS-Pons.png"
+  },
+  {
+   "slug": "aiza-maizo-pontillas",
+   "name": "Aiza Maizo Pontillas",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/PONTILLAS-GTH-AFCPS.png"
+  },
+  {
+   "slug": "jovielyn-grace-prado",
+   "name": "Jovielyn Grace Prado",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "19",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PRADO-HSH-OT.png"
+  },
+  {
+   "slug": "ela-marjanna-raagas",
+   "name": "Ela Marjanna Raagas",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/RAAGAS-FFF-OT.png"
+  },
+  {
+   "slug": "erika-raagas",
+   "name": "Erika Raagas",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/RAAGAS-GTH-AFCPS.png"
+  },
+  {
+   "slug": "katrina-racelis",
+   "name": "Katrina Racelis",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Racelis-gerflor.png"
+  },
+  {
+   "slug": "alexandra-mari-rafael",
+   "name": "Alexandra Mari Rafael",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BPL_10_Rafael,_A.png"
+  },
+  {
+   "slug": "nathalie-nicole-ramacula",
+   "name": "Nathalie Nicole Ramacula",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/Ramacula-DRAFT.png"
+  },
+  {
+   "slug": "jessma-clarice-ramos",
+   "name": "Jessma Clarice Ramos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/RAMOS-ftl.png"
+  },
+  {
+   "slug": "mika-aereen-reyes",
+   "name": "Mika Aereen Reyes",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/REYES-HSH-OT.png"
+  },
+  {
+   "slug": "alohi-robins-hardy",
+   "name": "Alohi Robins-Hardy",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "1",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROBINS-HARDY-FFF-AFCPS.png"
+  },
+  {
+   "slug": "princess-robles",
+   "name": "Princess Robles",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "7",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROBLES-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "suzane-roces",
+   "name": "Suzane Roces",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/PRL-3-Roces,-S.png"
+  },
+  {
+   "slug": "floremel-rodriguez",
+   "name": "Floremel Rodriguez",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "4",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/RODRIGUEZ-CCS-AFCPS.png"
+  },
+  {
+   "slug": "seth-marione-rodriguez",
+   "name": "Seth Marione Rodriguez",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "7",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/RODRIGUEZ-HSH-OT.png"
+  },
+  {
+   "slug": "rachelle-roldan",
+   "name": "Rachelle Roldan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROLDAN2-ctc.png"
+  },
+  {
+   "slug": "louie-romero",
+   "name": "Louie Romero",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "17",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROMERO-FFF-AFCPS.png"
+  },
+  {
+   "slug": "cherry-ann-r-rondina---rosales",
+   "name": "Cherry Ann R. Rondina - Rosales",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "18",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF-Rondina.png"
+  },
+  {
+   "slug": "france-elize-ronquillo",
+   "name": "France Elize Ronquillo",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "13",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/RONQUILLO-CAP-AFCPS.png"
+  },
+  {
+   "slug": "may-jeannalyn-roque",
+   "name": "May Jeannalyn Roque",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROQUE-MAY.png"
+  },
+  {
+   "slug": "jhona-rosal",
+   "name": "Jhona Rosal",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Rosal-gerflord-Removed.png"
+  },
+  {
+   "slug": "jonah-sabete-escamillan",
+   "name": "Jonah Sabete-Escamillan",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "20",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SABETE-NXL-AFCPS.png"
+  },
+  {
+   "slug": "jesska-ezrah-sacay",
+   "name": "Jesska Ezrah Sacay",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/5-SACAY.png"
+  },
+  {
+   "slug": "chie-saet",
+   "name": "Chie Saet",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "24",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/SAET-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "carmel-june-saga",
+   "name": "Carmel June Saga",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/FTL-12-SAGA.png"
+  },
+  {
+   "slug": "cristina-salak",
+   "name": "Cristina Salak",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "1",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/womensplaceholdernew.png"
+  },
+  {
+   "slug": "kate-santiago",
+   "name": "Kate Santiago",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "9",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/SANTIAGO-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "erika-mae-santos",
+   "name": "Erika Mae Santos",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "25",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/SANTOS-CAP-AFCPS.png"
+  },
+  {
+   "slug": "remcel-joyce-santos",
+   "name": "Remcel Joyce Santos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/R.Santos-DRAFT.png"
+  },
+  {
+   "slug": "katherine-santos",
+   "name": "Katherine Santos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "41",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/41-SANTOS.png"
+  },
+  {
+   "slug": "pia-gabrielle-sarmiento",
+   "name": "Pia Gabrielle Sarmiento",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/Sarmiento-gerflor.png"
+  },
+  {
+   "slug": "risa-sato---joson",
+   "name": "Risa Sato - Joson",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "6",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Sato-AKA-AFCPS.png"
+  },
+  {
+   "slug": "wendy-anne-semana",
+   "name": "Wendy Anne Semana",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/SEMANA-PLD.png"
+  },
+  {
+   "slug": "clara-luciana-serrano",
+   "name": "Clara Luciana Serrano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/SERRANO-CLARA.png"
+  },
+  {
+   "slug": "mereophe-sharma",
+   "name": "Mereophe Sharma",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "2",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Sharma-AKA-AFCPS.png"
+  },
+  {
+   "slug": "sophia-denise-sindayen",
+   "name": "Sophia Denise Sindayen",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "38",
+   "position": "OPS",
+   "photo": "https://dashboard.pvl.ph/assets/players/38-SINDAYEN.png"
+  },
+  {
+   "slug": "jamie-solina",
+   "name": "Jamie Solina",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "23",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Solina-DRAFT.png"
+  },
+  {
+   "slug": "grethcel-soltones",
+   "name": "Grethcel Soltones",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "5",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Soltones-AKA-AFCPS.png"
+  },
+  {
+   "slug": "baby-jyne-sore-o",
+   "name": "Baby Jyne Soreño",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Soreno-AKA-AFCPS.png"
+  },
+  {
+   "slug": "christine-joy-soyud",
+   "name": "Christine Joy Soyud",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "12",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Soyud-AKA-AFCPS.png"
+  },
+  {
+   "slug": "joyce-sta-rita",
+   "name": "Joyce Sta. Rita",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "17",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PLD_17_Sta_Rita,_J.png"
+  },
+  {
+   "slug": "chenie-tagaod",
+   "name": "Chenie Tagaod",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "3",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tagaod-AKA-AFCPS.png"
+  },
+  {
+   "slug": "roxanne-tan",
+   "name": "Roxanne Tan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TAN-ROXANNE.png"
+  },
+  {
+   "slug": "lea-rizel-tapang",
+   "name": "Lea Rizel Tapang",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/TAPANG-LEA-RIZEL.png"
+  },
+  {
+   "slug": "maxinne-joyce-tayag",
+   "name": "Maxinne Joyce Tayag",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "46",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tayag-DRAFT.png"
+  },
+  {
+   "slug": "margarita-anna-marie-tejada",
+   "name": "Margarita Anna Marie Tejada",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_10_Tejada,_M.png"
+  },
+  {
+   "slug": "jellie-tempiatura",
+   "name": "Jellie Tempiatura",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "24",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TEMPIATURA-NXL-OT.png"
+  },
+  {
+   "slug": "ernestine-grace-tiamzon",
+   "name": "Ernestine Grace Tiamzon",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tiamzon-AKA-AFCPS.png"
+  },
+  {
+   "slug": "katrina-mae-d-tolentino",
+   "name": "Katrina Mae D. Tolentino",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "10",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/TOLENTINO-CMF-AFCPS.png"
+  },
+  {
+   "slug": "julyana-tolentino",
+   "name": "Julyana Tolentino",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "5",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/TOLENTINO-NXL-AFCPS.png"
+  },
+  {
+   "slug": "lorene-grace-m-toring",
+   "name": "Lorene Grace M. Toring",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "20",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/TORING-CMF-AFCPS.png"
+  },
+  {
+   "slug": "sheena-angela-toring",
+   "name": "Sheena Angela Toring",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "5",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/TORING-CCS-AFCPS.png"
+  },
+  {
+   "slug": "aleiah-torres",
+   "name": "Aleiah Torres",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "24",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TORRES-CCS-AFCPS.png"
+  },
+  {
+   "slug": "gerlie-jennifer-trilles",
+   "name": "Gerlie Jennifer Trilles",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/TRILLES-GERLIE-JENNIFER.png"
+  },
+  {
+   "slug": "glaudine-troncoso",
+   "name": "Glaudine Troncoso",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "5",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/TRONCOSO-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "menchie-tubiera",
+   "name": "Menchie Tubiera",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tubiera-Gerflor.png"
+  },
+  {
+   "slug": "honey-royse-tubino",
+   "name": "Honey Royse Tubino",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/TUBINO-FFF-AFCPS.png"
+  },
+  {
+   "slug": "trisha-tubu",
+   "name": "Trisha Tubu",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "12",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/TUBU-FFF-AFCPS.png"
+  },
+  {
+   "slug": "janeth-tulang",
+   "name": "Janeth Tulang",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/14-TULANG.png"
+  },
+  {
+   "slug": "jerrymie-ann-turaray",
+   "name": "Jerrymie Ann Turaray",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TURARAY-JEMIE.png"
+  },
+  {
+   "slug": "christine-ubaldo",
+   "name": "Christine Ubaldo",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/UBALDO-CMF-AFCPS.png"
+  },
+  {
+   "slug": "chrislyn-uy",
+   "name": "Chrislyn Uy",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/BMA_12_Uy,_C.png"
+  },
+  {
+   "slug": "alyssa-valdez",
+   "name": "Alyssa Valdez",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "2",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/VALDEZ-CCS-AFCPS.png"
+  },
+  {
+   "slug": "brooke-makena-van-sickle",
+   "name": "Brooke Makena Van Sickle",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "10",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/VAN-SICKLE-NXL-AFCPS.png"
+  },
+  {
+   "slug": "rosemarie-vargas",
+   "name": "Rosemarie Vargas",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/VARGAS-CCS-AFCPS.png"
+  },
+  {
+   "slug": "karen-verdeflor",
+   "name": "Karen Verdeflor",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "25",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/VERDEFLOR-ZUS-AFCPS.png"
+  },
+  {
+   "slug": "dolly-grace-verzosa",
+   "name": "Dolly Grace Verzosa",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "16",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/VERZOSA-GTH-AFCPS.png"
+  },
+  {
+   "slug": "camille-victoria",
+   "name": "Camille Victoria",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/VICTORIA-GTH-AFCPS.png"
+  },
+  {
+   "slug": "dea-pauline-villamor",
+   "name": "Dea Pauline Villamor",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "49",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Villamor-DRAFT.png"
+  },
+  {
+   "slug": "jen-kylene-f-villegas",
+   "name": "Jen Kylene F. Villegas",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/VILLEGAS-CMF-OT.png"
+  },
+  {
+   "slug": "caitlin-viray",
+   "name": "Caitlin Viray",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "24",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/VIRAY-CMF-AFCPS.png"
+  },
+  {
+   "slug": "maria-nieza-viray",
+   "name": "Maria Nieza Viray",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/VIRAY-HSH-OT.png"
+  },
+  {
+   "slug": "cherry-may-vivas",
+   "name": "Cherry May Vivas",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHD_5_Vivas,_C.png"
+  },
+  {
+   "slug": "ma-deanna-izabella-a-wong",
+   "name": "Ma. Deanna Izabella A. Wong",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "3",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/WONG-CMF-AFCPS.png"
+  },
+  {
+   "slug": "lovely-zapf",
+   "name": "Lovely Zapf",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "28",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Zapf-DRAFT.png"
+  }
+ ],
+ "teams": {
+  "CAP": {
+   "name": "Capital1 Solar Spikers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/Capital1SolarSpikers_Logo_HiRes_8Rays.png"
+  },
+  "FFF": {
+   "name": "Farm Fresh Foxies",
+   "logo": "https://dashboard.pvl.ph/assets/logo/FarmFresh_200x200.png"
+  },
+  "AKA": {
+   "name": "Akari Chargers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/web-akari.png"
+  },
+  "PVL": {
+   "name": "Free Agents",
+   "logo": "https://dashboard.pvl.ph/assets/logo/FreeAgent.png"
+  },
+  "NXL": {
+   "name": "Nxled Chameleons",
+   "logo": "https://dashboard.pvl.ph/assets/logo/NXC.png"
+  },
+  "HSH": {
+   "name": "Pldt Home Fiber High Speed Hitters",
+   "logo": "https://dashboard.pvl.ph/assets/logo/PLDT-highspeed-logo.png"
+  },
+  "GTH": {
+   "name": "Galeries Tower Highrisers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/GTH.png"
+  },
+  "CMF": {
+   "name": "Choco Mucho Flying Titans",
+   "logo": "https://dashboard.pvl.ph/assets/logo/choco.png"
+  },
+  "ZUS": {
+   "name": "Zus Coffee Thunderbelles",
+   "logo": "https://dashboard.pvl.ph/assets/logo/ZusCoffee.png"
+  },
+  "CCS": {
+   "name": "Creamline Cool Smashers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/creamline.png"
+  }
+ }
+}

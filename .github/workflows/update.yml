@@ -1,0 +1,78 @@
+name: Update and deploy
+
+# Three runs a day, Philippine time (UTC+8):
+#   00:05 UTC = 08:05 PHT  -> last night's finished games
+#   04:05 UTC = 12:05 PHT  -> games in progress
+#   11:05 UTC = 19:05 PHT  -> evening games
+#
+# Manual run: Actions -> "Update and deploy" -> Run workflow.
+
+on:
+  schedule:
+    - cron: "5 0,4,11 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: rgyyui-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: 0887b35c-b730-4de2-b09e-50cdef6d2bd4
+      TZ: Asia/Manila
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Boxscore snapshots accumulate across runs. Without them the player
+      # averages have nothing to read, and a clean checkout would rebuild an
+      # empty player list. build_data.py carries the published players over as a
+      # floor; this cache keeps the raw data growing as well.
+      - name: Restore snapshot cache
+        uses: actions/cache@v4
+        with:
+          path: snapshots
+          key: snapshots-${{ github.run_id }}
+          restore-keys: |
+            snapshots-
+
+      - name: Fetch, rebuild, verify, guard, deploy
+        run: bash update.sh
+
+      - name: Upload build report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-report
+          path: |
+            logs/build-report.jsonl
+            data/verify.json
+            data/verify_data.json
+            data/update-status.json
+          if-no-files-found: ignore
+
+      - name: Commit refreshed data
+        if: success()
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "rgyyui-bot"
+            git config user.email "bot@rgyyui.com"
+            git add data/
+            git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash
+            git push
+          else
+            echo "No data changes to commit."
+          fi

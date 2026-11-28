@@ -1,0 +1,9 @@
+{
+ "total_html": 3104,
+ "sitemap_urls": 3103,
+ "nba_players": 390,
+ "pvl_players": 317,
+ "note": "Measured on the live build deployed 2026-11-28 (6b09e599). build/guard.py refuses to deploy below these numbers (nba_games/pvl_games = season archive length in site_data.json).",
+ "nba_games": 1266,
+ "pvl_games": 819
+}

@@ -1,0 +1,5435 @@
+{
+ "players": [
+  {
+   "slug": "athena-sophia-abbu",
+   "name": "Athena Sophia Abbu",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "11",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ABBU-CAP-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "MB",
+    "School": "University of Santo Tomas",
+    "Birthday": "08/14/2002",
+    "Birth Place": "Cagayan De Oro City"
+   },
+   "bio": "Passionate volleyball player focused on discipline, teamwork, and improvement."
+  },
+  {
+   "slug": "pierre-abellana",
+   "name": "Pierre Abellana",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ABELLANA-FFF-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "02/26/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "judith-abil",
+   "name": "Judith Abil",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "10",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Abil-AKA-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "L",
+    "School": "University of the East",
+    "Birthday": "12/04/1997",
+    "Birth Place": "Iligan City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "klarisa-abriam",
+   "name": "Klarisa Abriam",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "15",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Abriam-chd.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jacqueline-acu-a",
+   "name": "Jacqueline Acuña",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "11",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ACUNA-NXL-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "07/28/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kristine-claire-adante",
+   "name": "Kristine Claire Adante",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ADANTE-KC.png",
+   "info": {
+    "Height": "",
+    "Position": "S",
+    "School": "Arellano University",
+    "Birthday": "08/12/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-shaya-adorador",
+   "name": "Ma. Shaya Adorador",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "23",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ADORADOR-CAP-AFCPS.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "OH",
+    "School": "University of the East",
+    "Birthday": "12/29/1997",
+    "Birth Place": "Quezon City"
+   },
+   "bio": "Im 28-years-old graduated in University of the East and a passionate volleyball player currently playing for the Capital1 Solar Spikers. I enjoy spending free time eating and watching vlogs, which helps me relax and stay entertained outside volleyball."
+  },
+  {
+   "slug": "christine-agno",
+   "name": "Christine Agno",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/AGNO-UAA.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rongomaipapa-amy-ahomiro",
+   "name": "Rongomaipapa Amy Ahomiro",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "16",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_16_Ahomiro,_R.png",
+   "info": {
+    "Height": "173",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "marionne-angelique-alba",
+   "name": "Marionne Angelique Alba",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Alba-AKA-AFCPS.png",
+   "info": {
+    "Height": "167CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "08/26/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "angelica-alcantara",
+   "name": "Angelica Alcantara",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "16",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ALCANTARA-HSH-OT.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "S",
+    "School": "Adamson University",
+    "Birthday": "11/25/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "marianne-alo-a",
+   "name": "Marianne Aloña",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/3-ALONA.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Jose Rizal University",
+    "Birthday": "07/27/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maria-shola-may-luna-alvarez",
+   "name": "Maria Shola May Luna Alvarez",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ALVAREZ-GTH-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Jose Rizal University",
+    "Birthday": "07/11/1997",
+    "Birth Place": "Mandaluyong"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mailey-amante",
+   "name": "Mailey Amante",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/AMANTE-MALIEY.png",
+   "info": {
+    "Height": "",
+    "Position": "OP",
+    "School": "Jose Rizal University",
+    "Birthday": "09/26/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "celia-cindy-amutan",
+   "name": "Celia Cindy Amutan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHD_12_Amutan,_C.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "sharya-nicole-ancheta",
+   "name": "Sharya Nicole Ancheta",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "25",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Ancheta-AKA-AFCPS.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "MB",
+    "School": "De La Salle University",
+    "Birthday": "11/25/1999",
+    "Birth Place": "Baguio City"
+   },
+   "bio": "Hi, I’m Shar! Almost 2 years playing in the pros. I was awarded as the First Rookie Of The Conference. And I am now currently playing under Galeries Tower Highriser."
+  },
+  {
+   "slug": "julia-angeles",
+   "name": "Julia Angeles",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "6",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/ANGELES-GTH-AFCPS.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L",
+    "School": "Colegio De San Juan De Letran",
+    "Birthday": "09/01/1998",
+    "Birth Place": "Marikina"
+   },
+   "bio": "I’m Julia Angeles, Playing Libero in my professional career. I always value relationship with people around me specially the important one."
+  },
+  {
+   "slug": "arianna-may-angustia",
+   "name": "Arianna May Angustia",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF_8_Angustia,_A.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "corrine-allyson-apostol",
+   "name": "Corrine Allyson Apostol",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/apostol.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kathleen-faith-arado",
+   "name": "Kathleen Faith Arado",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "8",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/ARADO-HSH-OT.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L/C",
+    "School": "University of the East",
+    "Birthday": "05/22/1998",
+    "Birth Place": "Iligan City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "angeli-pauline-araneta",
+   "name": "Angeli Pauline Araneta",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Araneta-chd.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "fianne-istle-ariola",
+   "name": "Fianne Istle Ariola",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ARIOLA-HSH-OT.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "S",
+    "School": "University of Perpetual Help Dalta",
+    "Birthday": "11/23/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lalaine-arizapa",
+   "name": "Lalaine Arizapa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Arizapa-DRAFT.png",
+   "info": {
+    "Height": "171.00",
+    "Position": "MB",
+    "School": "San Beda University - Manila",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "regine-anne-a-arocha---taneo",
+   "name": "Regine Anne A. Arocha - Taneo",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "21",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/AROCHA-CMF-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "Arellano University",
+    "Birthday": "02/21/1997",
+    "Birth Place": "Angono, Rizal"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chinnie-pia-arroyo",
+   "name": "Chinnie Pia Arroyo",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "10",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ARROYO-ZUS-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH",
+    "School": "National University",
+    "Birthday": "05/19/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jean-asis",
+   "name": "Jean Asis",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/J.ASIS-GTH-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "Far Eastern University",
+    "Birthday": "08/08/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ann-roselle-asis",
+   "name": "Ann Roselle Asis",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/A.ASIS-GTH-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "Far Eastern University",
+    "Birthday": "03/14/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jaila-marie-d-atienza",
+   "name": "Jaila Marie D. Atienza",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "15",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ATIENZA-CMF-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "11/09/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kyla-llana-atienza",
+   "name": "Kyla Llana Atienza",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "11",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/ATIENZA-CCS-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "Far Eastern University",
+    "Birthday": "04/12/1997",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kayce-balingit",
+   "name": "Kayce Balingit",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/4-BALINGIT.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "University of The East",
+    "Birthday": "08/19/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "roselle-baliton",
+   "name": "Roselle Baliton",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "12",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/BALITON-GTH-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "MB/C",
+    "School": "University of the East",
+    "Birthday": "03/27/1997",
+    "Birth Place": "Dipolog City"
+   },
+   "bio": "I'm Roselle Baliton, a professional volleyball player since 2021 and I'm currently with the Galeries Tower Highrisers as a middle blocker."
+  },
+  {
+   "slug": "maricar-baloaloa",
+   "name": "Maricar Baloaloa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_18_Baloaloa,_M.png",
+   "info": {
+    "Height": "173",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-jean-balse-pabayo",
+   "name": "Mary Jean Balse-Pabayo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BALSE-PABAYO-UAA.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "baby-love-barbon",
+   "name": "Baby Love Barbon",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "7",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/BARBON-GTH-AFCPS.png",
+   "info": {
+    "Height": "164CM",
+    "Position": "L",
+    "School": "UST",
+    "Birthday": "04/25/1999",
+    "Birth Place": "Bukidnon"
+   },
+   "bio": "From Spiker to LIBERO"
+  },
+  {
+   "slug": "mary-joy-baron",
+   "name": "Mary Joy Baron",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BARON-HSH-OT.png",
+   "info": {
+    "Height": "181CM",
+    "Position": "MB",
+    "School": "DLSU",
+    "Birthday": "12/10/1994",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chenae-basarte",
+   "name": "Chenae Basarte",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "2",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BASARTE-ZUS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "12/09/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "javen-basas",
+   "name": "Javen Basas",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/womensplaceholder.png",
+   "info": {
+    "Height": "169CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "khreiszantha-gayle-batara",
+   "name": "Khreiszantha Gayle Batara",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "36",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/36-BATARA.png",
+   "info": {
+    "Height": "",
+    "Position": "MB",
+    "School": "Jose Rizal University",
+    "Birthday": "09/17/2004",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "michelle-joyce-baterina",
+   "name": "Michelle Joyce Baterina",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/22-BATERINA.png",
+   "info": {
+    "Height": "",
+    "Position": "OS/OP",
+    "School": "De La Salle University",
+    "Birthday": "02/11/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "nerissa-bautista",
+   "name": "Nerissa Bautista",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/bautista.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "angelica-bautista",
+   "name": "Angelica Bautista",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/BAUTISTA-LYKA.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Far Eastern University",
+    "Birthday": "03/24/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "winnie-beda-a",
+   "name": "Winnie Bedaña",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "4",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BEDANA-HSH-OT.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "MB",
+    "School": "University of Perpetual Help Dalta",
+    "Birthday": "03/20/2001",
+    "Birth Place": "San Nicolas"
+   },
+   "bio": "\"Winnie Bedaña is a Filipino professional volleyball player known for her steady growth and dedication to the sport. She earned her degree in BSBA Marketing Management from the University of Perpetual Help System Dalta, where she also developed her athletic career. Interestingly, Bedaña only began playing volleyball during her senior high school years, making her rise in the sport even more remarkable. Despite starting relatively late, she went on to compete in the NCAA for six years, gaining valuable experience and honing her skills on the court. Today, she continues her professional journey as a member of the Galeries Tower Highrisers, competing in the Premier Volleyball League (PVL), where she represents both perseverance and continuous improvement in Philippine volleyball.\""
+  },
+  {
+   "slug": "kiesha-dazzie-bedonia",
+   "name": "Kiesha Dazzie Bedonia",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/BEDONIA-HSH-OT.png",
+   "info": {
+    "Height": "167CM",
+    "Position": "OH",
+    "School": "Far Eastern University",
+    "Birthday": "12/29/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "charleen-abigaile-behag",
+   "name": "Charleen Abigaile Behag",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/behag-f2-2023.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mhicaela-belen",
+   "name": "Mhicaela Belen",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/BELEN-CAP-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OH",
+    "School": "National University",
+    "Birthday": "06/29/2002",
+    "Birth Place": "Manila"
+   },
+   "bio": "I’m 5’8"
+  },
+  {
+   "slug": "princess-bello",
+   "name": "Princess Bello",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/bello-army.png",
+   "info": {
+    "Height": "-",
+    "Position": "-",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "laizah-ann-bendong",
+   "name": "Laizah Ann Bendong",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BPL_14_Bendong,_L.png",
+   "info": {
+    "Height": "162",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jewelle-bermillo",
+   "name": "Jewelle Bermillo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "2",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Bermillo-DRAFT.png",
+   "info": {
+    "Height": "165.00",
+    "Position": "L",
+    "School": "San Sebastian College - Manila",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lorie-lyn-bernardo",
+   "name": "Lorie Lyn Bernardo",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "9",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/BERNARDO-CCS-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "OP",
+    "School": "University of the Philippines",
+    "Birthday": "08/01/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "katherine-adrielle-bersola",
+   "name": "Katherine Adrielle Bersola",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/womensplaceholder.png",
+   "info": {
+    "Height": "180",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-grace-berte",
+   "name": "Mary Grace Berte",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Berte-gerflor.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "OH",
+    "School": "Holy Cross of Davao College, Inc.",
+    "Birthday": "08/08/1994",
+    "Birth Place": "Davao City"
+   },
+   "bio": "\"A proud Dabawenya who took the risk to play here in Manila and pursue the dream of becoming a professional volleyball player. Graduated as bachelor of science in hotel and restaurant management. Currently the pizzaiola, head barista, and co-owner of DAYONG Art Gallery Cafe in Quezon City. \""
+  },
+  {
+   "slug": "alyssa-bertolano",
+   "name": "Alyssa Bertolano",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/BERTOLANO-GTH-AFCPS.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "OH",
+    "School": "College of Home Economics UP DILIMAN",
+    "Birthday": "08/23/2002",
+    "Birth Place": "Bacolod City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alina-royce-r-bicar",
+   "name": "Alina Royce R. Bicar",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "9",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BICAR-CMF-AFCPS.png",
+   "info": {
+    "Height": "162CM",
+    "Position": "S",
+    "School": "University of Santo Tomas",
+    "Birthday": "11/17/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "eika-bucog",
+   "name": "Eika Bucog",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/BUCOG-EIKA.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Lyceum of The Philippines University - Batangas",
+    "Birthday": "10/10/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "gregchelle-grace-cabadin",
+   "name": "Gregchelle Grace Cabadin",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "2",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/2-CABADIN.png",
+   "info": {
+    "Height": "",
+    "Position": "OP",
+    "School": "Mapua University",
+    "Birthday": "11/22/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alexine-danielle-cabanos",
+   "name": "Alexine Danielle Cabanos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/FTL-6-CABANOS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "joyme-cagande",
+   "name": "Joyme Cagande",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "18",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Cagande-AKA-AFCPS.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "S",
+    "School": "National University",
+    "Birthday": "02/18/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rose-mary-cailing",
+   "name": "Rose Mary Cailing",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CAILING-ftl.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kamille-cal",
+   "name": "Kamille Cal",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "3",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CAL-FFF-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "S",
+    "School": "University of the Philippines",
+    "Birthday": "04/05/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "reinali-calisin",
+   "name": "Reinali Calisin",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CALISIN-RENUALI.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Lawrence Technological (CA)",
+    "Birthday": "03/04/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "pauline-maurice-cardiente",
+   "name": "Pauline Maurice Cardiente",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHD_6_Cardiente,_P.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ennajie-cari-o",
+   "name": "Ennajie Cariño",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAURE-NXL-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "07/31/1997",
+    "Birth Place": "Norzagaray, Bulacan"
+   },
+   "bio": "Hi i’m Ennajie “ EJ “ Cariño 28y/o from the Nxled Chameleons."
+  },
+  {
+   "slug": "diana-mae-carlos",
+   "name": "Diana Mae Carlos",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "18",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/CARLOS-CCS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OP",
+    "School": "University of the Philippines",
+    "Birthday": "07/07/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "shane-carmona",
+   "name": "Shane Carmona",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CARMONA-SHANE.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Enderun Colleges",
+    "Birthday": "03/04/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "danya-jane-casi-o",
+   "name": "Danya Jane Casiño",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "11",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Casino-DRAFT.png",
+   "info": {
+    "Height": "171.00",
+    "Position": "MB",
+    "School": "Trinity University of Asia",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "julienne-rose-castro",
+   "name": "Julienne Rose Castro",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "34",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/34-CASTRO.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "College of San Juan De Letran",
+    "Birthday": "07/01/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "clydel-mae-catarig",
+   "name": "Clydel Mae Catarig",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/catarig.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dawn-nicole-catindig",
+   "name": "Dawn Nicole Catindig",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CATINDIG-CMF-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "06/01/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "fille-saint-merced-cayetano",
+   "name": "Fille Saint Merced Cayetano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Cayetano-ccs.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maria-angelica-cayuna",
+   "name": "Maria Angelica Cayuna",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "22",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CAYUNA-NXL-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "08/17/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "fiola-ceballos",
+   "name": "Fiola Ceballos",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CEBALLOS-ZUS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Central Philippine University",
+    "Birthday": "06/21/1994",
+    "Birth Place": "Iloilo"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-dannica-celis",
+   "name": "Ma. Dannica Celis",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "15",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/CELIS-CCS-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "University of the Phiippines",
+    "Birthday": "07/07/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "khy-cepada",
+   "name": "Khy Cepada",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "1",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CEPADA-CAP-AFCPS.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "University of The East",
+    "Birthday": "07/31/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "zairyll-sky-chavez",
+   "name": "Zairyll Sky Chavez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "11",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/chavez-army.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "desiree-wynea-t-cheng",
+   "name": "Desiree Wynea T. Cheng",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "2",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHENG-CMF-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH/C",
+    "School": "DLSU - Manila",
+    "Birthday": "09/28/1996",
+    "Birth Place": "Manila, PH"
+   },
+   "bio": "\"Played in UAAP season 76-81, got 2 championships and awarded as finals MVP (Seaon 79) and Best server (Season 80) Current team in the PVL - Chocomucho 2022 to present \""
+  },
+  {
+   "slug": "djanel-welch-cheng",
+   "name": "Djanel Welch Cheng",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "2",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHENG-NXL-AFCPS.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "S",
+    "School": "CSB",
+    "Birthday": "08/28/1994",
+    "Birth Place": "Manila"
+   },
+   "bio": "\"2x NCAA Best Setter 1X Champion NCAA 3 x PVL Reinforced Champiom 1x PVL AFC Champion\""
+  },
+  {
+   "slug": "lhara-maye-clavano",
+   "name": "Lhara Maye Clavano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "13",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Clavano-Gerflor.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "S",
+    "School": "University of the East",
+    "Birthday": "05/13/1999",
+    "Birth Place": "Sto. Tomas Batangas"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "vhima-condada",
+   "name": "Vhima Condada",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Condada-gerflor.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "University of Perpetual Help System Dalta",
+    "Birthday": "11/22/1994",
+    "Birth Place": "Pasay City"
+   },
+   "bio": "A Little progress each day adds up to big results."
+  },
+  {
+   "slug": "julia-cyrille-coronel",
+   "name": "Julia Cyrille Coronel",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "15",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CORONEL-CAP-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "S",
+    "School": "De La Salle Univeristy",
+    "Birthday": "10/05/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chlodia-eiriel-ysabella-cortez",
+   "name": "Chlodia Eiriel Ysabella Cortez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/FTL-14-CORTEZ.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "divine-grace-cortez",
+   "name": "Divine Grace Cortez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CORTEZ-DIVINE.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "University of Saskatchewan",
+    "Birthday": "11/11/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "leila-jane-cruz",
+   "name": "Leila Jane Cruz",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "22",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/CRUZ-HSH-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "OP",
+    "School": "De La Salle University",
+    "Birthday": "02/17/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rizza-cruz",
+   "name": "Rizza Cruz",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "9",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/CRUZ-FFF-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "MB",
+    "School": "Adamson University",
+    "Birthday": "07/08/2000",
+    "Birth Place": "Rizal"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cienne-mary-arielle-cruz",
+   "name": "Cienne Mary Arielle Cruz",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CRUZ-PGA.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "De La Salle University, Manila",
+    "Birthday": "10/18/1994",
+    "Birth Place": "Obando, Bulacan"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cherry-mae-cuenca",
+   "name": "Cherry Mae Cuenca",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CUENCA-CHERRY.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Arellano University",
+    "Birthday": "05/08/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "zonxi-jane-dahab",
+   "name": "Zonxi Jane Dahab",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/DAHAB-ZONXI.png",
+   "info": {
+    "Height": "",
+    "Position": "MB",
+    "School": "Lyceum of The Philippines University",
+    "Birthday": "09/16/1997",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-rhose-dapol",
+   "name": "Mary Rhose Dapol",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "1",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Dapol-AKA-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "12/01/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rachel-anne-daquis",
+   "name": "Rachel Anne Daquis",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DAQUIS-ZUS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Far Eastern University",
+    "Birthday": "12/13/1987",
+    "Birth Place": "Taytay Rizal"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "savannah-dawn-davison",
+   "name": "Savannah Dawn Davison",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DAVISON-HSH-OT.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "University of Oklahoma (Masters)",
+    "Birthday": "01/04/1999",
+    "Birth Place": "Toronto, Ontario Canada"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "sandra-beatrice-dayao",
+   "name": "Sandra Beatrice Dayao",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Dayao-DRAFT.png",
+   "info": {
+    "Height": "151.00",
+    "Position": "L",
+    "School": "University of Perpetual Help System Dalta",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "julia-melissa-de-guzman",
+   "name": "Julia Melissa De Guzman",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-GUZMAN-CCS-AFCPS.png",
+   "info": {
+    "Height": "166CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "05/10/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lyann-marie-loise-de-guzman",
+   "name": "Lyann Marie Loise De Guzman",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "16",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-GUZMAN-NXL-AFCPS.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "OP",
+    "School": "Ateneo De Manila University",
+    "Birthday": "02/24/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jorella-marie-de-jesus",
+   "name": "Jorella Marie De Jesus",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "8",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-JESUS-CCS-AFCPS.png",
+   "info": {
+    "Height": "159CM",
+    "Position": "L",
+    "School": "ADMU",
+    "Birthday": "08/17/1993",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "isabel-beatriz-de-leon",
+   "name": "Isabel Beatriz De Leon",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-LEON-CCS-OT.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "Ateneo De Manila University",
+    "Birthday": "08/02/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jessey-laine-de-leon",
+   "name": "Jessey Laine De Leon",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "18",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-LEON-HSH-OT.png",
+   "info": {
+    "Height": "171CM",
+    "Position": "OP",
+    "School": "UST",
+    "Birthday": "12/18/1994",
+    "Birth Place": "Manila"
+   },
+   "bio": "Architect, Entrepreneur"
+  },
+  {
+   "slug": "rubie-de-leon",
+   "name": "Rubie De Leon",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_12_deLeon,_R.png",
+   "info": {
+    "Height": "166",
+    "Position": "S/C",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "bay-anne-sophea-de-leon",
+   "name": "Bay Anne Sophea De Leon",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/De-Leon-DRAFT.png",
+   "info": {
+    "Height": "166.00",
+    "Position": "OH",
+    "School": "Colegio de San Juan de Letran",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jeannie-de-los-reyes",
+   "name": "Jeannie De Los Reyes",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/DE-LOS-REYES-UAA.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dana-gabrielle-del-rosario",
+   "name": "Dana Gabrielle Del Rosario",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/capital-delrosario.png",
+   "info": {
+    "Height": "166CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jolina-dela-cruz",
+   "name": "Jolina Dela Cruz",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "18",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DELA-CRUZ-ZUS-AFCPS.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "09/05/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lyca-ve-dela-pe-a",
+   "name": "Lyca Ve Dela Peña",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/10-DELA_PENA.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "Polytechnic University of The Philippines",
+    "Birthday": "07/10/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "erika-jin-deloria",
+   "name": "Erika Jin Deloria",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/DELORIA-GTH-AFCPS.png",
+   "info": {
+    "Height": "169CM",
+    "Position": "OH",
+    "School": "Enderun Colleges",
+    "Birthday": "05/20/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dhannylaine-mae-demonta-o",
+   "name": "Dhannylaine Mae Demontaño",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_7_DEMONTAÑO,_D.png",
+   "info": {
+    "Height": "156",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kirsty-destajo",
+   "name": "Kirsty Destajo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "29",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/29-DESTAJO.png",
+   "info": {
+    "Height": "",
+    "Position": "MB/OPS",
+    "School": "University of Nueva Caceres",
+    "Birthday": "03/05/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "carmina-digal",
+   "name": "Carmina Digal",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Digal.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OH",
+    "School": "National University",
+    "Birthday": "05/22/1993",
+    "Birth Place": "Tarlac"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "von-aleina-dimaculangan",
+   "name": "Von Aleina Dimaculangan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/DIMACULANGAN-VON.png",
+   "info": {
+    "Height": "",
+    "Position": "S",
+    "School": "San Sebastian University",
+    "Birthday": "11/21/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "charmina-di-o",
+   "name": "Charmina Diño",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Dino-DRAFT.png",
+   "info": {
+    "Height": "163.00",
+    "Position": "OH",
+    "School": "Arellano University",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kristine-joy-dionisio",
+   "name": "Kristine Joy Dionisio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "43",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/43-DIONISIO.png",
+   "info": {
+    "Height": "",
+    "Position": "MB/OPS",
+    "School": "San Sebastian College",
+    "Birthday": "08/24/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "johna-denise-dolorito",
+   "name": "Johna Denise Dolorito",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "33",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/33-DOLORITO.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "Lyceum of the Philippines University",
+    "Birthday": "07/15/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "celine-elaiza-domingo",
+   "name": "Celine Elaiza Domingo",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "13",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Domingo-AKA-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "Far Eastern University",
+    "Birthday": "04/20/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "roselyn-doria-aquino",
+   "name": "Roselyn Doria-Aquino",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "2",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/AQUINO-FFF-AFCPS.png",
+   "info": {
+    "Height": "181CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "09/02/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "roma-mae-doromal",
+   "name": "Roma Mae Doromal",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "19",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/DOROMAL-CAP-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "L",
+    "School": "Ateneo de Manila University",
+    "Birthday": "07/19/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ria-beatriz-glenell-duremdes",
+   "name": "Ria Beatriz Glenell Duremdes",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "24",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/DUREmDEZ-FFF-AFCPS.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L",
+    "School": "Far Eastern University",
+    "Birthday": "06/07/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dancel-jan-elizabeth-dusaran",
+   "name": "Dancel Jan Elizabeth Dusaran",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF_12_Dusaran,_D.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kim-kianna-dy",
+   "name": "Kim Kianna Dy",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "11",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/DY-HSH-OT.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "OP",
+    "School": "DLSU",
+    "Birthday": "07/26/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lycha-ebon",
+   "name": "Lycha Ebon",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "23",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/EBON-GTH-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OP",
+    "School": "Far Eastern University",
+    "Birthday": "10/23/1999",
+    "Birth Place": "Davao City"
+   },
+   "bio": "I’m Lycha Ebon, a professional athlete for 4 years and currently working for Galeries Tower Highrisers. Stands 5ft’9. A dedicated and hardworking individual, and I’m very passionate about learning new skills everyday and eager to achieve my goals in life. As I continue doing life, I believe I am growing each day both personally and professionally."
+  },
+  {
+   "slug": "necole-ebuen",
+   "name": "Necole Ebuen",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/ABM_12_Ebuen,_N.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OS",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-christine-ecalla",
+   "name": "Mary Christine Ecalla",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "30",
+   "position": "OPS",
+   "photo": "https://dashboard.pvl.ph/assets/players/30-ECALLA.png",
+   "info": {
+    "Height": "",
+    "Position": "OPS",
+    "School": "University of the East",
+    "Birthday": "09/28/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jewel-hannah-ysabelle-encarnacion",
+   "name": "Jewel Hannah Ysabelle Encarnacion",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "22",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ENCARNACION-CMF-AFCPS.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OH",
+    "School": "University of the Philippines - Diliman",
+    "Birthday": "12/02/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rica-jane-enclona",
+   "name": "Rica Jane Enclona",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/PGZ_10_Enclona,_R.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alyssa-eroa",
+   "name": "Alyssa Eroa",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "16",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/EROA-ZUS-AFCPS.png",
+   "info": {
+    "Height": "150CM",
+    "Position": "L",
+    "School": "San Sebastian College - Recoletos",
+    "Birthday": "06/09/1996",
+    "Birth Place": ""
+   },
+   "bio": "I am a Filipino volleyball player and currently playing for the Zus Coffee Thunderbelles in the Premier Volleyball League."
+  },
+  {
+   "slug": "satrriani-espiritu",
+   "name": "Satrriani Espiritu",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "2",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Espiritu-gerflor.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "MB",
+    "School": "San Beda University",
+    "Birthday": "09/01/1997",
+    "Birth Place": "Manila"
+   },
+   "bio": "Corporate slave by day at KUMU, pro athlete by night. Spiking balls and dodging deadlines. I love cats but made an exemption for one particular husky cause he cute. Sarcasm is my language, both on and off the court."
+  },
+  {
+   "slug": "kim-alison-estenzo",
+   "name": "Kim Alison Estenzo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/estenzo.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "wielyn-estoque",
+   "name": "Wielyn Estoque",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ESTOQUE-ZUS-AFCPS.png",
+   "info": {
+    "Height": "169CM",
+    "Position": "OH",
+    "School": "De La Salle-College of Saint Benilde",
+    "Birthday": "04/08/2001",
+    "Birth Place": "Quezon Ave., Cotabato City"
+   },
+   "bio": "I am dedicated student-athlete and volleyball player who has been playing since Grade 7. I played collegiate volleyball at De La Salle-College of Saint Benilde and was part of Farm Fresh as my first PVL Team."
+  },
+  {
+   "slug": "jackielyn-estoquia",
+   "name": "Jackielyn Estoquia",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "9",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_9_Estoquia,_J.png",
+   "info": {
+    "Height": "160",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-arielle-estra-ero",
+   "name": "Ma. Arielle Estrañero",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Estranero-chd.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lalaine-cj-evangelista",
+   "name": "Lalaine CJ Evangelista",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "40",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Evangelista-DRAFT.png",
+   "info": {
+    "Height": "173.00",
+    "Position": "MB",
+    "School": "National University",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kim-fajardo",
+   "name": "Kim Fajardo",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "9",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/FAJARDO-HSH-OT.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "S",
+    "School": "DLSU",
+    "Birthday": "09/30/1993",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jovelyn-fernandez",
+   "name": "Jovelyn Fernandez",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "19",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/FERNANDEZ-NXL-AFCPS.png",
+   "info": {
+    "Height": "171CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "01/04/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "bernadette-flora",
+   "name": "Bernadette Flora",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Flora-2023.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jhan-pauline-fortuno",
+   "name": "Jhan Pauline Fortuno",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/FORTUNO-JHAN.png",
+   "info": {
+    "Height": "",
+    "Position": "OP",
+    "School": "Emilio Aguinaldo College",
+    "Birthday": "08/21/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jade-elizabeth-fuentes",
+   "name": "Jade Elizabeth Fuentes",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "16",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/16-FUENTES.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "California State University Dominguez Hills",
+    "Birthday": "09/08/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "takako-fujimoto",
+   "name": "Takako Fujimoto",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "27",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/27-FUJIMOTO.png",
+   "info": {
+    "Height": "",
+    "Position": "S",
+    "School": "Ateneo De Manila University",
+    "Birthday": "01/30/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mariella-gabarda",
+   "name": "Mariella Gabarda",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/GABARDA-PGA.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "victonara-galang",
+   "name": "Victonara Galang",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GALANG-FFF-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "De La Salle University",
+    "Birthday": "01/04/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jessica-margarett-galanza",
+   "name": "Jessica Margarett Galanza",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "23",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GALANZA-CCS-AFCPS.png",
+   "info": {
+    "Height": "169CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "11/28/1996",
+    "Birth Place": "San Pedro, Laguna"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kecelyn-galdones",
+   "name": "Kecelyn Galdones",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "12",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/GALDONES-CAP-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "UST",
+    "Birthday": "07/29/1999",
+    "Birth Place": "Caloocan City"
+   },
+   "bio": "Kecelyn “KC” Galdones, 26 years old, Middle Blocker of Capital 1 Solar Spikers."
+  },
+  {
+   "slug": "angel-menadel-galinato",
+   "name": "Angel Menadel Galinato",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "32",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/32-GALINATO.png",
+   "info": {
+    "Height": "",
+    "Position": "MB/OPS",
+    "School": "University of San Carlos",
+    "Birthday": "04/01/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "michelle-gamit",
+   "name": "Michelle Gamit",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/GAMIT-CCS-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "DLS-CSB",
+    "Birthday": "05/09/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "vanessa-gandler",
+   "name": "Vanessa Gandler",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "5",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GANDLER-CAP-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "03/20/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "pauline-marie-monique-gaston",
+   "name": "Pauline Marie Monique Gaston",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "9",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/GASTON-CAP-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "MB/C",
+    "School": "Ateneo De Manila University",
+    "Birthday": "08/27/1997",
+    "Birth Place": "Parañaque City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jenny-gaviola",
+   "name": "Jenny Gaviola",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "17",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Gaviola-gerflor.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "University of Perpetual Help System Dalta",
+    "Birthday": "10/08/1998",
+    "Birth Place": "Manila"
+   },
+   "bio": "Never regret the past and doubt the future but focus on what's in front of you."
+  },
+  {
+   "slug": "jum-marie-grace-gayo",
+   "name": "Jum Marie Grace Gayo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/7-GAYO.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "University of The Philippines",
+    "Birthday": "10/01/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "danika-yolanda-gendrauli",
+   "name": "Danika Yolanda Gendrauli",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Gendrauli-gerflor.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OP",
+    "School": "Southwestern University Cebu",
+    "Birthday": "06/03/1991",
+    "Birth Place": "Cebu City"
+   },
+   "bio": "I really love playing volleyball since childhood. My family are also into sports. I am the youngest of three my eldest sister and brother were also athletes in their own field. My late father was a well known basketball player and my mother was a former gymnast and a runner. It amazes me thinking, it was in my early elementary years i started playing the game. Not to mention various coaches were eyeing already on me. My first year in highschool i was mistakenly drafted to play in college from different Universities in Cebu as well as in Manila, modesty aside sports coordinators from different Universities offered monetary and better scholarship program in order for my parents to consider. My parents ofted Southwestern University considering that my father was an alumna. Again modesty aside, i was the only player labeled by cebu sportswriters association as \"prized athlete\" ???? during my college years. To recall, i receive numerous special awards and citations from different leagues i joined. After i graduated the first commercial team i landed was Cignal Hd Spikers followed by Mane N'Tail and F2 Logistics, Sta. Lucia Realtors and Cocolife. The first commercial beach volleyball league i joined was Giligans and luckily my partner Jane Diaz and i became the Champion. I was also a member of the Philippine Women's National Volleyball Team indoor and International Beach Volleyball. Unfortunately i stopped playing for almost 5 years for a personal reason it was then my family and some important people in my life prodded me to play again. I am grateful that now, i am able to play again in this prestigious league under Coach Sammy Acaylar, whom i consider as my 2nd father."
+  },
+  {
+   "slug": "fatima-bia-general",
+   "name": "Fatima Bia General",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/GENERAL-FFF-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "08/27/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jade-gentapa",
+   "name": "Jade Gentapa",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "25",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GENTAPA-GTH-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH",
+    "School": "DLS - CSB",
+    "Birthday": "11/28/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kassandra-miren-gequillana",
+   "name": "Kassandra Miren Gequillana",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF_18_Equillana,_K.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OS",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "angeline-marie-gervacio",
+   "name": "Angeline Marie Gervacio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Gervacio.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OH",
+    "School": "Atene De Manila University",
+    "Birthday": "12/30/1991",
+    "Birth Place": "Manila"
+   },
+   "bio": "Sporty!"
+  },
+  {
+   "slug": "fiona-naomi-getigan",
+   "name": "Fiona Naomi Getigan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/getigan.png",
+   "info": {
+    "Height": "149CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mycah-go",
+   "name": "Mycah Go",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/GO-ZUS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "L",
+    "School": "De La Salle - College of St. Benilde",
+    "Birthday": "04/15/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "abilaine-ann-goc",
+   "name": "Abilaine Ann Goc",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "18",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Goc-DRAFT.png",
+   "info": {
+    "Height": "171.00",
+    "Position": "OH",
+    "School": "University of the Philippines - Diliman",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jovelyn-gonzaga",
+   "name": "Jovelyn Gonzaga",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/GONZAGA-ZUS-AFCPS.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "10/30/1991",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jan-miles-gregorio",
+   "name": "Jan Miles Gregorio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/GREGORIO-MILES.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "San Beda University",
+    "Birthday": "03/01/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "necelle-mae-gual",
+   "name": "Necelle Mae Gual",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/CTC_12_Gual,_NM.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "xyza-gula",
+   "name": "Xyza Gula",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GULA-AKA-AFCPSS.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "08/30/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "michele-theresa-gumabao",
+   "name": "Michele Theresa Gumabao",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "7",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/GUMABAO-CCS-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "OP",
+    "School": "De La Salle University",
+    "Birthday": "09/02/1992",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jem-nicole-gutierrez",
+   "name": "Jem Nicole Gutierrez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/GUTIERREZ-UAA.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "irah-anika-jaboneta",
+   "name": "Irah Anika Jaboneta",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "6",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/JABONETA-NXL-AFCPS.png",
+   "info": {
+    "Height": "162CM",
+    "Position": "L",
+    "School": "University of the Philippines",
+    "Birthday": "04/27/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-angela-jackson",
+   "name": "Mary Angela Jackson",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "22",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/JACKSON-ZUS-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "MB",
+    "School": "University of the Phiippines Integrated School",
+    "Birthday": "06/22/2004",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jimy-jean-jamili",
+   "name": "Jimy Jean Jamili",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "20",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/JAMILI-CCS-AFCPS.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "OH",
+    "School": "Adamson University",
+    "Birthday": "03/15/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "andrea-nieve-jardio",
+   "name": "Andrea Nieve Jardio",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Jardio-DRAFT.png",
+   "info": {
+    "Height": "168.00",
+    "Position": "MB",
+    "School": "Lyceum of the Philippines University - Alabang",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "karyla-rafaela-jasareno",
+   "name": "Karyla Rafaela Jasareno",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/JASARENO-KARYLA.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Jose Rizal University",
+    "Birthday": "10/20/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ylizyeth-justine-jazareno",
+   "name": "Ylizyeth Justine Jazareno",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "4",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/Jazareno-AKA-AFCPS.png",
+   "info": {
+    "Height": "162CM",
+    "Position": "L/C",
+    "School": "DLSU",
+    "Birthday": "03/25/2000",
+    "Birth Place": "Lipa City"
+   },
+   "bio": "Never give up"
+  },
+  {
+   "slug": "ysabel-jamie-jimenez",
+   "name": "Ysabel Jamie Jimenez",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "21",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/JIMENEZ-CAP-AFCPS.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "OH",
+    "School": "Unversity of Santo Tomas",
+    "Birthday": "11/08/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rachel-victoria-jorvina",
+   "name": "Rachel Victoria Jorvina",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "3",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/JORVINA-CAP-AFCPS.png",
+   "info": {
+    "Height": "164CM",
+    "Position": "L",
+    "School": "MacEwan University",
+    "Birthday": "04/19/1998",
+    "Birth Place": "Manila"
+   },
+   "bio": "Grew up in Canada, played out my university career in the USPORT conference; came to the Philippines July 2022 to start my professional volleyball career after the pandemic."
+  },
+  {
+   "slug": "bien-elaine-juanillo",
+   "name": "Bien Elaine Juanillo",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "25",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Juanillo-gerflor.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "Lyceum of the Philippines University",
+    "Birthday": "06/25/1996",
+    "Birth Place": "Biñan Laguna"
+   },
+   "bio": "Hi, I’m Bien. I'm a professional volleyball player from Gerflor Defenders team. I'm 27 years old. My dream is to be part of the line up of our Philippine Women's National Volleyball team and to play for our country someday. I'm not stopping until I reach it. Maybe not today but I know soon I will."
+  },
+  {
+   "slug": "ayesha-tara-g-juegos",
+   "name": "Ayesha Tara G. Juegos",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "11",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/JUEGOS-CMF-AFCPS.png",
+   "info": {
+    "Height": "169CM",
+    "Position": "OP",
+    "School": "Adamson University",
+    "Birthday": "09/14/2002",
+    "Birth Place": "Iligan City"
+   },
+   "bio": "\"A professional athlete and graduate of Adamson University, patient, passionate, hardworking, and optimistic. Loves watching documentaries and adventure.\""
+  },
+  {
+   "slug": "shiela-mae-kiseo",
+   "name": "Shiela Mae Kiseo",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "2",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/KISEO-HSH-OT.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "10/20/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ivy-keith-lacsina",
+   "name": "Ivy Keith Lacsina",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "16",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Lacsina-AKA-AFCPS.png",
+   "info": {
+    "Height": "181CM",
+    "Position": "OH",
+    "School": "National University",
+    "Birthday": "10/21/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-rochelle-lalongisip",
+   "name": "Ma. Rochelle Lalongisip",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "21",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/LALONGISIP-CCS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Adamson University",
+    "Birthday": "12/30/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "camilla-victoria-lamina",
+   "name": "Camilla Victoria Lamina",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "13",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAMINA-GTH-AFCPS.png",
+   "info": {
+    "Height": "166CM",
+    "Position": "S",
+    "School": "National University",
+    "Birthday": "04/23/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maicah-larroza",
+   "name": "Maicah Larroza",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "10",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/LARROZA-FFF-AFCPS.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "L",
+    "School": "De La Salle University",
+    "Birthday": "05/19/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "pamela-tricia-lastimosa",
+   "name": "Pamela Tricia Lastimosa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_6_Lastimosa,_P.png",
+   "info": {
+    "Height": "169",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ejiya-c-laure",
+   "name": "Ejiya C. Laure",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "8",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAURE-CMF-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "03/21/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jerry-lyn-laurente",
+   "name": "Jerry Lyn Laurente",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/LAURENTE-JERRLYN.png",
+   "info": {
+    "Height": "",
+    "Position": "S",
+    "School": "Jose Rizal University",
+    "Birthday": "04/05/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jamie-isabelle-lavitoria",
+   "name": "Jamie Isabelle Lavitoria",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/BLP_10_Lavitoria,_JI.png",
+   "info": {
+    "Height": "170.18",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maristela-genn-layug",
+   "name": "Maristela Genn Layug",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Layug-chd.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dennise-michelle-lazaro-revilla",
+   "name": "Dennise Michelle Lazaro-Revilla",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "13",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/REVILLA-CCS-OT.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "L",
+    "School": "Ateneo De Manila University",
+    "Birthday": "01/21/1992",
+    "Birth Place": "Pasay"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "angelique-ledesma",
+   "name": "Angelique Ledesma",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/LEDESMA-ANGELIQUE.png",
+   "info": {
+    "Height": "",
+    "Position": "MB",
+    "School": "Colegio De San Juan Letran",
+    "Birthday": "11/24/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "julea-dawn-lopena",
+   "name": "Julea Dawn Lopena",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/LOPENA-JULEA-DAWN.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Adamson University",
+    "Birthday": "11/24/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-light-jericha-lopez",
+   "name": "Ma. Light Jericha Lopez",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "31",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/31-LOPEZ.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Lyceum of the Philippines University",
+    "Birthday": "09/20/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lian-maxine-eunice-macasiray",
+   "name": "Lian Maxine Eunice Macasiray",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "6",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Macasiray-DRAFT.png",
+   "info": {
+    "Height": "148.00",
+    "Position": "L",
+    "School": "De La Salle University - Dasmariñas",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "krich-aeshelouz-macaslang",
+   "name": "Krich Aeshelouz Macaslang",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "7",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MACASLANG-NXL-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "MB",
+    "School": "Adamson University",
+    "Birthday": "01/25/2000",
+    "Birth Place": "Cebu City"
+   },
+   "bio": "Originally from Danao Cebu City, I am a late bloomer and started playing volleyball when I got into senior high. Played for Adamson University as a starter and debuted for Akari Chargers."
+  },
+  {
+   "slug": "madeleine-yrenea-a-madayag",
+   "name": "Madeleine Yrenea A. Madayag",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "7",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MADAYAG-CMF-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "02/07/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "princess-ezra-madrigal",
+   "name": "Princess Ezra Madrigal",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "8",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MADRIGAL-CAP-AFCPS.png",
+   "info": {
+    "Height": "181CM",
+    "Position": "MB",
+    "School": "Far Eastern University",
+    "Birthday": "12/08/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mikaela-alexa-magsombol",
+   "name": "Mikaela Alexa Magsombol",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/20-MAGSOMBOL.png",
+   "info": {
+    "Height": "",
+    "Position": "S",
+    "School": "University of the Philippines",
+    "Birthday": "02/14/2004",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alleiah-jan-malaluan",
+   "name": "Alleiah Jan Malaluan",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "5",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MALALUAN-HSH-OT.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "OH",
+    "School": "De La Salle University",
+    "Birthday": "06/24/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "aleona-denise-s-manabat",
+   "name": "Aleona Denise S. Manabat",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "6",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/MANABAT-CMF-AFCPS.png",
+   "info": {
+    "Height": "184CM",
+    "Position": "OP",
+    "School": "National University",
+    "Birthday": "09/26/1993",
+    "Birth Place": "Cavite City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-regina-agatha-mangulabnan",
+   "name": "Ma. Regina Agatha Mangulabnan",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "24",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/MANGULABNAN-GTH-AFCPS.png",
+   "info": {
+    "Height": "167CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "03/24/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kimberly-grace-manzano",
+   "name": "Kimberly Grace Manzano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Manzano-gerflor.png",
+   "info": {
+    "Height": "182CM",
+    "Position": "MB",
+    "School": "San Beda University",
+    "Birthday": "09/02/1995",
+    "Birth Place": "Cauayan City, Isabela"
+   },
+   "bio": "Professional dog cuddler ???"
+  },
+  {
+   "slug": "janel-maraguinot",
+   "name": "Janel Maraguinot",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "6",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/MARAGUINOT-CAP-AFCPS.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "07/18/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "christina-marasigan",
+   "name": "Christina Marasigan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "42",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/42-MARASIGAN.png",
+   "info": {
+    "Height": "",
+    "Position": "OS/P",
+    "School": "San Sebastian College",
+    "Birthday": "02/24/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "aliah-marce",
+   "name": "Aliah Marce",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MARCE-ALIAH.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Adamson University",
+    "Birthday": "06/26/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "robbie-mae-matawaran",
+   "name": "Robbie Mae Matawaran",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "42",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Matawaran_-Draft.png",
+   "info": {
+    "Height": "170.00",
+    "Position": "MB",
+    "School": "Arellano University",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "daisy-melendres",
+   "name": "Daisy Melendres",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "43",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Melendres-DRAFT.png",
+   "info": {
+    "Height": "170.00",
+    "Position": "MB",
+    "School": "Colegio de San Juan de Letran",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-anne-b-mendrez",
+   "name": "Mary Anne B. Mendrez",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "4",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MENDREZ-CMF-AFCPS.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "OH",
+    "School": "University of the East",
+    "Birthday": "11/14/1998",
+    "Birth Place": "San Pedro, Laguna"
+   },
+   "bio": "OH from CMFT"
+  },
+  {
+   "slug": "marivic-velaine-meneses",
+   "name": "Marivic Velaine Meneses",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "18",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MENESES-FFF-AFCPS.png",
+   "info": {
+    "Height": "185CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "10/18/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alexis-ciarra-miner",
+   "name": "Alexis Ciarra Miner",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "15",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/MINER-ZUS-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "OP",
+    "School": "Ateneo De Manila University",
+    "Birthday": "01/27/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maria-lina-isabel-m-molde",
+   "name": "Maria Lina Isabel M. Molde",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "1",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MOLDE-CMF-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "UPD",
+    "Birthday": "10/18/1998",
+    "Birth Place": "Catmon Cebu"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "frances-xinia-molina",
+   "name": "Frances Xinia Molina",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "7",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MOLINA-FFF-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "09/23/1994",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "julianne-monares",
+   "name": "Julianne Monares",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "20",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/MONARES-AKA-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "L",
+    "School": "Far Eastern University",
+    "Birthday": "06/15/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "joan-marie-monares",
+   "name": "Joan Marie Monares",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/MONARES-HSH-OT.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH",
+    "School": "University of the Philippines",
+    "Birthday": "01/28/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cloanne-sophia-mondo-edo",
+   "name": "Cloanne Sophia Mondoñedo",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "21",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/MONDONEDO-ZUS-AFCPS.png",
+   "info": {
+    "Height": "167CM",
+    "Position": "S/C",
+    "School": "",
+    "Birthday": "11/16/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ranya-musa",
+   "name": "Ranya Musa",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "15",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/MUSA-NXL-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "DLS-CSB",
+    "Birthday": "02/13/1997",
+    "Birth Place": "Calauag Quezon Province"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jasmine-nabor",
+   "name": "Jasmine Nabor",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "2",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/NABOR-CAP-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "S",
+    "School": "National University",
+    "Birthday": "07/11/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "erin-feliz-navarro",
+   "name": "Erin Feliz Navarro",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "37",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/37-NAVARRO.png",
+   "info": {
+    "Height": "",
+    "Position": "MB/OPS",
+    "School": "San Beda University",
+    "Birthday": "08/08/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kyle-angela-negrito",
+   "name": "Kyle Angela Negrito",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "1",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/NEGRITO-CCS-AFCPS.png",
+   "info": {
+    "Height": "171CM",
+    "Position": "S",
+    "School": "Far Eastern University",
+    "Birthday": "04/12/1997",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "sydney-mae-niegos",
+   "name": "Sydney Mae Niegos",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "16",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/NIEGOS-CAP-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OP",
+    "School": "Jose Rizal University",
+    "Birthday": "09/26/2000",
+    "Birth Place": "Moncada, Tarlac"
+   },
+   "bio": "The first-ever volleyball player in our town to make it to the professional level."
+  },
+  {
+   "slug": "jennifer-nierva",
+   "name": "Jennifer Nierva",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "22",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/NIERVA-CCS-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "National University",
+    "Birthday": "11/08/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "percae-darabella-nieva",
+   "name": "Percae Darabella Nieva",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "44",
+   "position": "OPP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Nieva-DRAFT.png",
+   "info": {
+    "Height": "164.00",
+    "Position": "OPP",
+    "School": "University Of the East - Manila",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "faith-janine-shirley-nisperos",
+   "name": "Faith Janine Shirley Nisperos",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Nisperos-AKA-AFCPS.png",
+   "info": {
+    "Height": "176CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "01/02/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "riza-nogales",
+   "name": "Riza Nogales",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "19",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/NOGALES-ZUS-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "MB",
+    "School": "University of the East",
+    "Birthday": "12/30/2002",
+    "Birth Place": "Bañadero Calamba Laguna"
+   },
+   "bio": "I started playing volleyball since I was grade 7. Then na si silent select na ako for palarong bicol and nag laro ako for Sorsogon till I was grade 12. Then transition to College. UE yung nag bigay ng opportunity sakin para maka pag aral at the same time maka pag laro. I played for UE for 4 years and yung last playing year, hindi ko na nilaro then I take risk to go and play as pro. I’m very very grateful and thankful sa tiwala na binigay sakin ng ZUS to be part of their Team."
+  },
+  {
+   "slug": "zam-nolasco",
+   "name": "Zam Nolasco",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "12",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/NOLASCO-ZUS-AFCPS.png",
+   "info": {
+    "Height": "185CM",
+    "Position": "MB",
+    "School": "De La Salle College of Saint Benilde",
+    "Birthday": "04/30/2004",
+    "Birth Place": "Quezon City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "may-ann-nuique",
+   "name": "May Ann Nuique",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "20",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/NUIQUE-CAP-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OP",
+    "School": "Adamson University",
+    "Birthday": "07/20/2002",
+    "Birth Place": "Cebu City, Cebu"
+   },
+   "bio": "I am Mayang Nuique. The 13th overall pick in the 2025 PVL Rookie draft and currently playing for the Nxled Chameleons. I am a versatile player who can play both middle and opposite spiker."
+  },
+  {
+   "slug": "cherry-rose-nunag",
+   "name": "Cherry Rose Nunag",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "22",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/NUNAG-CAP-AFCPS.png",
+   "info": {
+    "Height": "181CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "10/22/1992",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "aduke-ogunsanya",
+   "name": "Aduke Ogunsanya",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "23",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/OGUNSANYA-NXL-AFCPS.png",
+   "info": {
+    "Height": "176CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "10/02/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cristy-ondangan",
+   "name": "Cristy Ondangan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "20",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Ondangan.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alyanna-nicole-ong",
+   "name": "Alyanna Nicole Ong",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/ONG-ZUS-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "MB",
+    "School": "Mapua University",
+    "Birthday": "02/22/2003",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-jessa-ordiales",
+   "name": "Ma. Jessa Ordiales",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "15",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/ORDIALES-HSH-OT.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OP",
+    "School": "De La Salle University",
+    "Birthday": "12/14/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "francis-yveian-orpiano",
+   "name": "Francis Yveian Orpiano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ORPIANO-YVEIAN.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Concordia University of Edmonton (CA)",
+    "Birthday": "10/02/2004",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "marjorie-orpilla",
+   "name": "Marjorie Orpilla",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "9",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/9-ORPILLA.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "Immaculada Concepcion College",
+    "Birthday": "09/24/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mylene-paat-rezanova",
+   "name": "Mylene Paat-Rezanova",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/PAAT-FFF-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "OP",
+    "School": "Adamson University",
+    "Birthday": "04/05/1994",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "myla-pablo",
+   "name": "Myla Pablo",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "8",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PABLO-NXL-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "09/12/1993",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "genie-pabulayan",
+   "name": "Genie Pabulayan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PABULAYAN-UAA.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mary-remy-joy-palma",
+   "name": "Mary Remy Joy Palma",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "16",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PALMA-FFF-AFCPS.png",
+   "info": {
+    "Height": "177CM",
+    "Position": "MB",
+    "School": "FEU",
+    "Birthday": "09/08/1995",
+    "Birth Place": "Apalit, Pampanga"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dell-palomata",
+   "name": "Dell Palomata",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "13",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PALOMATA-HSH-OT.png",
+   "info": {
+    "Height": "190CM",
+    "Position": "MB",
+    "School": "University of St. La Salle Bacolod",
+    "Birthday": "11/01/1995",
+    "Birth Place": "Lupit Batan Aklan"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jeannette-panaga",
+   "name": "Jeannette Panaga",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "6",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PANAGA-CCS-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "DLS-CSB",
+    "Birthday": "07/31/1994",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "erin-may-pangilinan",
+   "name": "Erin May Pangilinan",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "16",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PANGILINAN-CCS-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "National University",
+    "Birthday": "10/12/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "florize-ann-papa",
+   "name": "Florize Ann Papa",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "28",
+   "position": "OPS",
+   "photo": "https://dashboard.pvl.ph/assets/players/28-PAPA.png",
+   "info": {
+    "Height": "",
+    "Position": "OPS",
+    "School": "Far Eastern University",
+    "Birthday": "11/03/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "donnalyn-mae-paralejas",
+   "name": "Donnalyn Mae Paralejas",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "10",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/PARALEJAS-CCS-AFCPS.png",
+   "info": {
+    "Height": "158CM",
+    "Position": "S",
+    "School": "Arellano University",
+    "Birthday": "05/10/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "gayle-pascual",
+   "name": "Gayle Pascual",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "9",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PASCUAL-GTH-AFCPS.png",
+   "info": {
+    "Height": "169CM",
+    "Position": "OH",
+    "School": "CSB",
+    "Birthday": "09/03/1999",
+    "Birth Place": "Bulacan"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lorraine-b-peca-a",
+   "name": "Lorraine B. Pecaña",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "17",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PECANA-CMF-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "MB",
+    "School": "Arellano University",
+    "Birthday": "04/21/2001",
+    "Birth Place": "Pililla Rizal"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "renee-lou-pe-afiel",
+   "name": "Renee Lou Peñafiel",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "22",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PENAFIEL-FFF-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "07/26/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-bernadett-pepito",
+   "name": "Ma. Bernadett Pepito",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "14",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/PEPITO-CAP-AFCPS.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "University of Santo Tomas",
+    "Birthday": "10/27/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jonna-chris-perdido",
+   "name": "Jonna Chris Perdido",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "13",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PERDIDO-FFF-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "12/22/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ivy-jisel-a-perez",
+   "name": "Ivy Jisel A. Perez",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/PEREZ-CMF-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "S",
+    "School": "National University",
+    "Birthday": "02/13/1995",
+    "Birth Place": "Batangas City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chiara-may-permentilla",
+   "name": "Chiara May Permentilla",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "9",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PERMENTILLA-NXL-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "11/26/1997",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mar-jana-phillips",
+   "name": "Mar-Jana Phillips",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "13",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PHILLIPS-NXL-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "Juniata College",
+    "Birthday": "06/15/1995",
+    "Birth Place": "Carson"
+   },
+   "bio": "Came from a basketball family and didn't start playing volleyball until I was 16 years old. Played volleyball at Juniata College in Pennsylvania then right after that I moved to the Philippine to start my pro career. Got drafted to play in Korea in 2023 and had a short stint with the Philippines national team . I love playing video games and exploring new cities or cafes on my off time."
+  },
+  {
+   "slug": "shiela-marie-pineda",
+   "name": "Shiela Marie Pineda",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/PINEDA-NXL-AFCPS.png",
+   "info": {
+    "Height": "162CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "01/21/1991",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rose-joy-pinuela",
+   "name": "Rose Joy Pinuela",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PINUELA-ROSEJOY.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Olivarez College",
+    "Birthday": "12/16/1985",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alexa-polidario",
+   "name": "Alexa Polidario",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "1",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/POLIDARIO_-_ABM.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "tonnie-rose-f-ponce",
+   "name": "Tonnie Rose F. Ponce",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "16",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/PONCE-CMF-AFCPS.png",
+   "info": {
+    "Height": "157CM",
+    "Position": "L",
+    "School": "Adamson University",
+    "Birthday": "10/31/1996",
+    "Birth Place": "Orani, Bataan"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "bernadeth-pons",
+   "name": "Bernadeth Pons",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "19",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CCS-Pons.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Far Eastern University",
+    "Birthday": "10/19/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "aiza-maizo-pontillas",
+   "name": "Aiza Maizo Pontillas",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/PONTILLAS-GTH-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "OP",
+    "School": "University of Santo Tomas",
+    "Birthday": "02/29/1988",
+    "Birth Place": "Northern Samar"
+   },
+   "bio": "Volleyball is life for now"
+  },
+  {
+   "slug": "jovielyn-grace-prado",
+   "name": "Jovielyn Grace Prado",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "19",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/PRADO-HSH-OT.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Arellano University",
+    "Birthday": "07/30/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ela-marjanna-raagas",
+   "name": "Ela Marjanna Raagas",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "19",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/RAAGAS-FFF-OT.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "S",
+    "School": "De La Salle University",
+    "Birthday": "03/12/2004",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "erika-raagas",
+   "name": "Erika Raagas",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "11",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/RAAGAS-GTH-AFCPS.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OH",
+    "School": "Ateneo De Manila University",
+    "Birthday": "03/30/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "katrina-racelis",
+   "name": "Katrina Racelis",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Racelis-gerflor.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Mapua University",
+    "Birthday": "7/5/1995",
+    "Birth Place": "Bulacan"
+   },
+   "bio": "Hi, I’m Kat. I’m a TVC Model, a Livestreamer and a Professional Volleyball Player. I am fun to be with. I’m talkative when I’m comfortable with people around me. I’m an optimistic person, but sometimes it depends on the situation. HAHA. I love foods!!!"
+  },
+  {
+   "slug": "alexandra-mari-rafael",
+   "name": "Alexandra Mari Rafael",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/BPL_10_Rafael,_A.png",
+   "info": {
+    "Height": "178",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "nathalie-nicole-ramacula",
+   "name": "Nathalie Nicole Ramacula",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/Ramacula-DRAFT.png",
+   "info": {
+    "Height": "154.00",
+    "Position": "L / S",
+    "School": "Red River College Polytechnic",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jessma-clarice-ramos",
+   "name": "Jessma Clarice Ramos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/RAMOS-ftl.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mika-aereen-reyes",
+   "name": "Mika Aereen Reyes",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "3",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/REYES-HSH-OT.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "DLSU Manila",
+    "Birthday": "06/21/1994",
+    "Birth Place": "Manila"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alohi-robins-hardy",
+   "name": "Alohi Robins-Hardy",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "1",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROBINS-HARDY-FFF-AFCPS.png",
+   "info": {
+    "Height": "191CM",
+    "Position": "S/C",
+    "School": "Brigham Young University",
+    "Birthday": "11/30/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "princess-robles",
+   "name": "Princess Robles",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "7",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROBLES-ZUS-AFCPS.png",
+   "info": {
+    "Height": "164CM",
+    "Position": "OH",
+    "School": "National University",
+    "Birthday": "06/07/1999",
+    "Birth Place": "Iloilo"
+   },
+   "bio": "Simple feels right"
+  },
+  {
+   "slug": "suzane-roces",
+   "name": "Suzane Roces",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "3",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/PRL-3-Roces,-S.png",
+   "info": {
+    "Height": "178",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "floremel-rodriguez",
+   "name": "Floremel Rodriguez",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "4",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/RODRIGUEZ-CCS-AFCPS.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OP",
+    "School": "SWU",
+    "Birthday": "08/29/1996",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "seth-marione-rodriguez",
+   "name": "Seth Marione Rodriguez",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "7",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/RODRIGUEZ-HSH-OT.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "University of the East",
+    "Birthday": "09/22/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "rachelle-roldan",
+   "name": "Rachelle Roldan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROLDAN2-ctc.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "louie-romero",
+   "name": "Louie Romero",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "17",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROMERO-FFF-AFCPS.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "05/07/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cherry-ann-r-rondina---rosales",
+   "name": "Cherry Ann R. Rondina - Rosales",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "18",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/CMF-Rondina.png",
+   "info": {
+    "Height": "168CM",
+    "Position": "OH",
+    "School": "University of Santo Tomas",
+    "Birthday": "09/04/1996",
+    "Birth Place": "Cebu City"
+   },
+   "bio": "Cherry Ann Rondina born September 4, 1996 popularly known as Sisi Rondina, is a Filipino indoor and beach volleyball playercurrently playing for the Choco Mucho Flying Titans at the Premier Volleyball League."
+  },
+  {
+   "slug": "france-elize-ronquillo",
+   "name": "France Elize Ronquillo",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "13",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/RONQUILLO-CAP-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH",
+    "School": "National University",
+    "Birthday": "09/15/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "may-jeannalyn-roque",
+   "name": "May Jeannalyn Roque",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/ROQUE-MAY.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Adamson University",
+    "Birthday": "07/08/1997",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jhona-rosal",
+   "name": "Jhona Rosal",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "4",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Rosal-gerflord-Removed.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jonah-sabete-escamillan",
+   "name": "Jonah Sabete-Escamillan",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "20",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SABETE-NXL-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Bulacan State University",
+    "Birthday": "01/29/1994",
+    "Birth Place": "Kabankalan City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jesska-ezrah-sacay",
+   "name": "Jesska Ezrah Sacay",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/5-SACAY.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Immaculada Concepcion College",
+    "Birthday": "08/07/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chie-saet",
+   "name": "Chie Saet",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "24",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/SAET-ZUS-AFCPS.png",
+   "info": {
+    "Height": "164CM",
+    "Position": "S",
+    "School": "De La Salle University",
+    "Birthday": "11/24/1984",
+    "Birth Place": "Manila"
+   },
+   "bio": "Never give up"
+  },
+  {
+   "slug": "carmel-june-saga",
+   "name": "Carmel June Saga",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/FTL-12-SAGA.png",
+   "info": {
+    "Height": "164CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cristina-salak",
+   "name": "Cristina Salak",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "1",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/womensplaceholdernew.png",
+   "info": {
+    "Height": "",
+    "Position": "",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "kate-santiago",
+   "name": "Kate Santiago",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "9",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/SANTIAGO-ZUS-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OP",
+    "School": "Adamson University",
+    "Birthday": "01/26/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "erika-mae-santos",
+   "name": "Erika Mae Santos",
+   "code": "CAP",
+   "team": "Capital1 Solar Spikers",
+   "number": "25",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/SANTOS-CAP-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OP",
+    "School": "DLSU (AB-SPM)",
+    "Birthday": "10/25/1999",
+    "Birth Place": "Angeles City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "remcel-joyce-santos",
+   "name": "Remcel Joyce Santos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "22",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/R.Santos-DRAFT.png",
+   "info": {
+    "Height": "185.00",
+    "Position": "MB",
+    "School": "University Of the East - Manila",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "katherine-santos",
+   "name": "Katherine Santos",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "41",
+   "position": "OS",
+   "photo": "https://dashboard.pvl.ph/assets/players/41-SANTOS.png",
+   "info": {
+    "Height": "",
+    "Position": "OS",
+    "School": "San Sebastian College",
+    "Birthday": "02/02/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "pia-gabrielle-sarmiento",
+   "name": "Pia Gabrielle Sarmiento",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "19",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/Sarmiento-gerflor.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "L/C",
+    "School": "Lyceum of the Philippine",
+    "Birthday": "02/19/1996",
+    "Birth Place": "Manila"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "risa-sato---joson",
+   "name": "Risa Sato - Joson",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "6",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Sato-AKA-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "National University",
+    "Birthday": "10/04/1994",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "wendy-anne-semana",
+   "name": "Wendy Anne Semana",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/SEMANA-PLD.png",
+   "info": {
+    "Height": "160CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "clara-luciana-serrano",
+   "name": "Clara Luciana Serrano",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/SERRANO-CLARA.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "Old College (CA)",
+    "Birthday": "04/08/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "mereophe-sharma",
+   "name": "Mereophe Sharma",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "2",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Sharma-AKA-AFCPS.png",
+   "info": {
+    "Height": "179CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "04/27/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "sophia-denise-sindayen",
+   "name": "Sophia Denise Sindayen",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "38",
+   "position": "OPS",
+   "photo": "https://dashboard.pvl.ph/assets/players/38-SINDAYEN.png",
+   "info": {
+    "Height": "",
+    "Position": "OPS",
+    "School": "De La Salle University",
+    "Birthday": "01/06/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jamie-solina",
+   "name": "Jamie Solina",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "23",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/Solina-DRAFT.png",
+   "info": {
+    "Height": "157.00",
+    "Position": "S",
+    "School": "Marinduque State University",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "grethcel-soltones",
+   "name": "Grethcel Soltones",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "5",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Soltones-AKA-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "San Sebastian College-Recoletos Manila",
+    "Birthday": "09/05/1995",
+    "Birth Place": "Cebu"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "baby-jyne-sore-o",
+   "name": "Baby Jyne Soreño",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "8",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Soreno-AKA-AFCPS.png",
+   "info": {
+    "Height": "",
+    "Position": "OP",
+    "School": "De La Salle University",
+    "Birthday": "07/09/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "christine-joy-soyud",
+   "name": "Christine Joy Soyud",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "12",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Soyud-AKA-AFCPS.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "OP",
+    "School": "Adamson University",
+    "Birthday": "12/27/1995",
+    "Birth Place": "Bago City Negros Occidental"
+   },
+   "bio": "\"Christine Joy \"\"Eli\"\" Soyud, Volleyball player born in Bago City Negros Occidental. She values discipline, teamwork, and continuous growth, both as an athlete and as a person. With a positive mindset and dedication to her goals, she aims to keep improving and make a meaningful impact in everything she does. Professional Career PVL Press Corps - Most Improved Player (2024-2025) Collegiate Career De La Salle University - UAAP Season 77 Silver medalist (2015) - UAAP Season 78 Champion (2016) Adamson University PVL Collegiate Conference - 1st Best Outside Spiker (2017) - Best Opposite Spiker (2018) - PVL Collegiate Conference Bronze (2018)\""
+  },
+  {
+   "slug": "joyce-sta-rita",
+   "name": "Joyce Sta. Rita",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "17",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/PLD_17_Sta_Rita,_J.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "MB",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chenie-tagaod",
+   "name": "Chenie Tagaod",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "3",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tagaod-AKA-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OP",
+    "School": "Far Eastern University",
+    "Birthday": "01/22/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "roxanne-tan",
+   "name": "Roxanne Tan",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TAN-ROXANNE.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "University of San Jose Recoletos",
+    "Birthday": "10/06/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lea-rizel-tapang",
+   "name": "Lea Rizel Tapang",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/TAPANG-LEA-RIZEL.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "Colegio De San Juan Letran",
+    "Birthday": "12/17/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maxinne-joyce-tayag",
+   "name": "Maxinne Joyce Tayag",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "46",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tayag-DRAFT.png",
+   "info": {
+    "Height": "164.00",
+    "Position": "OH",
+    "School": "San Beda University",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "margarita-anna-marie-tejada",
+   "name": "Margarita Anna Marie Tejada",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "10",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/SLR_10_Tejada,_M.png",
+   "info": {
+    "Height": "166",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jellie-tempiatura",
+   "name": "Jellie Tempiatura",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "24",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TEMPIATURA-NXL-OT.png",
+   "info": {
+    "Height": "152CM",
+    "Position": "L",
+    "School": "Adamson University",
+    "Birthday": "07/24/1997",
+    "Birth Place": "Iligan City"
+   },
+   "bio": "Life goes on"
+  },
+  {
+   "slug": "ernestine-grace-tiamzon",
+   "name": "Ernestine Grace Tiamzon",
+   "code": "AKA",
+   "team": "Akari Chargers",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tiamzon-AKA-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "OH",
+    "School": "",
+    "Birthday": "05/04/1997",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "katrina-mae-d-tolentino",
+   "name": "Katrina Mae D. Tolentino",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "10",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/TOLENTINO-CMF-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "01/27/1995",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "julyana-tolentino",
+   "name": "Julyana Tolentino",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "5",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/TOLENTINO-NXL-AFCPS.png",
+   "info": {
+    "Height": "179CM",
+    "Position": "S",
+    "School": "De La Salle University",
+    "Birthday": "07/08/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lorene-grace-m-toring",
+   "name": "Lorene Grace M. Toring",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "20",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/TORING-CMF-AFCPS.png",
+   "info": {
+    "Height": "180CM",
+    "Position": "MB",
+    "School": "Adamson University",
+    "Birthday": "02/17/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "sheena-angela-toring",
+   "name": "Sheena Angela Toring",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "5",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/TORING-CCS-AFCPS.png",
+   "info": {
+    "Height": "178CM",
+    "Position": "MB",
+    "School": "National University",
+    "Birthday": "05/08/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "aleiah-torres",
+   "name": "Aleiah Torres",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "24",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TORRES-CCS-AFCPS.png",
+   "info": {
+    "Height": "159CM",
+    "Position": "L",
+    "School": "Brock University",
+    "Birthday": "09/24/2001",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "gerlie-jennifer-trilles",
+   "name": "Gerlie Jennifer Trilles",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/TRILLES-GERLIE-JENNIFER.png",
+   "info": {
+    "Height": "",
+    "Position": "OH",
+    "School": "CIT Colleges of Paniqui Foundation Inc",
+    "Birthday": "11/19/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "glaudine-troncoso",
+   "name": "Glaudine Troncoso",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "5",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/TRONCOSO-ZUS-AFCPS.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OP",
+    "School": "Central Philippines University",
+    "Birthday": "10/13/1997",
+    "Birth Place": "Iloilo City"
+   },
+   "bio": "2023 - Philippine National Player | 2019 - 2021 Sta Lucia Team | 2022 - 2024 Cignal Team | 2025 - Present Zus Team"
+  },
+  {
+   "slug": "menchie-tubiera",
+   "name": "Menchie Tubiera",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "7",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/Tubiera-Gerflor.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Arellano University",
+    "Birthday": "11/1/1993",
+    "Birth Place": "Pasay City"
+   },
+   "bio": "I'd rather be hated for who I am, than love me for I am not."
+  },
+  {
+   "slug": "honey-royse-tubino",
+   "name": "Honey Royse Tubino",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "15",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/TUBINO-FFF-AFCPS.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "OH",
+    "School": "University of Perpetual Help System Dalta - Laspin",
+    "Birthday": "01/12/1993",
+    "Birth Place": "Zamboanga City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "trisha-tubu",
+   "name": "Trisha Tubu",
+   "code": "FFF",
+   "team": "Farm Fresh Foxies",
+   "number": "12",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/TUBU-FFF-AFCPS.png",
+   "info": {
+    "Height": "174CM",
+    "Position": "OP",
+    "School": "Adamson University",
+    "Birthday": "10/24/2000",
+    "Birth Place": "Dagupan City"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "janeth-tulang",
+   "name": "Janeth Tulang",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "14",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/14-TULANG.png",
+   "info": {
+    "Height": "",
+    "Position": "S",
+    "School": "Lyceum of the Philippines University",
+    "Birthday": "03/15/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jerrymie-ann-turaray",
+   "name": "Jerrymie Ann Turaray",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "0",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/TURARAY-JEMIE.png",
+   "info": {
+    "Height": "",
+    "Position": "L",
+    "School": "National University",
+    "Birthday": "08/12/1999",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "christine-ubaldo",
+   "name": "Christine Ubaldo",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "12",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/UBALDO-CMF-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "S",
+    "School": "Far Eastern University",
+    "Birthday": "10/17/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "chrislyn-uy",
+   "name": "Chrislyn Uy",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "12",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/BMA_12_Uy,_C.png",
+   "info": {
+    "Height": "166CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "alyssa-valdez",
+   "name": "Alyssa Valdez",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "2",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/VALDEZ-CCS-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH/C",
+    "School": "ADMU",
+    "Birthday": "06/29/1993",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "brooke-makena-van-sickle",
+   "name": "Brooke Makena Van Sickle",
+   "code": "NXL",
+   "team": "Nxled Chameleons",
+   "number": "10",
+   "position": "",
+   "photo": "https://dashboard.pvl.ph/assets/players/VAN-SICKLE-NXL-AFCPS.png",
+   "info": {
+    "Height": "172CM",
+    "Position": "OH/C",
+    "School": "University of Hawaii",
+    "Birthday": "03/22/1998",
+    "Birth Place": "Hilo, Hawaii"
+   },
+   "bio": "\"Born in Hilo, Hawaii. Grew up in Battle Ground, Washington. Started playing volleyball at 8 yrs old. Played both indoor and beach volleyball in college. Went to the University of Oregon 2016-2019, transferred to University of Hawaii 2019. Graduated from University of Hawaii in 2023. Played professional indoor volleyball in Limassol, Cyprus (Europe) Fall 2023 before transferring to Philippines.\""
+  },
+  {
+   "slug": "rosemarie-vargas",
+   "name": "Rosemarie Vargas",
+   "code": "CCS",
+   "team": "Creamline Cool Smashers",
+   "number": "17",
+   "position": "OH",
+   "photo": "https://dashboard.pvl.ph/assets/players/VARGAS-CCS-AFCPS.png",
+   "info": {
+    "Height": "170CM",
+    "Position": "OH",
+    "School": "Far Eastern University",
+    "Birthday": "12/12/1992",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "karen-verdeflor",
+   "name": "Karen Verdeflor",
+   "code": "ZUS",
+   "team": "Zus Coffee Thunderbelles",
+   "number": "25",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/VERDEFLOR-ZUS-AFCPS.png",
+   "info": {
+    "Height": "155CM",
+    "Position": "L",
+    "School": "Adamson University",
+    "Birthday": "09/24/2000",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dolly-grace-verzosa",
+   "name": "Dolly Grace Verzosa",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "16",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/VERZOSA-GTH-AFCPS.png",
+   "info": {
+    "Height": "165CM",
+    "Position": "L",
+    "School": "",
+    "Birthday": "03/10/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "camille-victoria",
+   "name": "Camille Victoria",
+   "code": "GTH",
+   "team": "Galeries Tower Highrisers",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/VICTORIA-GTH-AFCPS.png",
+   "info": {
+    "Height": "183CM",
+    "Position": "MB",
+    "School": "UST",
+    "Birthday": "12/26/1999",
+    "Birth Place": "Concepcion Tarlac"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "dea-pauline-villamor",
+   "name": "Dea Pauline Villamor",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "49",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/Villamor-DRAFT.png",
+   "info": {
+    "Height": "155.00",
+    "Position": "L",
+    "School": "University Of the East",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "jen-kylene-f-villegas",
+   "name": "Jen Kylene F. Villegas",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "14",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/VILLEGAS-CMF-OT.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "MB",
+    "School": "Adamson University",
+    "Birthday": "06/20/2002",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "caitlin-viray",
+   "name": "Caitlin Viray",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "24",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/VIRAY-CMF-AFCPS.png",
+   "info": {
+    "Height": "171CM",
+    "Position": "OP",
+    "School": "UST",
+    "Birthday": "04/12/1998",
+    "Birth Place": "Manila"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "maria-nieza-viray",
+   "name": "Maria Nieza Viray",
+   "code": "HSH",
+   "team": "Pldt Home Fiber High Speed Hitters",
+   "number": "1",
+   "position": "L",
+   "photo": "https://dashboard.pvl.ph/assets/players/VIRAY-HSH-OT.png",
+   "info": {
+    "Height": "163CM",
+    "Position": "L",
+    "School": "San Beda University",
+    "Birthday": "02/12/1999",
+    "Birth Place": "San Carlos City Pangasinan"
+   },
+   "bio": ""
+  },
+  {
+   "slug": "cherry-may-vivas",
+   "name": "Cherry May Vivas",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "5",
+   "position": "OP",
+   "photo": "https://dashboard.pvl.ph/assets/players/CHD_5_Vivas,_C.png",
+   "info": {
+    "Height": "175CM",
+    "Position": "OP",
+    "School": "",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "ma-deanna-izabella-a-wong",
+   "name": "Ma. Deanna Izabella A. Wong",
+   "code": "CMF",
+   "team": "Choco Mucho Flying Titans",
+   "number": "3",
+   "position": "S",
+   "photo": "https://dashboard.pvl.ph/assets/players/WONG-CMF-AFCPS.png",
+   "info": {
+    "Height": "173CM",
+    "Position": "S",
+    "School": "",
+    "Birthday": "07/18/1998",
+    "Birth Place": ""
+   },
+   "bio": ""
+  },
+  {
+   "slug": "lovely-zapf",
+   "name": "Lovely Zapf",
+   "code": "PVL",
+   "team": "Free Agents",
+   "number": "28",
+   "position": "MB",
+   "photo": "https://dashboard.pvl.ph/assets/players/Zapf-DRAFT.png",
+   "info": {
+    "Height": "172.00",
+    "Position": "MB",
+    "School": "De La Salle University - Dasmariñas",
+    "Birthday": "",
+    "Birth Place": ""
+   },
+   "bio": ""
+  }
+ ],
+ "teams": {
+  "CAP": {
+   "name": "Capital1 Solar Spikers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/Capital1SolarSpikers_Logo_HiRes_8Rays.png"
+  },
+  "FFF": {
+   "name": "Farm Fresh Foxies",
+   "logo": "https://dashboard.pvl.ph/assets/logo/FarmFresh_200x200.png"
+  },
+  "AKA": {
+   "name": "Akari Chargers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/web-akari.png"
+  },
+  "PVL": {
+   "name": "Free Agents",
+   "logo": "https://dashboard.pvl.ph/assets/logo/FreeAgent.png"
+  },
+  "NXL": {
+   "name": "Nxled Chameleons",
+   "logo": "https://dashboard.pvl.ph/assets/logo/NXC.png"
+  },
+  "HSH": {
+   "name": "Pldt Home Fiber High Speed Hitters",
+   "logo": "https://dashboard.pvl.ph/assets/logo/PLDT-highspeed-logo.png"
+  },
+  "GTH": {
+   "name": "Galeries Tower Highrisers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/GTH.png"
+  },
+  "CMF": {
+   "name": "Choco Mucho Flying Titans",
+   "logo": "https://dashboard.pvl.ph/assets/logo/choco.png"
+  },
+  "ZUS": {
+   "name": "Zus Coffee Thunderbelles",
+   "logo": "https://dashboard.pvl.ph/assets/logo/ZusCoffee.png"
+  },
+  "CCS": {
+   "name": "Creamline Cool Smashers",
+   "logo": "https://dashboard.pvl.ph/assets/logo/creamline.png"
+  }
+ }
+}
