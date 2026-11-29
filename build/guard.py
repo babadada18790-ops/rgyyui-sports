@@ -17,6 +17,7 @@ import glob
 import json
 import os
 import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
@@ -42,6 +43,28 @@ def read_json(path, default=None):
             return json.load(fh)
     except Exception:
         return default
+
+
+def _atomic_write_json(path, obj):
+    """Write JSON atomically: temp file in the same dir, then os.replace.
+
+    A crash mid-write of a plain open(path, 'w') leaves a truncated file
+    that the next run would read as a corrupt (i.e. missing) baseline.
+    """
+    d = os.path.dirname(path)
+    fd, tmp = tempfile.mkstemp(dir=d, prefix=".baseline.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w") as fh:
+            json.dump(obj, fh, indent=1)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp, path)
+    except Exception:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def main():
@@ -87,7 +110,22 @@ def main():
             "{} PVL player pages for {} players in site_data.json".format(pvl_players, expect_pvl)
         )
 
-    baseline = read_json(BASELINE, None)
+    # The baseline is the floor the build is compared against. A missing,
+    # corrupt or empty baseline must fail the deploy, never silently
+    # bootstrap: bootstrapping would let a degraded build set its own floor
+    # and then get committed as the new normal. A corrupt baseline is always
+    # fatal; a first-ever bootstrap is an explicit opt-in (GUARD_ALLOW_BOOTSTRAP=1).
+    baseline = None
+    if os.path.isfile(BASELINE):
+        try:
+            with open(BASELINE) as fh:
+                baseline = json.load(fh)
+        except Exception:
+            print("GUARD_FAIL data/page_baseline.json is corrupt - refusing to deploy")
+            return 1
+        if not isinstance(baseline, dict) or not baseline:
+            print("GUARD_FAIL data/page_baseline.json is empty or invalid - refusing to deploy")
+            return 1
     if baseline:
         for key, now, was in (
             ("html pages", total, baseline.get("total_html")),
@@ -114,21 +152,26 @@ def main():
         return 1
 
     # First successful run with no baseline yet: record it for the next build.
-    if not baseline:
-        with open(BASELINE, "w") as fh:
-            json.dump(
-                {
-                    "total_html": total,
-                    "sitemap_urls": urls,
-                    "nba_players": nba_players,
-                    "pvl_players": pvl_players,
-                    "nba_games": nba_games,
-                    "pvl_games": pvl_games,
-                },
-                fh,
-                indent=1,
-            )
-        print("baseline written to data/page_baseline.json")
+    # Explicit opt-in only (GUARD_ALLOW_BOOTSTRAP=1) - a missing baseline
+    # fails the deploy by default, and the write is atomic so a crash cannot
+    # manufacture the corrupt-baseline trigger for the next run.
+    if baseline is None:
+        if not os.environ.get("GUARD_ALLOW_BOOTSTRAP"):
+            print("GUARD_FAIL data/page_baseline.json is missing - refusing to deploy")
+            print("Set GUARD_ALLOW_BOOTSTRAP=1 to bootstrap the baseline on purpose.")
+            return 1
+        _atomic_write_json(
+            BASELINE,
+            {
+                "total_html": total,
+                "sitemap_urls": urls,
+                "nba_players": nba_players,
+                "pvl_players": pvl_players,
+                "nba_games": nba_games,
+                "pvl_games": pvl_games,
+            },
+        )
+        print("baseline written to data/page_baseline.json (explicit bootstrap)")
 
     print("GUARD_OK")
     return 0

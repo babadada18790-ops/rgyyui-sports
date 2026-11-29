@@ -117,5 +117,15 @@ def main():
     json.dump(report, open(os.path.join(ROOT, "data", "verify.json"), "w"), indent=1)
     print("\nREPORT", json.dumps(report, indent=1)[:800])
 
+    # Fail closed: any defect stops the deploy (update.sh runs under
+    # set -euo pipefail, so a nonzero exit aborts before deploy.sh).
+    problems = (len(missing) + len(not_in_sm) + len(cjk_hits)
+                + len(broken) + noh1 + len(dup_t) + len(dup_c))
+    if problems:
+        print(f"\nVERIFY_FAIL {problems} problem(s) - build not deployed")
+        return 1
+    print("\nVERIFY_OK")
+    return 0
+
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

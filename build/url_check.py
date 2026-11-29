@@ -40,8 +40,11 @@ def built_urls():
 def main():
     baseline = load_baseline()
     if baseline is None:
-        print("URL_CHECK_SKIP data/url_baseline.txt not found")
-        return 0
+        print("URL_FAIL data/url_baseline.txt not found - refusing to deploy")
+        return 1
+    if not baseline:
+        print("URL_FAIL data/url_baseline.txt is empty - refusing to deploy")
+        return 1
     if not os.path.isdir(DIST):
         print("URL_FAIL dist/ does not exist - nothing was built")
         return 1

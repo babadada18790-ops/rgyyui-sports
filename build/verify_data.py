@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cross-check generated pages against the raw snapshots (20 NBA + 20 PVL games)."""
-import os, re, json, random, glob, html, datetime
+import os, re, json, random, glob, html, datetime, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
@@ -35,7 +35,15 @@ def main():
     # ---- NBA: compare page vs raw scoreboard snapshot
     nba = DATA["nba"]["games"]
     finals = [g for g in nba if g["state"] == "final"]
-    sample = random.sample(finals, 20)
+    # Only games whose raw scoreboard snapshot is on disk can be checked.
+    # snapshots/nba_scoreboard/ only covers the trailing fetch window, so a
+    # season-wide sample would report "event not in raw" for most games and
+    # this gate could never pass on a healthy build. Sample from the
+    # checkable pool instead; the check stays a 20-game spot check.
+    pool = [g for g in finals if g["id"] in RAW_INDEX]
+    if not pool:
+        print("WARNING: no finals with raw snapshots - NBA score check skipped")
+    sample = random.sample(pool, min(20, len(pool)))
     for g in sample:
         path = os.path.join(DIST, "nba-games", f"{g['away']['slug']}-vs-{g['home']['slug']}-{g['date']}", "index.html")
         if not os.path.exists(path):
@@ -123,6 +131,13 @@ def main():
     json.dump(out, open(os.path.join(ROOT, "data", "verify_data.json"), "w"), indent=1, default=str)
     print(json.dumps(out, indent=1, default=str)[:1200])
 
+    # Fail closed: any defect stops the deploy.
+    if errors or pvl_errors or tz_bad or thin:
+        print("VERIFY_DATA_FAIL - build not deployed")
+        return 1
+    print("VERIFY_DATA_OK")
+    return 0
+
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

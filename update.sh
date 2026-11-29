@@ -60,6 +60,7 @@ python3 build/site.py
 
 # 4) checks - fail fast before deploying
 python3 build/verify.py | tail -6
+python3 build/verify_data.py
 python3 build/guard.py
 python3 build/url_check.py
 
