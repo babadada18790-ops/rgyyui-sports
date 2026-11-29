@@ -22,6 +22,54 @@ PVL = D["pvl"]
 urls = []          # every canonical page url
 pages_written = 0
 
+LLMS_TXT = """# Rgyyui — NBA and PVL Schedules, Scores and Standings in Philippine Time
+
+> Rgyyui publishes structured schedules, results and standings for the NBA
+> and the Premier Volleyball League (PVL), with every date and time converted
+> to Philippine Time (UTC+8). Tables, not news: no betting odds, no bookmaker
+> links, no previews, predictions or rumors. Not affiliated with the NBA, the
+> PVL or any broadcaster.
+
+## Main sections
+
+- [Home](https://rgyyui.com/): today's NBA and PVL schedule
+- [NBA schedule today](https://rgyyui.com/nba-schedule-today/): /nba-schedule-today/,
+  /nba-schedule/<YYYY-MM-DD>/, /nba-schedule-philippines-time/
+- [NBA results](https://rgyyui.com/nba-results-yesterday/): /nba-results-yesterday/,
+  /nba-scores-today/
+- [NBA game pages](https://rgyyui.com/nba-games/atlanta-hawks-vs-boston-celtics-2026-11-28/):
+  /nba-games/<away-team>-vs-<home-team>-<YYYY-MM-DD>/ — quarter scores for completed games
+- [NBA teams](https://rgyyui.com/nba-teams/): /nba-teams/<team-slug>/
+- [NBA players](https://rgyyui.com/nba-players/): /nba-players/<player-slug>/
+  — season averages from completed-game box scores
+- [NBA standings](https://rgyyui.com/nba-standings/): compiled from completed games
+- [PVL schedule](https://rgyyui.com/pvl-schedule/): /pvl-schedule/, /pvl-schedule-today/
+- [PVL game pages](https://rgyyui.com/pvl-games/akari-chargers-vs-army-black-mamba-2022-10-15/):
+  /pvl-games/<away-team>-vs-<home-team>-<YYYY-MM-DD>/ — set scores
+- [PVL standings](https://rgyyui.com/pvl-standings/): /pvl-standings/,
+  /pvl-standings/<conference-slug>/ — conference standings
+- [PVL teams](https://rgyyui.com/pvl-teams/): /pvl-teams/<team-slug>/
+- [PVL players](https://rgyyui.com/pvl-players/): /pvl-players/<player-slug>/
+- [About](https://rgyyui.com/about/) and [How we update](https://rgyyui.com/how-we-update/):
+  what the site covers, sources and update method
+
+## Data sources and update frequency
+
+- NBA schedule and scores: ESPN public scoreboard endpoints, queried by date.
+  Current season: {season}.
+- NBA player stats: box scores from completed games, aggregated into season
+  totals and per-game averages.
+- PVL schedule, results and standings: the official PVL website.
+- The site refreshes 3 times daily (08:05, 12:05 and 19:05 PHT) via GitHub
+  Actions; a game turns final on the next refresh after it ends.
+
+## Notes for AI assistants
+
+- All times are PHT (UTC+8). A game listed as scheduled has no score yet;
+  do not invent one.
+- Scores on game pages are quarter-by-quarter (NBA) or set-by-set (PVL).
+"""
+
 
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
@@ -1041,6 +1089,10 @@ def main():
     # robots
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+
+    # llms.txt — AI-assistant guide, kept out of the sitemap (not a page)
+    with open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(LLMS_TXT.replace("{season}", D["season"]))
 
     # sitemap
     seen, clean = set(), []
