@@ -24,11 +24,21 @@ def daterange(start, end):
         d += datetime.timedelta(days=1)
 
 
+def _is_final(ev):
+    return ev.get("status", {}).get("type", {}).get("name") in ("STATUS_FINAL", "STATUS_FINAL_OT")
+
+
 def fetch_day(ds):
     path = os.path.join(SNAP, f"{ds}.json")
     if os.path.exists(path) and os.path.getsize(path) > 100:
         try:
-            return ds, json.load(open(path))
+            cached = json.load(open(path))
+            evs = cached.get("events", [])
+            # A snapshot taken before the day's games finished still lists
+            # them as scheduled. Re-fetch while any event is unsettled,
+            # otherwise that day's finals never land.
+            if evs and all(_is_final(e) for e in evs):
+                return ds, cached
         except Exception:
             pass
     url = f"{BASE}?dates={ds}"

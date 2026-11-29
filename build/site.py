@@ -442,12 +442,17 @@ def build_nba_game_pages():
         url = f"/nba-games/{a['slug']}-vs-{h['slug']}-{g['date']}/"
         title = f"{a['name']} vs {h['name']} &ndash; {long_date(g['date'])}"
         desc = f"{a['name']} at {h['name']} on {long_date(g['date'])}. Tip-off {g['time']} PHT."
+        event_status = "https://schema.org/EventScheduled"
+        if g["state"] == "final":
+            event_status = "https://schema.org/EventCompleted"
+        elif g["state"] == "postponed":
+            event_status = "https://schema.org/EventPostponed"
         schema = {
             "@context": "https://schema.org",
             "@type": "SportsEvent",
             "name": f"{a['name']} at {h['name']}",
             "startDate": g["utc"],
-            "eventStatus": "https://schema.org/EventScheduled",
+            "eventStatus": event_status,
             "location": {"@type": "Place", "name": g["venue"] or "TBD", "address": g["city"] or ""},
             "competitor": [
                 {"@type": "SportsTeam", "name": a["name"]},

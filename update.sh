@@ -2,7 +2,10 @@
 # Daily refresh: fetch changed data, rebuild, guard, deploy.
 #
 # Safe to run every day:
-#   - NBA snapshots are cached per day, so repeat runs cost nothing.
+#   - NBA snapshots are cached per day once every game is final;
+#     unsettled days are re-fetched each run, so finals land on the
+#     next run (a snapshot cached before tip-off used to stay scheduled
+#     forever - 2026-11-29 fix).
 #   - PVL only refreshes the current conference; parse_pvl.py merges into the
 #     existing archive instead of replacing it.
 #   - build/guard.py refuses to deploy if any page family shrank (the player
