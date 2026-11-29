@@ -11,9 +11,20 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event="
 
 
+def _valid_summary(p):
+    """A cached boxscore is only trusted if it parses and looks like a
+    real ESPN summary. A >500-byte error page would otherwise be kept
+    forever (the old check was size-only)."""
+    try:
+        js = json.load(open(p))
+        return isinstance(js, dict) and "boxscore" in js and "header" in js
+    except Exception:
+        return False
+
+
 def get(eid):
     p = os.path.join(SNAP, eid + ".json")
-    if os.path.exists(p) and os.path.getsize(p) > 500:
+    if os.path.exists(p) and os.path.getsize(p) > 500 and _valid_summary(p):
         return eid, True
     for a in range(3):
         try:

@@ -24,15 +24,19 @@ BEFORE_HTML=$(count_html dist)
 BEFORE_NBA=$(count_index dist/nba-players)
 BEFORE_PVL=$(count_index dist/pvl-players)
 
-# 1) NBA: today +/- 1 day (cache makes repeat runs free)
-if date -d 'yesterday' +%F >/dev/null 2>&1; then
-  YDAY=$(date -d 'yesterday' +%F)
+# 1) NBA: last 7 days + tomorrow (cache makes repeat runs free).
+#    The 7-day lookback is deliberate: a day whose games finish after it
+#    leaves a short window would otherwise stay SCHEDULED forever
+#    (ESPN date 20261127 stranded 11 games on 2026-11-28 PHT, backfilled
+#    manually 2026-11-29). Re-fetching an all-final day is a cache hit.
+if date -d '7 days ago' +%F >/dev/null 2>&1; then
+  START=$(date -d '7 days ago' +%F)
   TMRW=$(date -d 'tomorrow' +%F)
 else
-  YDAY=$(date -v-1d +%F)
+  START=$(date -v-7d +%F)
   TMRW=$(date -v+1d +%F)
 fi
-python3 fetch/fetch_nba.py "$YDAY" "$TMRW"
+python3 fetch/fetch_nba.py "$START" "$TMRW"
 python3 fetch/fetch_nba_summary.py
 
 # 2) PVL: current conference schedule + standings.
