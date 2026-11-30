@@ -977,7 +977,11 @@ def build_pvl():
         if same:
             bod += f"<h2>Other matches on {esc(long_date(g['date']))}</h2>" + pvl_match_table(same)
         bod += f'<p class="note">Data from the official PVL match schedule. Retrieved {esc(UPDATED)}.</p>'
-        page(url, re.sub("&ndash;", "-", title), desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        # NOTE: the SportsEvent schema must be passed here - page() rebuilds
+        # the <head> from the body slice, so the schema given to head() above
+        # is discarded unless it is passed through (this was missing, so PVL
+        # game pages shipped with no SportsEvent at all).
+        page(url, re.sub("&ndash;", "-", title), desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1], schema)
 
     # teams
     for t in PVL["teams"]:
