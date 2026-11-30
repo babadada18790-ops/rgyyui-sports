@@ -19,6 +19,42 @@ D = json.load(open(DATA))
 NBA = D["nba"]
 PVL = D["pvl"]
 
+
+def _h2h_wins(meetings, slug):
+    w = 0
+    for g in meetings:
+        if g["state"] != "final":
+            continue
+        hs, aws = g["home"]["score"] or 0, g["away"]["score"] or 0
+        if hs == aws:
+            continue
+        if (g["home"]["slug"] if hs > aws else g["away"]["slug"]) == slug:
+            w += 1
+    return w
+
+
+# Head-to-head test pages (50 pairs, data/h2h_pairs.json). The pair list is
+# fixed; meetings are recomputed from the current games on every build, so the
+# tables stay fresh as the season progresses. A pair with no meetings in the
+# data is skipped by build_nba_h2h (and reported).
+H2H_PAIRS = json.load(open(os.path.join(ROOT, "data", "h2h_pairs.json")))
+H2H_BY_KEY = {}
+H2H_SERIES = {}
+for _p in H2H_PAIRS:
+    _key = frozenset((_p["slug_a"], _p["slug_b"]))
+    H2H_BY_KEY[_key] = _p
+    _mt = sorted(
+        [g for g in NBA["games"] if {g["home"]["slug"], g["away"]["slug"]} == set(_key)],
+        key=lambda x: (x["date"], x["time"]),
+    )
+    _fin = [g for g in _mt if g["state"] == "final"]
+    H2H_SERIES[_key] = {
+        "meetings": _mt,
+        "final": len(_fin),
+        "wins_a": _h2h_wins(_mt, _p["slug_a"]),
+        "wins_b": _h2h_wins(_mt, _p["slug_b"]),
+    }
+
 urls = []          # every canonical page url
 pages_written = 0
 
@@ -502,10 +538,8 @@ def build_nba_game_pages():
             "startDate": g["utc"],
             "eventStatus": event_status,
             "location": {"@type": "Place", "name": g["venue"] or "TBD", "address": g["city"] or ""},
-            "competitor": [
-                {"@type": "SportsTeam", "name": a["name"]},
-                {"@type": "SportsTeam", "name": h["name"]},
-            ],
+            "homeTeam": {"@type": "SportsTeam", "name": h["name"], "url": SITE + f"/nba-teams/{h['slug']}/"},
+            "awayTeam": {"@type": "SportsTeam", "name": a["name"], "url": SITE + f"/nba-teams/{a['slug']}/"},
         }
         bod = head(re.sub("&ndash;", "-", title), desc, url, schema)
         bod += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), (g["date"], f"/nba-schedule/{g['date']}/"), (f"{a['abbr']} vs {h['abbr']}", None)])
@@ -563,6 +597,13 @@ def build_nba_game_pages():
         if nxt:
             n = nxt[0]
             bod += f'<h2>Next meeting</h2><div class="card"><a href="/nba-games/{n["away"]["slug"]}-vs-{n["home"]["slug"]}-{n["date"]}/">{esc(n["away"]["name"])} vs {esc(n["home"]["name"])} &ndash; {esc(long_date(n["date"]))}</a><br><span class="note">{esc(n["time"])} PHT &middot; {esc(n["venue"] or "Venue TBD")}</span></div>'
+        # head-to-head test page, when this pair is one of the 50
+        h2h_key = frozenset((a["slug"], h["slug"]))
+        if h2h_key in H2H_BY_KEY:
+            hp = H2H_BY_KEY[h2h_key]
+            hs = H2H_SERIES[h2h_key]
+            bod += (f'<h2>Head to head</h2><div class="card"><a href="{hp["url"]}">{esc(hp["team_a"])} vs {esc(hp["team_b"])} &ndash; all meetings</a>'
+                    f'<br><span class="note">{esc(hp["team_a"])} {hs["wins_a"]}-{hs["wins_b"]} {esc(hp["team_b"])} &middot; {hs["final"]} completed of {len(hs["meetings"])} meetings</span></div>')
         # team next games
         for t in (a, h):
             ups = [x for x in future_by_team.get(t["id"], []) if x["date"] >= g["date"] and x["id"] != g["id"]][:4]
@@ -571,6 +612,63 @@ def build_nba_game_pages():
 
         bod += f'<p class="note">Tip-off times are Philippine Time (UTC+8). Source: ESPN public scoreboard, retrieved {esc(UPDATED)}.</p>'
         page(url, re.sub("&ndash;", "-", f"{a['name']} vs {h['name']} - {g['date']}"), desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1], schema)
+
+
+def build_nba_h2h():
+    """Head-to-head aggregate pages for the 50 test pairs (data/h2h_pairs.json).
+
+    One page per pair: season series record plus every meeting (completed with
+    the score, scheduled with the PHT tip-off), each linked to its game page.
+    Meetings come from the current games in site_data.json - nothing is
+    invented. Pages are rebuilt on every run, so the tables follow the season.
+    """
+    for p in H2H_PAIRS:
+        key = frozenset((p["slug_a"], p["slug_b"]))
+        s = H2H_SERIES[key]
+        meetings = s["meetings"]
+        if not meetings:
+            print(f"h2h: skipping {p['url']} - no meetings in data")
+            continue
+        a_name, b_name = p["team_a"], p["team_b"]
+        url = p["url"]
+        title = f"{a_name} vs {b_name} - Head to Head {D['season']}"
+        desc = (f"Head-to-head record, results and upcoming games: {a_name} vs {b_name} "
+                f"in the {D['season']} NBA season. {len(meetings)} meetings, "
+                f"{a_name} {s['wins_a']}-{s['wins_b']} {b_name}.")
+        bod = head(title, desc, url)
+        bod += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), (f"{a_name} vs {b_name}", None)])
+        bod += f"<h1>{esc(a_name)} vs {esc(b_name)} &ndash; Head to Head</h1>"
+        bod += (f'<p class="lede">{esc(a_name)} vs {esc(b_name)} in the {D["season"]} NBA season. '
+                f'{len(meetings)} meetings scheduled, {s["final"]} completed. '
+                f'Series: {esc(a_name)} {s["wins_a"]}-{s["wins_b"]} {esc(b_name)}.</p>')
+        bod += (f'<div class="statbox"><div><b>{len(meetings)}</b><small>Meetings</small></div>'
+                f'<div><b>{s["final"]}</b><small>Completed</small></div>'
+                f'<div><b>{s["wins_a"]}-{s["wins_b"]}</b><small>Series</small></div></div>')
+        rows = []
+        for g in meetings:
+            h, a = g["home"], g["away"]
+            gurl = f"/nba-games/{a['slug']}-vs-{h['slug']}-{g['date']}/"
+            if g["state"] == "final":
+                score, res = f"{a['score']}-{h['score']}", "Final"
+            elif g["state"] == "live":
+                score, res = f"{a['score']}-{h['score']}", "Live"
+            else:
+                score, res = g["time"] + " PHT", "Scheduled"
+            rows.append(
+                f"<tr><td>{esc(g['date'])}</td>"
+                f"<td><a href=\"{gurl}\">{esc(a['name'])} at {esc(h['name'])}</a></td>"
+                f"<td class='num'>{esc(score)}</td><td>{esc(res)}</td></tr>"
+            )
+        bod += ("<h2>All meetings</h2><div class='tw'><table><thead><tr><th>Date</th><th>Game</th>"
+                "<th class='num'>Score</th><th>Status</th></tr></thead><tbody>"
+                + "".join(rows) + "</tbody></table></div>")
+        bod += (f"<h2>Teams</h2><div class='grid g2'>"
+                f"<div class='card'><h3><a href=\"/nba-teams/{p['slug_a']}/\">{esc(a_name)}</a></h3>"
+                f"<p class='note'>Schedule, results and record.</p></div>"
+                f"<div class='card'><h3><a href=\"/nba-teams/{p['slug_b']}/\">{esc(b_name)}</a></h3>"
+                f"<p class='note'>Schedule, results and record.</p></div></div>")
+        bod += f'<p class="note">Scores from ESPN public scoreboard. All times Philippine Time (UTC+8). Retrieved {esc(UPDATED)}.</p>'
+        page(url, title, desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_nba_standings():
@@ -823,8 +921,10 @@ def build_pvl():
             "@type": "SportsEvent",
             "name": f"{g['away_name']} vs {g['home_name']}",
             "startDate": g["date"],
+            "eventStatus": "https://schema.org/EventCompleted" if g["played"] else "https://schema.org/EventScheduled",
             "location": {"@type": "Place", "name": g["venue"] or "TBD"},
-            "competitor": [{"@type": "SportsTeam", "name": g["away_name"]}, {"@type": "SportsTeam", "name": g["home_name"]}],
+            "homeTeam": {"@type": "SportsTeam", "name": g["home_name"], "url": SITE + f"/pvl-teams/{g['slug_home']}/"},
+            "awayTeam": {"@type": "SportsTeam", "name": g["away_name"], "url": SITE + f"/pvl-teams/{g['slug_away']}/"},
         }
         bod = head(re.sub("&ndash;", "-", title), desc, url, schema)
         bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), (g["conf_name"], f"/pvl-schedule/{conf_slug[g['conf_id']]}/"), (f"{g['away_code']} vs {g['home_code']}", None)])
@@ -1072,10 +1172,20 @@ def main():
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
     os.makedirs(DIST, exist_ok=True)
+    # Root-level static files (IndexNow key, etc.): dist/ is wiped on every
+    # build, so anything that must survive a rebuild lives in static/ and is
+    # copied back here. Never place the key file in dist/ by hand.
+    static_dir = os.path.join(ROOT, "static")
+    if os.path.isdir(static_dir):
+        for name in sorted(os.listdir(static_dir)):
+            src = os.path.join(static_dir, name)
+            if os.path.isfile(src):
+                shutil.copy(src, os.path.join(DIST, name))
     build_home()
     build_nba_listing_pages()
     build_nba_season_schedule()
     build_nba_game_pages()
+    build_nba_h2h()
     build_nba_standings()
     build_nba_teams()
     build_nba_players()

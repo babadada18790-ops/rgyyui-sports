@@ -1,9 +1,9 @@
 {
- "total_html": 3104,
- "sitemap_urls": 3103,
- "nba_players": 390,
+ "total_html": 3160,
+ "sitemap_urls": 3159,
+ "nba_players": 394,
  "pvl_players": 317,
- "note": "Measured on the live build deployed 2026-11-28 (6b09e599). build/guard.py refuses to deploy below these numbers (nba_games/pvl_games = season archive length in site_data.json).",
+ "note": "Measured on the live build deployed 2026-11-30 (H2H 50 pages + SportsEvent homeTeam/awayTeam + IndexNow key file). build/guard.py refuses to deploy below these numbers (nba_games/pvl_games = season archive length in site_data.json).",
  "nba_games": 1266,
- "pvl_games": 819
+ "pvl_games": 821
 }

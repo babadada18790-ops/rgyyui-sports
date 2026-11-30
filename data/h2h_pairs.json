@@ -1,0 +1,402 @@
+[
+ {
+  "team_a": "Brooklyn Nets",
+  "team_b": "Charlotte Hornets",
+  "slug_a": "brooklyn-nets",
+  "slug_b": "charlotte-hornets",
+  "url": "/nba-head-to-head/brooklyn-nets-vs-charlotte-hornets/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Cleveland Cavaliers",
+  "team_b": "New York Knicks",
+  "slug_a": "cleveland-cavaliers",
+  "slug_b": "new-york-knicks",
+  "url": "/nba-head-to-head/cleveland-cavaliers-vs-new-york-knicks/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Denver Nuggets",
+  "team_b": "New Orleans Pelicans",
+  "slug_a": "denver-nuggets",
+  "slug_b": "new-orleans-pelicans",
+  "url": "/nba-head-to-head/denver-nuggets-vs-new-orleans-pelicans/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Indiana Pacers",
+  "team_b": "Philadelphia 76ers",
+  "slug_a": "indiana-pacers",
+  "slug_b": "philadelphia-76ers",
+  "url": "/nba-head-to-head/indiana-pacers-vs-philadelphia-76ers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Orlando Magic",
+  "team_b": "Washington Wizards",
+  "slug_a": "orlando-magic",
+  "slug_b": "washington-wizards",
+  "url": "/nba-head-to-head/orlando-magic-vs-washington-wizards/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Sacramento Kings",
+  "team_b": "San Antonio Spurs",
+  "slug_a": "sacramento-kings",
+  "slug_b": "san-antonio-spurs",
+  "url": "/nba-head-to-head/sacramento-kings-vs-san-antonio-spurs/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Los Angeles Lakers",
+  "team_b": "Utah Jazz",
+  "slug_a": "los-angeles-lakers",
+  "slug_b": "utah-jazz",
+  "url": "/nba-head-to-head/los-angeles-lakers-vs-utah-jazz/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "San Antonio Spurs",
+  "team_b": "Utah Jazz",
+  "slug_a": "san-antonio-spurs",
+  "slug_b": "utah-jazz",
+  "url": "/nba-head-to-head/san-antonio-spurs-vs-utah-jazz/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Atlanta Hawks",
+  "team_b": "Charlotte Hornets",
+  "slug_a": "atlanta-hawks",
+  "slug_b": "charlotte-hornets",
+  "url": "/nba-head-to-head/atlanta-hawks-vs-charlotte-hornets/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Atlanta Hawks",
+  "team_b": "Washington Wizards",
+  "slug_a": "atlanta-hawks",
+  "slug_b": "washington-wizards",
+  "url": "/nba-head-to-head/atlanta-hawks-vs-washington-wizards/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "Chicago Bulls",
+  "slug_a": "boston-celtics",
+  "slug_b": "chicago-bulls",
+  "url": "/nba-head-to-head/boston-celtics-vs-chicago-bulls/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "Orlando Magic",
+  "slug_a": "boston-celtics",
+  "slug_b": "orlando-magic",
+  "url": "/nba-head-to-head/boston-celtics-vs-orlando-magic/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Brooklyn Nets",
+  "team_b": "Indiana Pacers",
+  "slug_a": "brooklyn-nets",
+  "slug_b": "indiana-pacers",
+  "url": "/nba-head-to-head/brooklyn-nets-vs-indiana-pacers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Charlotte Hornets",
+  "team_b": "Detroit Pistons",
+  "slug_a": "charlotte-hornets",
+  "slug_b": "detroit-pistons",
+  "url": "/nba-head-to-head/charlotte-hornets-vs-detroit-pistons/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Charlotte Hornets",
+  "team_b": "Washington Wizards",
+  "slug_a": "charlotte-hornets",
+  "slug_b": "washington-wizards",
+  "url": "/nba-head-to-head/charlotte-hornets-vs-washington-wizards/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Chicago Bulls",
+  "team_b": "Cleveland Cavaliers",
+  "slug_a": "chicago-bulls",
+  "slug_b": "cleveland-cavaliers",
+  "url": "/nba-head-to-head/chicago-bulls-vs-cleveland-cavaliers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Chicago Bulls",
+  "team_b": "Philadelphia 76ers",
+  "slug_a": "chicago-bulls",
+  "slug_b": "philadelphia-76ers",
+  "url": "/nba-head-to-head/chicago-bulls-vs-philadelphia-76ers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Chicago Bulls",
+  "team_b": "Washington Wizards",
+  "slug_a": "chicago-bulls",
+  "slug_b": "washington-wizards",
+  "url": "/nba-head-to-head/chicago-bulls-vs-washington-wizards/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Dallas Mavericks",
+  "team_b": "Houston Rockets",
+  "slug_a": "dallas-mavericks",
+  "slug_b": "houston-rockets",
+  "url": "/nba-head-to-head/dallas-mavericks-vs-houston-rockets/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Dallas Mavericks",
+  "team_b": "San Antonio Spurs",
+  "slug_a": "dallas-mavericks",
+  "slug_b": "san-antonio-spurs",
+  "url": "/nba-head-to-head/dallas-mavericks-vs-san-antonio-spurs/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Denver Nuggets",
+  "team_b": "Phoenix Suns",
+  "slug_a": "denver-nuggets",
+  "slug_b": "phoenix-suns",
+  "url": "/nba-head-to-head/denver-nuggets-vs-phoenix-suns/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Detroit Pistons",
+  "team_b": "Miami Heat",
+  "slug_a": "detroit-pistons",
+  "slug_b": "miami-heat",
+  "url": "/nba-head-to-head/detroit-pistons-vs-miami-heat/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Golden State Warriors",
+  "team_b": "Los Angeles Lakers",
+  "slug_a": "golden-state-warriors",
+  "slug_b": "los-angeles-lakers",
+  "url": "/nba-head-to-head/golden-state-warriors-vs-los-angeles-lakers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Golden State Warriors",
+  "team_b": "Memphis Grizzlies",
+  "slug_a": "golden-state-warriors",
+  "slug_b": "memphis-grizzlies",
+  "url": "/nba-head-to-head/golden-state-warriors-vs-memphis-grizzlies/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Golden State Warriors",
+  "team_b": "Phoenix Suns",
+  "slug_a": "golden-state-warriors",
+  "slug_b": "phoenix-suns",
+  "url": "/nba-head-to-head/golden-state-warriors-vs-phoenix-suns/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "LA Clippers",
+  "team_b": "Los Angeles Lakers",
+  "slug_a": "la-clippers",
+  "slug_b": "los-angeles-lakers",
+  "url": "/nba-head-to-head/la-clippers-vs-los-angeles-lakers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Los Angeles Lakers",
+  "team_b": "Portland Trail Blazers",
+  "slug_a": "los-angeles-lakers",
+  "slug_b": "portland-trail-blazers",
+  "url": "/nba-head-to-head/los-angeles-lakers-vs-portland-trail-blazers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Los Angeles Lakers",
+  "team_b": "Sacramento Kings",
+  "slug_a": "los-angeles-lakers",
+  "slug_b": "sacramento-kings",
+  "url": "/nba-head-to-head/los-angeles-lakers-vs-sacramento-kings/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Memphis Grizzlies",
+  "team_b": "New Orleans Pelicans",
+  "slug_a": "memphis-grizzlies",
+  "slug_b": "new-orleans-pelicans",
+  "url": "/nba-head-to-head/memphis-grizzlies-vs-new-orleans-pelicans/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "Minnesota Timberwolves",
+  "team_b": "Portland Trail Blazers",
+  "slug_a": "minnesota-timberwolves",
+  "slug_b": "portland-trail-blazers",
+  "url": "/nba-head-to-head/minnesota-timberwolves-vs-portland-trail-blazers/",
+  "slot": "top-meetings"
+ },
+ {
+  "team_a": "New York Knicks",
+  "team_b": "Philadelphia 76ers",
+  "slug_a": "new-york-knicks",
+  "slug_b": "philadelphia-76ers",
+  "url": "/nba-head-to-head/new-york-knicks-vs-philadelphia-76ers/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Chicago Bulls",
+  "team_b": "New York Knicks",
+  "slug_a": "chicago-bulls",
+  "slug_b": "new-york-knicks",
+  "url": "/nba-head-to-head/chicago-bulls-vs-new-york-knicks/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "New York Knicks",
+  "slug_a": "boston-celtics",
+  "slug_b": "new-york-knicks",
+  "url": "/nba-head-to-head/boston-celtics-vs-new-york-knicks/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "Philadelphia 76ers",
+  "slug_a": "boston-celtics",
+  "slug_b": "philadelphia-76ers",
+  "url": "/nba-head-to-head/boston-celtics-vs-philadelphia-76ers/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Dallas Mavericks",
+  "team_b": "Golden State Warriors",
+  "slug_a": "dallas-mavericks",
+  "slug_b": "golden-state-warriors",
+  "url": "/nba-head-to-head/dallas-mavericks-vs-golden-state-warriors/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Miami Heat",
+  "team_b": "Philadelphia 76ers",
+  "slug_a": "miami-heat",
+  "slug_b": "philadelphia-76ers",
+  "url": "/nba-head-to-head/miami-heat-vs-philadelphia-76ers/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Miami Heat",
+  "team_b": "New York Knicks",
+  "slug_a": "miami-heat",
+  "slug_b": "new-york-knicks",
+  "url": "/nba-head-to-head/miami-heat-vs-new-york-knicks/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "Dallas Mavericks",
+  "slug_a": "boston-celtics",
+  "slug_b": "dallas-mavericks",
+  "url": "/nba-head-to-head/boston-celtics-vs-dallas-mavericks/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "Golden State Warriors",
+  "slug_a": "boston-celtics",
+  "slug_b": "golden-state-warriors",
+  "url": "/nba-head-to-head/boston-celtics-vs-golden-state-warriors/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Dallas Mavericks",
+  "team_b": "Miami Heat",
+  "slug_a": "dallas-mavericks",
+  "slug_b": "miami-heat",
+  "url": "/nba-head-to-head/dallas-mavericks-vs-miami-heat/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Golden State Warriors",
+  "team_b": "Miami Heat",
+  "slug_a": "golden-state-warriors",
+  "slug_b": "miami-heat",
+  "url": "/nba-head-to-head/golden-state-warriors-vs-miami-heat/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "Los Angeles Lakers",
+  "team_b": "Miami Heat",
+  "slug_a": "los-angeles-lakers",
+  "slug_b": "miami-heat",
+  "url": "/nba-head-to-head/los-angeles-lakers-vs-miami-heat/",
+  "slot": "marquee"
+ },
+ {
+  "team_a": "New Orleans Pelicans",
+  "team_b": "Utah Jazz",
+  "slug_a": "new-orleans-pelicans",
+  "slug_b": "utah-jazz",
+  "url": "/nba-head-to-head/new-orleans-pelicans-vs-utah-jazz/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "New York Knicks",
+  "team_b": "Toronto Raptors",
+  "slug_a": "new-york-knicks",
+  "slug_b": "toronto-raptors",
+  "url": "/nba-head-to-head/new-york-knicks-vs-toronto-raptors/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "Oklahoma City Thunder",
+  "team_b": "Portland Trail Blazers",
+  "slug_a": "oklahoma-city-thunder",
+  "slug_b": "portland-trail-blazers",
+  "url": "/nba-head-to-head/oklahoma-city-thunder-vs-portland-trail-blazers/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "Orlando Magic",
+  "team_b": "Toronto Raptors",
+  "slug_a": "orlando-magic",
+  "slug_b": "toronto-raptors",
+  "url": "/nba-head-to-head/orlando-magic-vs-toronto-raptors/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "Portland Trail Blazers",
+  "team_b": "San Antonio Spurs",
+  "slug_a": "portland-trail-blazers",
+  "slug_b": "san-antonio-spurs",
+  "url": "/nba-head-to-head/portland-trail-blazers-vs-san-antonio-spurs/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "Toronto Raptors",
+  "team_b": "Washington Wizards",
+  "slug_a": "toronto-raptors",
+  "slug_b": "washington-wizards",
+  "url": "/nba-head-to-head/toronto-raptors-vs-washington-wizards/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "Boston Celtics",
+  "team_b": "Milwaukee Bucks",
+  "slug_a": "boston-celtics",
+  "slug_b": "milwaukee-bucks",
+  "url": "/nba-head-to-head/boston-celtics-vs-milwaukee-bucks/",
+  "slot": "fill"
+ },
+ {
+  "team_a": "Cleveland Cavaliers",
+  "team_b": "Philadelphia 76ers",
+  "slug_a": "cleveland-cavaliers",
+  "slug_b": "philadelphia-76ers",
+  "url": "/nba-head-to-head/cleveland-cavaliers-vs-philadelphia-76ers/",
+  "slot": "fill"
+ }
+]

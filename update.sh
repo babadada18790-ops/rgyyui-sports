@@ -87,4 +87,14 @@ else
   echo "NETLIFY_AUTH_TOKEN not set - built only, not deployed"
 fi
 
+# 6) IndexNow (Bing only): push new / substantively changed URLs, never bulk.
+#    Runs after the deploy so every submitted URL is live. Non-blocking: a
+#    Bing outage must never fail a deploy (the push is recorded in
+#    logs/indexnow.log; a failed push is retried by the next run's diff).
+if [ -f build/push_indexnow.py ]; then
+  mkdir -p logs
+  python3 build/push_indexnow.py >> logs/indexnow.log 2>&1 \
+    || echo "indexnow push failed (non-blocking, see logs/indexnow.log)"
+fi
+
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] update done"
