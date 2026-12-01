@@ -44,7 +44,7 @@ for _p in H2H_PAIRS:
     _key = frozenset((_p["slug_a"], _p["slug_b"]))
     H2H_BY_KEY[_key] = _p
     _mt = sorted(
-        [g for g in NBA["games"] if {g["home"]["slug"], g["away"]["slug"]} == set(_key)],
+        [g for g in NBA["games"] if {g["home"]["slug"], g["away"]["slug"]} == set(_key) and g.get("season_type") == 2],
         key=lambda x: (x["date"], x["time"]),
     )
     _fin = [g for g in _mt if g["state"] == "final"]
@@ -78,7 +78,7 @@ LLMS_TXT = """# Rgyyui — NBA and PVL Schedules, Scores and Standings in Philip
 - [NBA teams](https://rgyyui.com/nba-teams/): /nba-teams/<team-slug>/
 - [NBA players](https://rgyyui.com/nba-players/): /nba-players/<player-slug>/
   — season averages from completed-game box scores
-- [NBA standings](https://rgyyui.com/nba-standings/): compiled from completed games
+- [NBA standings](https://rgyyui.com/nba-standings/): compiled from completed regular-season games
 - [PVL schedule](https://rgyyui.com/pvl-schedule/): /pvl-schedule/, /pvl-schedule-today/
 - [PVL game pages](https://rgyyui.com/pvl-games/akari-chargers-vs-army-black-mamba-2022-10-15/):
   /pvl-games/<away-team>-vs-<home-team>-<YYYY-MM-DD>/ — set scores
@@ -93,7 +93,7 @@ LLMS_TXT = """# Rgyyui — NBA and PVL Schedules, Scores and Standings in Philip
 
 - NBA schedule and scores: ESPN public scoreboard endpoints, queried by date.
   Current season: {season}.
-- NBA player stats: box scores from completed games, aggregated into season
+- NBA player stats: box scores from completed regular-season games, aggregated into season
   totals and per-game averages.
 - PVL schedule, results and standings: the official PVL website.
 - The site refreshes 3 times daily (08:05, 12:05 and 19:05 PHT) via GitHub
@@ -165,6 +165,7 @@ td.num,th.num{text-align:right}
 .t-final{background:#12301f;color:var(--ok)}
 .t-live{background:#3a1313;color:#ff7a7a}
 .t-sched{background:#152941;color:var(--acc2)}
+.t-pre{background:#2a2113;color:#e8c268}
 .match{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .team{display:flex;align-items:center;gap:8px;min-width:0}
 .team img{width:26px;height:26px;object-fit:contain}
@@ -240,7 +241,7 @@ def head(title, desc, canonical, schema=None):
 FOOT = f"""</div></main>
 <footer class="site"><div class="wrap">
 <p><strong>All times Philippine Time (UTC+8).</strong></p>
-<p>NBA data from ESPN public scoreboards. PVL data from the official PVL website. Standings are compiled from completed games and show the date they were computed. This is an independent information site and is not affiliated with the NBA, the PBA, the PVL or any broadcaster.</p>
+<p>NBA data from ESPN public scoreboards. PVL data from the official PVL website. Standings are compiled from completed regular-season games and show the date they were computed. This is an independent information site and is not affiliated with the NBA, the PBA, the PVL or any broadcaster.</p>
 <p><a href="/about/">About</a> &middot; <a href="/how-we-update/">How we update</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/sitemap/">Sitemap</a></p>
 <p class="note">Last data refresh: {UPDATED}</p>
 </div></footer>
@@ -300,12 +301,16 @@ def crumb(items):
 
 def status_tag(g):
     if g["state"] == "final":
-        return '<span class="tag t-final">FINAL</span>'
-    if g["state"] == "live":
-        return '<span class="tag t-live">LIVE</span>'
-    if g["state"] == "postponed":
-        return '<span class="tag t-sched">PPD</span>'
-    return '<span class="tag t-sched">SCHEDULED</span>'
+        tag = '<span class="tag t-final">FINAL</span>'
+    elif g["state"] == "live":
+        tag = '<span class="tag t-live">LIVE</span>'
+    elif g["state"] == "postponed":
+        tag = '<span class="tag t-sched">PPD</span>'
+    else:
+        tag = '<span class="tag t-sched">SCHEDULED</span>'
+    if g.get("is_preseason"):
+        tag += ' <span class="tag t-pre">PRESEASON</span>'
+    return tag
 
 
 def nba_game_row(g, show_date=False):
@@ -544,7 +549,7 @@ def build_nba_game_pages():
         bod = head(re.sub("&ndash;", "-", title), desc, url, schema)
         bod += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), (g["date"], f"/nba-schedule/{g['date']}/"), (f"{a['abbr']} vs {h['abbr']}", None)])
         bod += f"<h1>{esc(a['name'])} vs {esc(h['name'])} &ndash; {esc(long_date(g['date']))}</h1>"
-        bod += f'<p class="lede">{esc(a["name"])} (away) at {esc(h["name"])} (home) &middot; {esc(g["time"])} PHT &middot; {esc(g["venue"] or "Venue TBD")}</p>'
+        bod += f'<p class="lede">{esc(a["name"])} (away) at {esc(h["name"])} (home) &middot; {esc(g["time"])} PHT &middot; {esc(g["venue"] or "Venue TBD")}{" &middot; Preseason game &ndash; does not count toward regular-season standings" if g.get("is_preseason") else ""}</p>'
 
         # scoreline
         if g["state"] in ("final", "live"):
@@ -573,7 +578,7 @@ def build_nba_game_pages():
         # recent form for both teams (last 5 completed before this game)
         form_rows = []
         for tm in (a, h):
-            prev = [x for x in by_team_games[tm["id"]] if x["state"] == "final" and x["date"] < g["date"]]
+            prev = [x for x in by_team_games[tm["id"]] if x["state"] == "final" and x["date"] < g["date"] and x.get("season_type") == 2]
             prev.sort(key=lambda x: (x["date"], x["time"]), reverse=True)
             for x in prev[:5]:
                 is_home = x["home"]["id"] == tm["id"]
@@ -672,10 +677,10 @@ def build_nba_h2h():
 
 
 def build_nba_standings():
-    body = head(f"NBA Standings {D['season']} (Computed from Game Results)", f"NBA {D['season']} standings computed from completed games. Updated after each slate.", "/nba-standings/")
+    body = head(f"NBA Standings {D['season']} (Computed from Game Results)", f"NBA {D['season']} standings computed from completed regular-season games. Updated after each slate.", "/nba-standings/")
     body += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), ("Standings", None)])
     body += f"<h1>NBA Standings {D['season']}</h1>"
-    body += f'<p class="lede">Win-loss records and point differential are compiled from every completed game in our dataset. Rank is by win percentage, then point differential. Last computed {esc(UPDATED)}.</p>'
+    body += f'<p class="lede">Win-loss records and point differential are compiled from every completed regular-season game in our dataset. Rank is by win percentage, then point differential. Last computed {esc(UPDATED)}.</p>'
     for conf in ("east", "west"):
         rows = NBA["standings"][conf]
         trs = "".join(
@@ -685,8 +690,8 @@ def build_nba_standings():
             f"<td class='num'>{r['diff'] if r['diff'] is not None else '&mdash;'}</td>"
             f"<td class='num hide-sm'>{r['pf']}</td><td class='num hide-sm'>{r['pa']}</td></tr>" for r in rows)
         body += f"<h2>{conf.title()}ern Conference</h2><div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>PCT</th><th class='num'>Diff</th><th class='num hide-sm'>PF</th><th class='num hide-sm'>PA</th></tr></thead><tbody>{trs}</tbody></table></div>"
-    body += f'<p class="note">These standings are computed from completed games in our dataset, not pulled from an official standings feed. Games in progress are excluded until final. Last computed {esc(UPDATED)}.</p>'
-    page("/nba-standings/", f"NBA Standings {D['season']} - Philippine Site", "NBA standings computed from completed games.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
+    body += f'<p class="note">These standings are computed from completed regular-season games in our dataset, not pulled from an official standings feed. Preseason games do not count. Games in progress are excluded until final. Last computed {esc(UPDATED)}.</p>'
+    page("/nba-standings/", f"NBA Standings {D['season']} - Philippine Site", "NBA standings computed from completed regular-season games.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_nba_teams():
@@ -696,7 +701,7 @@ def build_nba_teams():
         by_team[g["away"]["id"]].append(g)
     for t in NBA["teams"]:
         gs = sorted(by_team[t["id"]], key=lambda x: (x["date"], x["time"]))
-        done = [g for g in gs if g["state"] == "final"]
+        done = [g for g in gs if g["state"] == "final" and g.get("season_type") == 2]
         up = [g for g in gs if g["state"] != "final"]
         url = f"/nba-teams/{t['slug']}/"
         title = f"{t['name']} Schedule, Results &amp; Record {D['season']}"
@@ -758,7 +763,7 @@ def build_nba_players():
 <tr><td>3-point %</td><td class="num">{p['tpm']}-{p['tpa']}</td><td class="num">{tp}</td></tr>
 <tr><td>Free throw %</td><td class="num">{p['ftm']}-{p['fta']}</td><td class="num">{ft}</td></tr>
 </tbody></table></div>"""
-        bod += f'<p class="note">Averages are calculated from box scores of completed games in our dataset ({esc(UPDATED)}). Players with fewer than 6 games or under 10 minutes per game are not listed.</p>'
+        bod += f'<p class="note">Averages are calculated from box scores of completed regular-season games in our dataset ({esc(UPDATED)}). Players with fewer than 6 games or under 10 minutes per game are not listed.</p>'
         bod += f'<p><a href="/nba-teams/{p["team_slug"]}/">All {esc(p["team"])} players and schedule &rarr;</a></p>'
         page(url, re.sub("&ndash;", "-", f"{p['name']} Stats {D['season']}"), f"{p['name']} stats.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
@@ -1039,7 +1044,7 @@ def build_static():
 <p>The goal is narrow on purpose: if you want to know what time a game starts in Manila, who won yesterday, or where a team sits in the standings, you should get that answer from a table, not from a news article.</p>
 <h2>What we cover</h2>
 <ul>
-<li>NBA: the full {season} schedule, game pages with quarter scores, team pages, player season averages, and standings compiled from completed games.</li>
+<li>NBA: the full {season} schedule, game pages with quarter scores, team pages, player season averages, and standings compiled from completed regular-season games.</li>
 <li>PVL: schedules, match pages with set scores, conference standings, team rosters and player profiles.</li>
 </ul>
 <h2>What we do not do</h2>
@@ -1054,14 +1059,14 @@ def build_static():
 <h2>Sources</h2>
 <ul>
 <li><strong>NBA schedule and scores:</strong> ESPN public scoreboard endpoints, queried by date. Tip-off times arrive in UTC and are converted to Philippine Time (UTC+8) at build time.</li>
-<li><strong>NBA player stats:</strong> box scores from completed games, aggregated into season totals and per-game averages.</li>
+<li><strong>NBA player stats:</strong> box scores from completed regular-season games, aggregated into season totals and per-game averages.</li>
 <li><strong>PVL schedule and results:</strong> the official PVL website match schedule, including set scores for completed matches.</li>
 <li><strong>PVL player profiles:</strong> the official PVL player pages.</li>
 </ul>
 <h2>How often it updates</h2>
 <p>Pages are regenerated after each game window. Only pages affected by new data are rebuilt, so the site stays fast and cheap to host.</p>
 <h2>How standings are calculated</h2>
-<p><strong>NBA:</strong> we count wins and losses from completed games in our dataset, then rank by win percentage and point differential. We do not copy an official standings feed, so figures may lag a live broadcast by a few minutes and may differ slightly from the league&rsquo;s tiebreak order.</p>
+<p><strong>NBA:</strong> we count wins and losses from completed regular-season games in our dataset, then rank by win percentage and point differential. Preseason games do not count. We do not copy an official standings feed, so figures may lag a live broadcast by a few minutes and may differ slightly from the league&rsquo;s tiebreak order.</p>
 <p><strong>PVL:</strong> match points follow the league system: 3 points for a 3-0 or 3-1 win, 2 points for a 3-2 win, and 1 point for a 2-3 loss. Ties are broken by wins, then set difference.</p>
 <h2>Time zone</h2>
 <p>Every date on this site is a Philippine calendar date. A US evening game will usually appear on the following Philippine day. This is deliberate: it matches what you actually see on the clock in Manila.</p>"""),

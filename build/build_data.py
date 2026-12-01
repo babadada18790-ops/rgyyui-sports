@@ -68,6 +68,24 @@ def load_existing_players():
         return []
 
 
+def published_preseason_filtered():
+    """True if the published site_data.json was built with the preseason filter.
+
+    The carry-over step re-injects published players not refreshed in this
+    batch. On the first run after the preseason fix, those published records
+    are still contaminated (their GP includes preseason games), so the
+    carry-over must be skipped once: players then come only from the fresh
+    regular-season-only recompute. Later runs carry over normally, because
+    the published data already carries this marker.
+    """
+    path = os.path.join(DATA, "site_data.json")
+    try:
+        with open(path) as fh:
+            return bool(json.load(fh).get("preseason_filtered"))
+    except Exception:
+        return False
+
+
 def build_nba():
     events_path = os.path.join(DATA, "nba_events.json")
     try:
@@ -143,6 +161,7 @@ def build_nba():
             "broadcast": sorted(set(bcast)),
             "note": note,
             "season_type": season.get("type"),
+            "is_preseason": season.get("type") != 2,
             "season_year": season.get("year"),
         })
     # standings from finished games
@@ -150,6 +169,8 @@ def build_nba():
     for g in games:
         if g["state"] != "final":
             continue
+        if g.get("season_type") != 2:
+            continue  # regular season only; preseason (type 1) and playoffs (type 3) never count
         h, a = g["home"], g["away"]
         if h["score"] is None or a["score"] is None:
             continue
@@ -192,6 +213,12 @@ def build_nba():
     # published (see the carry-over step after the aggregation).
     summary_files = sorted(glob.glob(os.path.join(ROOT, "snapshots", "nba_summary", "*.json")))
     previous_players = load_existing_players()
+    # Preseason boxscores must never feed player stats. The GitHub Actions
+    # snapshot cache can resurrect deleted preseason files, so the filter is
+    # applied here on every build (defense in depth), not just by deleting files.
+    pre_ids = {str(e["id"]) for e in events if (e.get("season") or {}).get("type") != 2}
+    summary_files = [f for f in summary_files
+                     if os.path.basename(f)[:-5] not in pre_ids]
     if not summary_files:
         print(
             "[players] WARNING: no boxscore snapshots in snapshots/nba_summary/ - "
@@ -267,7 +294,16 @@ def build_nba():
     # fetches the last day or two of boxscores, so a full-aggregation reading of
     # that would look like a 380-player collapse. Published players stay unless
     # this batch produced a fresher record for the same id.
-    if previous_players:
+    # Gate: on the first run after the preseason fix the published records are
+    # still contaminated, so no carry-over at all (see published_preseason_filtered).
+    previous_filtered = published_preseason_filtered()
+    if previous_players and not previous_filtered:
+        print(
+            "[players] published site_data.json predates the preseason filter - "
+            "skipping carry-over this run; players come only from the fresh "
+            "regular-season-only recompute"
+        )
+    if previous_players and previous_filtered:
         refreshed = {p["id"] for p in plist}
         carried = [p for p in previous_players if p["id"] not in refreshed]
         if carried:
@@ -367,6 +403,9 @@ def main():
     out = {
         "generated": datetime.datetime.now(PHT).strftime("%Y-%m-%d %H:%M PHT"),
         "season": SEASON_LABEL,
+        # NBA standings, H2H and player stats count regular-season games only
+        # (season_type == 2); preseason and playoff games never count.
+        "preseason_filtered": True,
         "nba": {"games": nba_games, "teams": nba_teams, "standings": nba_stand, "players": nba_players},
         "pvl": {"games": pvl_games, "teams": pvl_teams, "standings": pvl_stand, "players": pvl_players},
     }

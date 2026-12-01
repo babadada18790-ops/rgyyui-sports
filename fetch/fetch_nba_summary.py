@@ -41,7 +41,8 @@ def get(eid):
 
 def main():
     ev = json.load(open(os.path.join(DATA, "nba_events.json")))
-    fin = [e for e in ev if e["status"]["type"]["name"] in ("STATUS_FINAL", "STATUS_FINAL_OT")]
+    fin = [e for e in ev if e["status"]["type"]["name"] in ("STATUS_FINAL", "STATUS_FINAL_OT")
+           and (e.get("season") or {}).get("type") == 2]  # regular season only; preseason boxscores are never fetched
     ids = [e["id"] for e in fin]
     print("finished", len(ids))
     ok = 0
