@@ -1251,6 +1251,26 @@ def build_404():
     write("/404.html", body)
 
 
+def sitemap_lastmod(u):
+    """Real <lastmod> for a sitemap entry (BUG-3/F-03 fix).
+
+    Date/game pages carry their date in the URL (/nba-schedule/2026-11-28/,
+    /nba-games/...-2026-11-28/): the page content is final as of that date,
+    so it is the honest last-modified date, capped at today (a scheduled
+    future game has not happened yet). Every other page is regenerated on
+    every build, so the build date (PHT) is its true last-modified date.
+    """
+    m = re.search(r"(\d{4}-\d{2}-\d{2})/?$", u)
+    if m:
+        try:
+            d = datetime.date.fromisoformat(m.group(1))
+        except ValueError:
+            d = None
+        if d is not None and d <= TODAY:
+            return d.isoformat()
+    return TODAY.isoformat()
+
+
 def main():
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
@@ -1297,7 +1317,7 @@ def main():
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in clean:
-            f.write(f"<url><loc>{SITE}{u}</loc></url>\n")
+            f.write(f"<url><loc>{SITE}{u}</loc><lastmod>{sitemap_lastmod(u)}</lastmod></url>\n")
         f.write("</urlset>\n")
 
     # count actual html files
