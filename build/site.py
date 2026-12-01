@@ -20,6 +20,32 @@ NBA = D["nba"]
 PVL = D["pvl"]
 
 
+def pvl_conf_labels():
+    """Disambiguated conference labels, e.g. '2026 All Filipino Conference (Oct-Nov 2026)'.
+
+    Two conferences can share a name (2026 has two All Filipino Conferences),
+    so the label appends the month range of that conference's games. The range
+    is date-derived, so it self-updates when new games land.
+    """
+    confs = {}
+    for g in PVL["games"]:
+        confs.setdefault(g["conf_id"], {"name": g["conf_name"], "games": []})["games"].append(g)
+    name_counts = collections.Counter(c["name"] for c in confs.values())
+    labels = {}
+    for cid, c in confs.items():
+        if name_counts[c["name"]] > 1:
+            dates = sorted(g["date"] for g in c["games"])
+            first = datetime.date.fromisoformat(dates[0])
+            last = datetime.date.fromisoformat(dates[-1])
+            labels[cid] = f"{c['name']} ({first.strftime('%b')}–{last.strftime('%b %Y')})"
+        else:
+            labels[cid] = c["name"]
+    return labels
+
+
+PVL_CONF_LABELS = pvl_conf_labels()
+
+
 def _h2h_wins(meetings, slug):
     w = 0
     for g in meetings:
@@ -130,14 +156,17 @@ def long_date(date_iso):
 
 
 CSS = """
-:root{--bg:#0a0f1a;--panel:#111a2b;--panel2:#16203399;--line:#22304a;--txt:#e8eef8;--mut:#93a4bd;--acc:#ff6b2c;--acc2:#2ea3ff;--ok:#31c48d;--warn:#f5b942}
+/* Hallmark · shape: results index · genre: data · theme: custom navy-orange on ink · posture: restrained · pre-emit critique: P? H? E? S? R? V? · weakest: dense stat tables on narrow screens */
+:root{--bg:#0a0f1a;--panel:#111a2b;--panel2:#16203399;--line:#22304a;--txt:#e8eef8;--mut:#93a4bd;--acc:#ff6b2c;--acc2:#2ea3ff;--ok:#31c48d;--warn:#f5b942;--panel-deep:#0e1728;--ink-soft:#c9d6e8;--line-soft:#1c2740;--win-bg:#12301f;--live-bg:#3a1313;--live-txt:#ff7a7a;--pre-bg:#2a2113;--pre-txt:#e8c268;--sched-bg:#152941;--header-bg:#0a0f1aee;--font-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+html,body{overflow-x:clip}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 var(--font-body)}
 a{color:var(--acc2);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
-header.site{position:sticky;top:0;z-index:20;background:#0a0f1aee;border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+header.site{position:sticky;top:0;z-index:20;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
 .nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px 0}
 .brand{font-weight:800;letter-spacing:.4px;color:var(--txt);font-size:18px}
 .brand span{color:var(--acc)}
@@ -147,7 +176,7 @@ main{padding:22px 0 40px}
 h1{font-size:clamp(22px,4.2vw,32px);line-height:1.2;margin:6px 0 10px}
 h2{font-size:19px;margin:28px 0 10px}
 h3{font-size:16px;margin:18px 0 8px}
-p{color:#c9d6e8}
+p{color:var(--ink-soft)}
 .crumb{font-size:13px;color:var(--mut);margin-bottom:6px}
 .crumb a{color:var(--mut)}
 .lede{color:var(--mut);margin:0 0 16px;font-size:15px}
@@ -157,41 +186,42 @@ p{color:#c9d6e8}
 .g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 table{width:100%;border-collapse:collapse;font-size:14px}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line)}
-th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #1c2740;white-space:nowrap}
-th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.6px;background:#0e1728}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+th{color:var(--mut);font-size:12px;background:var(--panel-deep)}
 tr:last-child td{border-bottom:0}
 td.num,th.num{text-align:right}
-.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;letter-spacing:.4px}
-.t-final{background:#12301f;color:var(--ok)}
-.t-live{background:#3a1313;color:#ff7a7a}
-.t-sched{background:#152941;color:var(--acc2)}
-.t-pre{background:#2a2113;color:#e8c268}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px}
+.t-final{background:var(--win-bg);color:var(--ok)}
+.t-live{background:var(--live-bg);color:var(--live-txt)}
+.t-sched{background:var(--sched-bg);color:var(--acc2)}
+.t-pre{background:var(--pre-bg);color:var(--pre-txt)}
 .match{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .team{display:flex;align-items:center;gap:8px;min-width:0}
 .team img{width:26px;height:26px;object-fit:contain}
 .team span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .score{font-weight:800;font-variant-numeric:tabular-nums}
-.cta{display:inline-block;background:var(--acc);color:#0a0f1a;font-weight:800;padding:9px 14px;border-radius:10px;font-size:14px}
+.cta{display:inline-block;background:var(--acc);color:var(--bg);font-weight:800;padding:9px 14px;border-radius:10px;font-size:14px}
 .cta:hover{text-decoration:none;filter:brightness(1.07)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.chip{border:1px solid var(--line);background:#0e1728;color:#c9d6e8;padding:6px 11px;border-radius:99px;font-size:13px}
+.chip{border:1px solid var(--line);background:var(--panel-deep);color:var(--ink-soft);padding:6px 11px;border-radius:99px;font-size:13px}
 footer.site{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);font-size:13px}
 footer.site a{color:var(--mut)}
+.flinks{display:flex;flex-wrap:wrap;gap:4px 20px}
 .note{font-size:13px;color:var(--mut)}
 .kv{display:grid;grid-template-columns:130px 1fr;gap:6px 12px;font-size:14px}
 .kv div:nth-child(odd){color:var(--mut)}
 .statbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px;margin:12px 0}
-.statbox div{background:#0e1728;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.statbox div{background:var(--panel-deep);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
 .statbox b{display:block;font-size:20px}
 .sm-only{display:none}
-.statbox small{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+.statbox small{color:var(--mut);font-size:11px}
 @media(max-width:640px){
  .sm-only{display:none}
  .hide-sm{display:none}
  .sm-only{display:inline}
  .lg-only{display:none}
  th,td{padding:7px 5px;font-size:12px}
- th{font-size:11px;letter-spacing:.3px}
+ th{font-size:11px}
  .team span{font-size:13px}
  .team img{width:22px;height:22px}
  .nav{gap:12px;padding:9px 0}
@@ -242,7 +272,7 @@ FOOT = f"""</div></main>
 <footer class="site"><div class="wrap">
 <p><strong>All times Philippine Time (UTC+8).</strong></p>
 <p>NBA data from ESPN public scoreboards. PVL data from the official PVL website. Standings are compiled from completed regular-season games and show the date they were computed. This is an independent information site and is not affiliated with the NBA, the PBA, the PVL or any broadcaster.</p>
-<p><a href="/about/">About</a> &middot; <a href="/how-we-update/">How we update</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/sitemap/">Sitemap</a></p>
+<p class="flinks"><a href="/about/">About</a><a href="/how-we-update/">How we update</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/sitemap/">Sitemap</a></p>
 <p class="note">Last data refresh: {UPDATED}</p>
 </div></footer>
 </body></html>
@@ -301,15 +331,15 @@ def crumb(items):
 
 def status_tag(g):
     if g["state"] == "final":
-        tag = '<span class="tag t-final">FINAL</span>'
+        tag = '<span class="tag t-final">Final</span>'
     elif g["state"] == "live":
-        tag = '<span class="tag t-live">LIVE</span>'
+        tag = '<span class="tag t-live">Live</span>'
     elif g["state"] == "postponed":
-        tag = '<span class="tag t-sched">PPD</span>'
+        tag = '<span class="tag t-sched">Postponed</span>'
     else:
-        tag = '<span class="tag t-sched">SCHEDULED</span>'
+        tag = '<span class="tag t-sched">Scheduled</span>'
     if g.get("is_preseason"):
-        tag += ' <span class="tag t-pre">PRESEASON</span>'
+        tag += ' <span class="tag t-pre">Preseason</span>'
     return tag
 
 
@@ -427,13 +457,13 @@ def build_home():
 </div>
 
 <div class="grid g3">
-<div class="card"><h3>NBA by date</h3><p class="note">Every game day of the {D['season']} season, in PH time.</p><a href="/nba-schedule-philippines-time/">Full season schedule &rarr;</a></div>
-<div class="card"><h3>NBA teams</h3><p class="note">Schedules, results and standings for all 30 teams.</p><a href="/nba-standings/">Standings &rarr;</a></div>
-<div class="card"><h3>PVL conferences</h3><p class="note">Schedules and standings for every conference since 2021.</p><a href="/pvl-schedule/">PVL schedule &rarr;</a></div>
+<div class="card"><h3>NBA by date</h3><p class="note">Every game day of the {D['season']} season, in PH time.</p><a href="/nba-schedule-philippines-time/">View full season schedule</a></div>
+<div class="card"><h3>NBA teams</h3><p class="note">Schedules, results and standings for all 30 teams.</p><a href="/nba-standings/">View standings</a></div>
+<div class="card"><h3>PVL conferences</h3><p class="note">Schedules and standings for every conference since 2021.</p><a href="/pvl-schedule/">View PVL schedule</a></div>
 </div>
 """
     page("/", "NBA and PVL Schedules, Scores and Standings in Philippine Time",
-         "NBA and PVL schedules, live scores, results and standings, all converted to Philippine Time (UTC+8).", body)
+         "NBA and PVL schedules, scores, results and standings in Philippine Time (UTC+8), with tip-offs, set scores and tables updated after every game day.", body)
 
 
 def pvl_match_table(games, show_date=False):
@@ -442,19 +472,19 @@ def pvl_match_table(games, show_date=False):
         home, away = esc(g["home_name"]), esc(g["away_name"])
         if g["played"]:
             score = f'<span class="score">{g["away_score"]} &ndash; {g["home_score"]}</span>'
-            tag = '<span class="tag t-final">FINAL</span>'
+            tag = '<span class="tag t-final">Final</span>'
         else:
             score = '<span class="note">vs</span>'
-            tag = '<span class="tag t-sched">SCHEDULED</span>'
+            tag = '<span class="tag t-sched">Scheduled</span>'
         when = g["date"] if not show_date else g["date"]
-        rows.append(f"""<tr><td><a href="/pvl-games/{g['slug']}/">{away} vs {home}</a><br><span class="note">{when} &middot; {esc(g['conf_name'])}</span></td><td>{score}</td><td>{tag}</td><td class="hide-sm">{esc(g['venue'] or '&mdash;')}</td></tr>""")
+        rows.append(f"""<tr><td><a href="/pvl-games/{g['slug']}/">{away} vs {home}</a><br><span class="note">{when} &middot; {esc(PVL_CONF_LABELS.get(g['conf_id'], g['conf_name']))}</span></td><td>{score}</td><td>{tag}</td><td class="hide-sm">{esc(g['venue'] or '&mdash;')}</td></tr>""")
     return '<div class="tw"><table><thead><tr><th>Match</th><th>Sets</th><th>Status</th><th class="hide-sm">Venue</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>"
 
 
 def build_nba_listing_pages():
     today_games = nba_by_date.get(today_iso, [])
     # today
-    title = f"NBA Schedule Today ({NOW.strftime('%b %d, %Y')}) &ndash; Philippine Time"
+    title = f"NBA Schedule Today ({NOW.strftime('%b %d, %Y')}), Philippine Time"
     body = f"{head('NBA Schedule Today in Philippine Time', 'NBA games scheduled today, with tip-off times converted to Philippine Time (UTC+8).', '/nba-schedule-today/')}"
     body += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), ("Schedule today", None)])
     body += f"<h1>{title}</h1><p class=\"lede\">Tip-off times below are Philippine Time (UTC+8). Dates are grouped by PH date, so a game that is still {NOW.strftime('%b %d')} in the US can appear on the next PH day.</p>"
@@ -465,7 +495,7 @@ def build_nba_listing_pages():
         body += '<p class="lede">There are no NBA games on today&rsquo;s PH date. Next games:</p>'
         body += nba_day_table(nxt, show_date=True) if nxt else ""
     body += f'<p class="note">Looking for tomorrow? Browse the <a href="/nba-schedule-philippines-time/">full season schedule</a>.</p>'
-    page("/nba-schedule-today/", "NBA Schedule Today in Philippine Time", "NBA games scheduled today with Philippine Time tip-offs.", body.split("</head>")[-1].split(">",1)[-1] if False else body[body.find("<body>"):].split("<main><div class=\"wrap\">")[-1])
+    page("/nba-schedule-today/", "NBA Schedule Today in Philippine Time", "Every NBA game scheduled today, with tip-off times converted to Philippine Time (UTC+8), venues, results and live scores as the games finish.", body.split("</head>")[-1].split(">",1)[-1] if False else body[body.find("<body>"):].split("<main><div class=\"wrap\">")[-1])
 
     # scores today
     body = head(f"NBA Scores Today &ndash; {NOW.strftime('%b %d, %Y')} (PH Time)", "NBA scores and results for today, in Philippine Time.", "/nba-scores-today/")
@@ -476,7 +506,7 @@ def build_nba_listing_pages():
     else:
         body += '<p class="lede">No NBA games on today&rsquo;s PH date.</p>'
     body += f"<h2>Latest completed games</h2>{nba_day_table(recent_nba_results(10), show_date=True)}"
-    page("/nba-scores-today/", "NBA Scores Today in Philippine Time", "NBA scores today converted to Philippine Time.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page("/nba-scores-today/", "NBA Scores Today in Philippine Time", "Live NBA scores and completed results for today in Philippine Time (UTC+8), with quarter scores, venues, results and the latest finished games.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # results yesterday
     yg = nba_by_date.get(yesterday_iso, [])
@@ -485,7 +515,7 @@ def build_nba_listing_pages():
     body += f"<h1>NBA Results Yesterday ({long_date(yesterday_iso)})</h1>"
     body += nba_day_table(yg) if yg else '<p class="lede">No NBA games were played on yesterday&rsquo;s PH date.</p>'
     body += f"<h2>More recent results</h2>{nba_day_table(recent_nba_results(12), show_date=True)}"
-    page("/nba-results-yesterday/", "NBA Results Yesterday in Philippine Time", "NBA results from yesterday, Philippine Time.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page("/nba-results-yesterday/", "NBA Results Yesterday in Philippine Time", "Every NBA result from yesterday in Philippine Time (UTC+8): final scores, quarter breakdowns and the latest completed games from around the league.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_nba_season_schedule():
@@ -499,7 +529,7 @@ def build_nba_season_schedule():
     body += f"<h1>NBA Schedule {D['season']} in Philippine Time</h1>"
     body += f'<p class="lede">{len(nba_dates)} game days and {len(NBA["games"])} games, grouped by Philippine date. Each date has its own page.</p>'
     body += "".join(blocks)
-    page("/nba-schedule-philippines-time/", f"NBA Schedule {D['season']} in Philippine Time", "Full NBA schedule with Philippine Time tip-offs.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page("/nba-schedule-philippines-time/", f"NBA Schedule {D['season']} in Philippine Time", "The full {season} NBA schedule with every game date and tip-off converted to Philippine Time (UTC+8), plus scores, results, venues and team pages.".format(season=D['season']), body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # per-date pages
     for d in nba_dates:
@@ -510,7 +540,7 @@ def build_nba_season_schedule():
         bod += f"<h1>{title}</h1><p class=\"lede\">{len(gs)} game{'s' if len(gs) != 1 else ''} on this date. Times are Philippine Time (UTC+8).</p>"
         bod += nba_day_table(gs)
         body_txt = bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1]
-        page(f"/nba-schedule/{d}/", title, f"NBA games on {d}, Philippine Time.", body_txt)
+        page(f"/nba-schedule/{d}/", title, f"NBA games on {long_date(d)} in the {D['season']} season: {len(gs)} game{'s' if len(gs) != 1 else ''} with Philippine Time tip-offs, scores, venues and game pages for every matchup.", body_txt)
 
 
 def build_nba_game_pages():
@@ -529,8 +559,18 @@ def build_nba_game_pages():
     for g in NBA["games"]:
         h, a = g["home"], g["away"]
         url = f"/nba-games/{a['slug']}-vs-{h['slug']}-{g['date']}/"
-        title = f"{a['name']} vs {h['name']} &ndash; {long_date(g['date'])}"
-        desc = f"{a['name']} at {h['name']} on {long_date(g['date'])}. Tip-off {g['time']} PHT."
+        title = f"{a['name']} vs {h['name']}, {long_date(g['date'])}"
+        # Meta description must stay in the 140-160 char band: team and venue
+        # names vary a lot, so pick the wording that fits.
+        desc = f"{a['name']} at {h['name']} on {long_date(g['date'])}. Tip-off {g['time']} PHT at {g['venue'] or 'TBD'}. Quarter scores and result in Philippine Time."
+        if len(desc) > 160:
+            desc = f"{a['name']} at {h['name']} on {long_date(g['date'])}. Tip-off {g['time']} PHT. Quarter scores, result and next games in Philippine Time."
+            if len(desc) > 160:
+                desc = f"{a['name']} at {h['name']} on {long_date(g['date'])}. Tip-off {g['time']} PHT. Quarter scores and result in Philippine Time."
+        elif len(desc) < 140:
+            long_desc = f"{a['name']} at {h['name']} on {long_date(g['date'])}. Tip-off {g['time']} PHT at {g['venue'] or 'TBD'}. Quarter scores, result and next games in Philippine Time."
+            if len(long_desc) <= 160:
+                desc = long_desc
         event_status = "https://schema.org/EventScheduled"
         if g["state"] == "final":
             event_status = "https://schema.org/EventCompleted"
@@ -548,8 +588,8 @@ def build_nba_game_pages():
         }
         bod = head(re.sub("&ndash;", "-", title), desc, url, schema)
         bod += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), (g["date"], f"/nba-schedule/{g['date']}/"), (f"{a['abbr']} vs {h['abbr']}", None)])
-        bod += f"<h1>{esc(a['name'])} vs {esc(h['name'])} &ndash; {esc(long_date(g['date']))}</h1>"
-        bod += f'<p class="lede">{esc(a["name"])} (away) at {esc(h["name"])} (home) &middot; {esc(g["time"])} PHT &middot; {esc(g["venue"] or "Venue TBD")}{" &middot; Preseason game &ndash; does not count toward regular-season standings" if g.get("is_preseason") else ""}</p>'
+        bod += f"<h1>{esc(a['name'])} vs {esc(h['name'])}, {esc(long_date(g['date']))}</h1>"
+        bod += f'<p class="lede">{esc(a["name"])} (away) at {esc(h["name"])} (home), {esc(g["time"])} PHT, {esc(g["venue"] or "Venue TBD")}{", Preseason game: does not count toward regular-season standings" if g.get("is_preseason") else ""}</p>'
 
         # scoreline
         if g["state"] in ("final", "live"):
@@ -637,12 +677,14 @@ def build_nba_h2h():
         a_name, b_name = p["team_a"], p["team_b"]
         url = p["url"]
         title = f"{a_name} vs {b_name} - Head to Head {D['season']}"
-        desc = (f"Head-to-head record, results and upcoming games: {a_name} vs {b_name} "
-                f"in the {D['season']} NBA season. {len(meetings)} meetings, "
-                f"{a_name} {s['wins_a']}-{s['wins_b']} {b_name}.")
+        desc = (f"Head-to-head: {a_name} vs {b_name} in the {D['season']} NBA season. "
+                f"{len(meetings)} meetings, {s['wins_a']}-{s['wins_b']}. "
+                f"Every meeting with dates, scores and PH tip-offs.")
+        if len(desc) < 140:
+            desc = desc.replace("PH tip-offs", "Philippine Time tip-offs")
         bod = head(title, desc, url)
         bod += crumb([("Home", "/"), ("NBA", "/nba-schedule-philippines-time/"), (f"{a_name} vs {b_name}", None)])
-        bod += f"<h1>{esc(a_name)} vs {esc(b_name)} &ndash; Head to Head</h1>"
+        bod += f"<h1>{esc(a_name)} vs {esc(b_name)}, Head to Head</h1>"
         bod += (f'<p class="lede">{esc(a_name)} vs {esc(b_name)} in the {D["season"]} NBA season. '
                 f'{len(meetings)} meetings scheduled, {s["final"]} completed. '
                 f'Series: {esc(a_name)} {s["wins_a"]}-{s["wins_b"]} {esc(b_name)}.</p>')
@@ -691,7 +733,7 @@ def build_nba_standings():
             f"<td class='num hide-sm'>{r['pf']}</td><td class='num hide-sm'>{r['pa']}</td></tr>" for r in rows)
         body += f"<h2>{conf.title()}ern Conference</h2><div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>PCT</th><th class='num'>Diff</th><th class='num hide-sm'>PF</th><th class='num hide-sm'>PA</th></tr></thead><tbody>{trs}</tbody></table></div>"
     body += f'<p class="note">These standings are computed from completed regular-season games in our dataset, not pulled from an official standings feed. Preseason games do not count. Games in progress are excluded until final. Last computed {esc(UPDATED)}.</p>'
-    page("/nba-standings/", f"NBA Standings {D['season']} - Philippine Site", "NBA standings computed from completed regular-season games.", body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page("/nba-standings/", f"NBA Standings {D['season']} - Philippine Site", "NBA {season} standings compiled from completed regular-season games: wins, losses, win percentage and point differential, updated after each slate.".format(season=D['season']), body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_nba_teams():
@@ -714,7 +756,7 @@ def build_nba_teams():
             bod += f'<p><img src="{esc(t["logo"])}" alt="{esc(t["name"])} logo" width="64" height="64" loading="lazy"></p>'
         bod += f"<h2>Next games</h2>" + (nba_day_table(up[:10], show_date=True) if up else '<p class="lede">No remaining games listed.</p>')
         bod += f"<h2>Completed games</h2>" + (nba_day_table(list(reversed(done))[:20], show_date=True) if done else '<p class="lede">No completed games yet.</p>')
-        bod += f'<p><a class="cta" href="{url}schedule/">Full {esc(t["name"])} schedule &rarr;</a></p>'
+        bod += f'<p><a class="cta" href="{url}schedule/">View full {esc(t["name"])} schedule</a></p>'
         bod += f"<h2>Roster and player stats</h2>"
         roster = [p for p in NBA["players"] if p["team_id"] == t["id"]]
         if roster:
@@ -723,7 +765,7 @@ def build_nba_teams():
             bod += f"<div class='tw'><table><thead><tr><th>Player</th><th class='num'>GP</th><th class='num'>PPG</th><th class='num'>RPG</th><th class='num'>APG</th></tr></thead><tbody>{trs}</tbody></table></div>"
         else:
             bod += '<p class="lede">No player stats available for this team in the current dataset.</p>'
-        page(url, re.sub("&amp;", "and", f"{t['name']} Schedule and Results - {D['season']}"), f"{t['name']} schedule in Philippine Time.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        page(url, re.sub("&amp;", "and", f"{t['name']} Schedule and Results - {D['season']}"), f"{t['name']} schedule, results and record in Philippine Time: upcoming games, completed results, roster stats, standings and the full {D['season']} slate.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
         # team schedule page
         url2 = f"/nba-teams/{t['slug']}/schedule/"
@@ -732,7 +774,7 @@ def build_nba_teams():
         bod += f"<h1>{esc(t['name'])} Full Schedule {D['season']}</h1>"
         bod += f'<p class="lede">{len(gs)} games, all times Philippine Time (UTC+8).</p>'
         bod += nba_day_table(gs, show_date=True)
-        page(url2, f"{t['name']} Full Schedule - Philippine Time", f"{t['name']} schedule in PH time.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        page(url2, f"{t['name']} Full Schedule - Philippine Time", f"Every {t['name']} game in the {D['season']} NBA season with Philippine Time tip-offs, final scores, venues and links to each game page, for every matchup.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_nba_players():
@@ -764,8 +806,14 @@ def build_nba_players():
 <tr><td>Free throw %</td><td class="num">{p['ftm']}-{p['fta']}</td><td class="num">{ft}</td></tr>
 </tbody></table></div>"""
         bod += f'<p class="note">Averages are calculated from box scores of completed regular-season games in our dataset ({esc(UPDATED)}). Players with fewer than 6 games or under 10 minutes per game are not listed.</p>'
-        bod += f'<p><a href="/nba-teams/{p["team_slug"]}/">All {esc(p["team"])} players and schedule &rarr;</a></p>'
-        page(url, re.sub("&ndash;", "-", f"{p['name']} Stats {D['season']}"), f"{p['name']} stats.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        bod += f'<p><a href="/nba-teams/{p["team_slug"]}/">View all {esc(p["team"])} players and schedule</a></p>'
+        # Meta description must stay in the 140-160 char band: names vary a lot.
+        desc = f"{p['name']} {D['season']} averages: {p['ppg']} PPG, {p['rpg']} RPG, {p['apg']} APG in {p['gp']} games for {p['team']}. Season totals, shooting percentages and minutes played."
+        if len(desc) > 160:
+            desc = f"{p['name']} {D['season']} averages: {p['ppg']} PPG, {p['rpg']} RPG, {p['apg']} APG in {p['gp']} games for {p['team']}. Season totals, shooting percentages and minutes."
+        elif len(desc) < 140:
+            desc = f"{p['name']} {D['season']} averages: {p['ppg']} PPG, {p['rpg']} RPG, {p['apg']} APG in {p['gp']} games for {p['team']}. Season totals, shooting percentages, minutes played and per-game splits."
+        page(url, re.sub("&ndash;", "-", f"{p['name']} Stats {D['season']}"), desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_what_time_page():
@@ -794,7 +842,7 @@ def build_what_time_page():
 <tr><td>10:00 PM ET</td><td>11:00 AM next day PHT</td></tr>
 </tbody></table></div>
 <p class="note">Daylight saving time in the US changes the offset by one hour between November and March. Times on this site are converted automatically from the official UTC tip-off, so they stay correct either way.</p>"""
-    page(url, "What Time Is the NBA Game Today in the Philippines?", "NBA tip-off times in Philippine Time.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "What Time Is the NBA Game Today in the Philippines?", "What time is the NBA game today in the Philippines? First tip-off, every game today in Philippine Time (UTC+8) and the US-to-Manila conversion.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_pvl():
@@ -802,16 +850,7 @@ def build_pvl():
     for g in PVL["games"]:
         confs.setdefault(g["conf_id"], {"name": g["conf_name"], "games": []})["games"].append(g)
     conf_slug = {cid: slugify(c["name"]) for cid, c in confs.items()}
-    name_counts = collections.Counter(c["name"] for c in confs.values())
-    conf_label = {}
-    for cid, c in confs.items():
-        if name_counts[c["name"]] > 1:
-            dates = sorted(g["date"] for g in c["games"])
-            first = datetime.date.fromisoformat(dates[0])
-            last = datetime.date.fromisoformat(dates[-1])
-            conf_label[cid] = f"{c['name']} ({first.strftime('%b')}&ndash;{last.strftime('%b %Y')})"
-        else:
-            conf_label[cid] = c["name"]
+    conf_label = PVL_CONF_LABELS
     # disambiguate duplicate conference names across years
     seen = collections.Counter()
     for cid in sorted(confs, reverse=True):
@@ -827,7 +866,7 @@ def build_pvl():
     bod = head("PVL Schedule 2026 &ndash; All Conferences in Philippine Time", "PVL schedule for the current and past conferences, with match dates and venues.", url)
     bod += crumb([("Home", "/"), ("PVL", None), ("Schedule", None)])
     bod += "<h1>PVL Schedule</h1>"
-    bod += f'<p class="lede">Premier Volleyball League matches by conference. All dates are Philippine Time. Current conference: <strong>{esc(cur["name"])}</strong>.</p>'
+    bod += f'<p class="lede">Premier Volleyball League matches by conference. All dates are Philippine Time. Current conference: <strong>{esc(conf_label[max(confs)])}</strong>.</p>'
     todays = [g for g in pvl_by_date.get(today_iso, [])]
     bod += "<h2>Today&rsquo;s matches</h2>" + (pvl_match_table(todays) if todays else '<p class="lede">No PVL matches scheduled today.</p>')
     bod += "<h2>Upcoming matches</h2>" + (pvl_match_table(pvl_upcoming(12)) if pvl_upcoming(12) else '<p class="lede">No upcoming matches listed.</p>')
@@ -835,10 +874,10 @@ def build_pvl():
     for cid in sorted(confs, reverse=True):
         c = confs[cid]
         played = sum(1 for g in c["games"] if g["played"])
-        bod += f'<div class="card"><h3><a href="/pvl-schedule/{conf_slug[cid]}/">{esc(conf_label[cid])}</a></h3><p class="note">{len(c["games"])} matches &middot; {played} completed</p><a href="/pvl-standings/{conf_slug[cid]}/">Standings &rarr;</a></div>'
+        bod += f'<div class="card"><h3><a href="/pvl-schedule/{conf_slug[cid]}/">{esc(conf_label[cid])}</a></h3><p class="note">{len(c["games"])} matches &middot; {played} completed</p><a href="/pvl-standings/{conf_slug[cid]}/">View standings</a></div>'
     bod += "</div>"
     body_txt = bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1]
-    page(url, "PVL Schedule - Philippine Time", "PVL schedule by conference.", body_txt)
+    page(url, "PVL Schedule - Philippine Time", "The full PVL schedule for the current conference and every past conference since 2021, with match dates, venues and results in Philippine Time.", body_txt)
 
     # schedule today
     url = "/pvl-schedule-today/"
@@ -847,17 +886,17 @@ def build_pvl():
     bod += f"<h1>PVL Schedule Today ({NOW.strftime('%b %d, %Y')})</h1>"
     bod += pvl_match_table(todays) if todays else '<p class="lede">No PVL matches on today&rsquo;s date.</p>'
     bod += "<h2>Next matches</h2>" + pvl_match_table(pvl_upcoming(10))
-    page(url, "PVL Schedule Today", "PVL matches today in PH time.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "PVL Schedule Today", "PVL matches scheduled today in Philippine Time, with set scores as results come in, plus the next matches on the current conference schedule.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # results today
     url = "/pvl-results-today/"
     todays_done = [g for g in todays if g["played"]]
-    bod = head(f"PVL Results Today &ndash; {NOW.strftime('%b %d, %Y')}", "PVL results today with set scores.", url)
+    bod = head(f"PVL Results Today &ndash; {NOW.strftime('%b %d, %Y')}", "PVL results from today in Philippine Time: completed matches with set scores, plus the latest finished matches from the current conference schedule.", url)
     bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), ("Results today", None)])
     bod += f"<h1>PVL Results Today ({NOW.strftime('%b %d, %Y')})</h1>"
     bod += pvl_match_table(todays_done) if todays_done else '<p class="lede">No completed PVL matches on today&rsquo;s date yet.</p>'
     bod += "<h2>Latest completed matches</h2>" + pvl_match_table(pvl_recent(10), show_date=True)
-    page(url, "PVL Results Today", "PVL results today with set scores.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "PVL Results Today", "PVL results from today in Philippine Time: completed matches with set scores, plus the latest finished matches from the current conference schedule.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # conference pages
     for cid in sorted(confs, reverse=True):
@@ -866,7 +905,7 @@ def build_pvl():
         slug = conf_slug[cid]
         url = f"/pvl-schedule/{slug}/"
         bod = head(f"{conf_label[cid]} Schedule &ndash; PVL", f"Full schedule for the {c['name']}, with dates and venues.", url)
-        bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), ("Schedule", "/pvl-schedule/"), (c["name"], None)])
+        bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), ("Schedule", "/pvl-schedule/"), (conf_label[cid], None)])
         bod += f"<h1>{esc(conf_label[cid])} Schedule</h1>"
         bod += f'<p class="lede">{len(gs)} matches &middot; {sum(1 for g in gs if g["played"])} completed. Dates are Philippine Time.</p>'
         by_d = collections.defaultdict(list)
@@ -874,14 +913,17 @@ def build_pvl():
             by_d[g["date"]].append(g)
         for d in sorted(by_d):
             bod += f"<h3>{esc(long_date(d))}</h3>" + pvl_match_table(by_d[d])
-        bod += f'<p><a class="cta" href="/pvl-standings/{slug}/">{esc(c["name"])} standings &rarr;</a></p>'
-        page(url, re.sub("&ndash;", "-", f"{conf_label[cid]} Schedule - PVL"), f"{c['name']} schedule.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        bod += f'<p><a class="cta" href="/pvl-standings/{slug}/">View {esc(conf_label[cid])} standings</a></p>'
+        sched_desc = f"{conf_label[cid]} schedule: every match with dates, venues and set scores in Philippine Time, from the first serve to the final match."
+        if len(sched_desc) < 140:
+            sched_desc = f"{conf_label[cid]} schedule: every match of the conference with dates, venues and set scores in Philippine Time, from the first serve to the final match."
+        page(url, re.sub("&ndash;", "-", f"{conf_label[cid]} Schedule - PVL"), sched_desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
         # standings page per conference
         rows = PVL["standings"].get(str(cid), [])  # JSON keys are strings; cid is int
         url = f"/pvl-standings/{slug}/"
         bod = head(f"{conf_label[cid]} Standings &ndash; PVL", f"Standings for the {c['name']}, compiled from completed matches.", url)
-        bod += crumb([("Home", "/"), ("PVL", "/pvl-standings/"), ("Standings", "/pvl-standings/"), (c["name"], None)])
+        bod += crumb([("Home", "/"), ("PVL", "/pvl-standings/"), ("Standings", "/pvl-standings/"), (conf_label[cid], None)])
         bod += f"<h1>{esc(conf_label[cid])} Standings</h1>"
         bod += f'<p class="lede">Compiled from {sum(1 for g in gs if g["played"])} completed matches in this conference. Rank is by match points, then wins, then set difference.</p>'
         trs = "".join(
@@ -891,8 +933,11 @@ def build_pvl():
             f"<td class='num'>{(r['sw']-r['sl']):+d}</td></tr>" for r in rows)
         bod += f"<div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>Pts</th><th class='num'>Sets W</th><th class='num'>Sets L</th><th class='num'>Set diff</th></tr></thead><tbody>{trs}</tbody></table></div>"
         bod += f'<p class="note">Match points follow the PVL system: 3 points for a 3-0 or 3-1 win, 2 points for a 3-2 win, 1 point for a 2-3 loss. Computed {esc(UPDATED)}.</p>'
-        bod += f'<p><a href="/pvl-schedule/{slug}/">Full {esc(c["name"])} schedule &rarr;</a></p>'
-        page(url, re.sub("&ndash;", "-", f"{conf_label[cid]} Standings - PVL"), f"{c['name']} standings.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        bod += f'<p><a href="/pvl-schedule/{slug}/">View full {esc(conf_label[cid])} schedule</a></p>'
+        std_desc = f"{conf_label[cid]} standings compiled from all completed matches: wins, losses, match points and set difference, updated after each match day."
+        if len(std_desc) > 160:
+            std_desc = f"{conf_label[cid]} standings compiled from all completed matches: wins, losses, match points and set difference, updated daily."
+        page(url, re.sub("&ndash;", "-", f"{conf_label[cid]} Standings - PVL"), std_desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # standings hub
     url = "/pvl-standings/"
@@ -904,23 +949,45 @@ def build_pvl():
     cur_rows = PVL["standings"].get(str(max(confs)), [])  # JSON keys are strings
     if cur_rows:
         trs = "".join(f"<tr><td class='num'>{r['rank']}</td><td><a href=\"/pvl-teams/{slugify(r['name'])}/\">{esc(r['name'])}</a></td><td class='num'>{r['w']}</td><td class='num'>{r['l']}</td><td class='num'>{r['pts']}</td></tr>" for r in cur_rows)
-        bod += f"<h2>{esc(confs[max(confs)]['name'])}</h2><div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>Pts</th></tr></thead><tbody>{trs}</tbody></table></div>"
-        bod += f'<p><a href="/pvl-standings/{cur_slug}/">Full table with set ratios &rarr;</a></p>'
+        bod += f"<h2>{esc(conf_label[max(confs)])}</h2><div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>Pts</th></tr></thead><tbody>{trs}</tbody></table></div>"
+        bod += f'<p><a href="/pvl-standings/{cur_slug}/">View full table with set ratios</a></p>'
     bod += "<h2>All conferences</h2><div class='grid g2'>"
     for cid in sorted(confs, reverse=True):
-        bod += f'<div class="card"><h3>{esc(conf_label[cid])}</h3><p class="note">{len(confs[cid]["games"])} matches</p><a href="/pvl-standings/{conf_slug[cid]}/">Standings &rarr;</a> &middot; <a href="/pvl-schedule/{conf_slug[cid]}/">Schedule &rarr;</a></div>'
+        bod += f'<div class="card"><h3>{esc(conf_label[cid])}</h3><p class="note">{len(confs[cid]["games"])} matches</p><a href="/pvl-standings/{conf_slug[cid]}/">View standings</a> &middot; <a href="/pvl-schedule/{conf_slug[cid]}/">View schedule</a></div>'
     bod += "</div>"
-    page(url, "PVL Standings", "PVL standings by conference.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "PVL Standings", "PVL standings for the current conference and every past conference, compiled from completed matches with match points, wins and set difference.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # game pages
     for g in PVL["games"]:
         url = f"/pvl-games/{g['slug']}/"
         if g["played"]:
-            title = f"{g['away_name']} vs {g['home_name']} &ndash; {long_date(g['date'])} Result"
-            desc = f"{g['away_name']} vs {g['home_name']} on {g['date']}: {g['away_score']}-{g['home_score']} ({', '.join(str(x) for x in g['away_sets'])} / {', '.join(str(x) for x in g['home_sets'])})."
+            title = f"{g['away_name']} vs {g['home_name']}, {long_date(g['date'])} Result"
+            # Meta description must stay in the 140-160 char band: team names
+            # and set counts vary a lot, so pick the longest suffix that fits.
+            _core = f"{g['away_name']} vs {g['home_name']} on {g['date']}: {g['away_score']}-{g['home_score']} ({', '.join(str(x) for x in g['away_sets'])} / {', '.join(str(x) for x in g['home_sets'])}). "
+            _lab = PVL_CONF_LABELS.get(g['conf_id'], g['conf_name'])
+            _sufs = [f"{_lab}, set scores, head-to-head and standings in Philippine Time.",
+                     f"{_lab}, set scores, head-to-head and standings.",
+                     f"{_lab}, set scores and head-to-head.",
+                     f"{_lab}. Set scores included.",
+                     f"{_lab}.",
+                     "Set scores included in Philippine Time.",
+                     "Set scores included."]
+            desc = None
+            for _suf in _sufs:
+                if 140 <= len(_core + _suf) <= 160:
+                    desc = _core + _suf
+                    break
+            if desc is None:
+                for _suf in _sufs:
+                    if len(_core + _suf) <= 160:
+                        desc = _core + _suf
+                        break
+            if desc is None:
+                desc = (_core + "Set scores included.")[:157].rsplit(" ", 1)[0] + "..."
         else:
-            title = f"{g['away_name']} vs {g['home_name']} &ndash; {long_date(g['date'])}"
-            desc = f"{g['away_name']} vs {g['home_name']} on {g['date']} at {g['venue']}."
+            title = f"{g['away_name']} vs {g['home_name']}, {long_date(g['date'])}"
+            desc = f"{g['away_name']} vs {g['home_name']} on {g['date']} at {g['venue'] or 'TBD'}. {PVL_CONF_LABELS.get(g['conf_id'], g['conf_name'])} match details, head-to-head and standings."
         schema = {
             "@context": "https://schema.org",
             "@type": "SportsEvent",
@@ -932,9 +999,9 @@ def build_pvl():
             "awayTeam": {"@type": "SportsTeam", "name": g["away_name"], "url": SITE + f"/pvl-teams/{g['slug_away']}/"},
         }
         bod = head(re.sub("&ndash;", "-", title), desc, url, schema)
-        bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), (g["conf_name"], f"/pvl-schedule/{conf_slug[g['conf_id']]}/"), (f"{g['away_code']} vs {g['home_code']}", None)])
-        bod += f"<h1>{esc(g['away_name'])} vs {esc(g['home_name'])} &ndash; {esc(long_date(g['date']))}</h1>"
-        bod += f'<p class="lede">{esc(g["conf_name"])} &middot; {esc(g["note"] or "Match")} &middot; {esc(g["venue"] or "Venue TBD")}</p>'
+        bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), (PVL_CONF_LABELS.get(g["conf_id"], g["conf_name"]), f"/pvl-schedule/{conf_slug[g['conf_id']]}/"), (f"{g['away_code']} vs {g['home_code']}", None)])
+        bod += f"<h1>{esc(g['away_name'])} vs {esc(g['home_name'])}, {esc(long_date(g['date']))}</h1>"
+        bod += f'<p class="lede">{esc(PVL_CONF_LABELS.get(g["conf_id"], g["conf_name"]))}, {esc(g["note"] or "Match")}, {esc(g["venue"] or "Venue TBD")}</p>'
         if g["played"]:
             bod += f'<div class="statbox"><div><b>{g["away_score"]}</b><small>{esc(g["away_code"])}</small></div><div><b>{g["home_score"]}</b><small>{esc(g["home_code"])}</small></div><div><b>Final</b><small>Status</small></div></div>'
             sets = max(len(g["home_sets"]), len(g["away_sets"]))
@@ -948,19 +1015,19 @@ def build_pvl():
 <tr><td><a href="/pvl-teams/{slugify(g['home_name'])}/"><span class="lg-only">{esc(g['home_name'])}</span><span class="sm-only">{esc(g['home_code'])}</span></a></td>{rowcells(g['home_sets'])}<td class="num"><strong>{g['home_score']}</strong></td></tr>
 </tbody></table></div>"""
         else:
-            bod += f'<div class="statbox"><div><b>{esc(g["date"])}</b><small>Match date</small></div><div><b>{esc(g["conf_name"])}</b><small>Conference</small></div></div><p class="lede">This match has not been played yet. Set scores will appear here after the official result is published.</p>'
+            bod += f'<div class="statbox"><div><b>{esc(g["date"])}</b><small>Match date</small></div><div><b>{esc(PVL_CONF_LABELS.get(g["conf_id"], g["conf_name"]))}</b><small>Conference</small></div></div><p class="lede">This match has not been played yet. Set scores will appear here after the official result is published.</p>'
         # conference standings snippet
         rows = PVL["standings"].get(str(g["conf_id"]), [])  # JSON keys are strings; conf_id is int
         sel = [r for r in rows if r["code"] in (g["home_code"], g["away_code"])]
         if sel:
             trs = "".join(f"<tr><td class='num'>{r['rank']}</td><td>{esc(r['name'])}</td><td class='num'>{r['w']}</td><td class='num'>{r['l']}</td><td class='num'>{r['pts']}</td></tr>" for r in sel)
-            bod += f"<h2>Where they stand</h2><div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>Pts</th></tr></thead><tbody>{trs}</tbody></table></div><p><a href=\"/pvl-standings/{conf_slug[g['conf_id']]}/\">Full conference standings &rarr;</a></p>"
+            bod += f"<h2>Where they stand</h2><div class='tw'><table><thead><tr><th class='num'>#</th><th>Team</th><th class='num'>W</th><th class='num'>L</th><th class='num'>Pts</th></tr></thead><tbody>{trs}</tbody></table></div><p><a href=\"/pvl-standings/{conf_slug[g['conf_id']]}/\">View full conference standings</a></p>"
         # head to head across all conferences
         pair = {g["home_code"], g["away_code"]}
         h2h = [x for x in PVL["games"] if {x["home_code"], x["away_code"]} == pair and x["played"] and x["slug"] != g["slug"]]
         h2h.sort(key=lambda x: x["date"], reverse=True)
         if h2h:
-            rows_h = "".join(f"<tr><td>{esc(x['date'])}</td><td>{esc(x['conf_name'])}</td><td><a href=\"/pvl-games/{x['slug']}/\">{esc(x['away_name'])} {x['away_score']}-{x['home_score']} {esc(x['home_name'])}</a></td></tr>" for x in h2h[:8])
+            rows_h = "".join(f"<tr><td>{esc(x['date'])}</td><td>{esc(PVL_CONF_LABELS.get(x['conf_id'], x['conf_name']))}</td><td><a href=\"/pvl-games/{x['slug']}/\">{esc(x['away_name'])} {x['away_score']}-{x['home_score']} {esc(x['home_name'])}</a></td></tr>" for x in h2h[:8])
             bod += f"<h2>Head to head</h2><div class='tw'><table><thead><tr><th>Date</th><th>Conference</th><th>Result (away-home)</th></tr></thead><tbody>{rows_h}</tbody></table></div>"
 
         # recent form
@@ -1008,14 +1075,21 @@ def build_pvl():
             bod += f"<h2>Roster</h2><div class='tw'><table><thead><tr><th>Player</th><th class='num'>No.</th><th>Position</th><th>Height</th></tr></thead><tbody>{trs}</tbody></table></div>"
         bod += "<h2>Upcoming matches</h2>" + (pvl_match_table(up[:10], show_date=True) if up else '<p class="lede">No upcoming matches listed.</p>')
         bod += "<h2>Recent results</h2>" + (pvl_match_table(list(reversed(done))[:15], show_date=True) if done else '<p class="lede">No completed matches in the archive.</p>')
-        page(url, re.sub("&ndash;", "-", f"{t['name']} - Roster, Schedule and Results"), f"{t['name']} schedule and roster.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+        team_desc = f"{t['name']} roster, schedule and results in the PVL: {len(tg)} matches in our archive, upcoming fixtures and recent results in Philippine Time."
+        if len(team_desc) < 140:
+            team_desc = f"{t['name']} roster, schedule and results in the PVL: {len(tg)} matches in our archive, upcoming fixtures, recent results and full match history in Philippine Time."
+        page(url, re.sub("&ndash;", "-", f"{t['name']} - Roster, Schedule and Results"), team_desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # players
     for p in PVL["players"]:
         url = f"/pvl-players/{p['slug']}/"
         title = f"{p['name']} &ndash; {p['team']} Player Profile"
         info = p.get("info", {})
-        desc = f"{p['name']}, {p['position'] or 'player'} for the {p['team']}. Height, school and profile."
+        desc = f"{p['name']}, {p['position'] or 'player'} for the {p['team']}. Height, school, birthday and profile, plus recent team results and match history in Philippine Time."
+        if len(desc) > 160:
+            desc = f"{p['name']}, {p['position'] or 'player'} for the {p['team']}. Height, school, birthday and profile, plus recent team results in Philippine Time."
+        elif len(desc) < 140:
+            desc = f"{p['name']}, {p['position'] or 'player'} for the {p['team']}. Height, school, birthday and profile, plus recent team results, match history and standings in Philippine Time."
         bod = head(re.sub("&ndash;", "-", title), desc, url)
         team_link = f"/pvl-teams/{p['slug_team']}/" if p.get("has_team_page") else None
         bod += crumb([("Home", "/"), ("PVL", "/pvl-schedule/"), (p["team"], team_link), (p["name"], None)])
@@ -1038,7 +1112,7 @@ def build_pvl():
 
 def build_static():
     pages = {
-        "/about/": ("About This Site", "What this site covers, how the data is compiled, and what it does not do.",
+        "/about/": ("About This Site", "What this site covers and how the data is compiled: NBA and PVL schedules, scores and standings in Philippine Time, with no betting odds or news.",
                     """<h1>About This Site</h1>
 <p>This site publishes structured schedules, results and standings for the NBA and the Premier Volleyball League (PVL), with every date and time converted to Philippine Time (UTC+8).</p>
 <p>The goal is narrow on purpose: if you want to know what time a game starts in Manila, who won yesterday, or where a team sits in the standings, you should get that answer from a table, not from a news article.</p>
@@ -1054,7 +1128,7 @@ def build_static():
 <li>No pages without real underlying data.</li>
 </ul>
 <p>We are not affiliated with the NBA, the PVL or any broadcaster.</p>""".replace("{season}", D["season"])),
-        "/how-we-update/": ("How We Update This Site", "Data sources, update frequency, and how to read the standings tables.",
+        "/how-we-update/": ("How We Update This Site", "Data sources, update frequency and how to read the standings tables: ESPN scoreboards for the NBA and the official PVL site, refreshed daily.",
                             """<h1>How We Update This Site</h1>
 <h2>Sources</h2>
 <ul>
@@ -1070,7 +1144,7 @@ def build_static():
 <p><strong>PVL:</strong> match points follow the league system: 3 points for a 3-0 or 3-1 win, 2 points for a 3-2 win, and 1 point for a 2-3 loss. Ties are broken by wins, then set difference.</p>
 <h2>Time zone</h2>
 <p>Every date on this site is a Philippine calendar date. A US evening game will usually appear on the following Philippine day. This is deliberate: it matches what you actually see on the clock in Manila.</p>"""),
-        "/privacy/": ("Privacy Policy", "What this site does and does not collect.",
+        "/privacy/": ("Privacy Policy", "What this site does and does not collect: no accounts, no tracking cookies and no advertising profiles. Hosting logs and outbound links explained.",
                       """<h1>Privacy Policy</h1>
 <p>This is a static website. Pages are pre-built HTML files; there is no login, no account, and no comment system.</p>
 <h2>What we do not collect</h2>
@@ -1081,7 +1155,7 @@ def build_static():
 <p>Some pages link to other websites. Once you leave this site, the privacy policy of the destination applies.</p>
 <h2>Contact</h2>
 <p>Questions about this policy can be sent through the <a href="/contact/">contact page</a>.</p>"""),
-        "/contact/": ("Contact", "How to reach the site owner.", """<h1>Contact</h1>
+        "/contact/": ("Contact", "How to reach the site owner: report a wrong score, date or standing by email with the page URL and the source that shows the correct figure.", """<h1>Contact</h1>
 <p>For corrections, data errors or removal requests, email <strong>editor@rgyyui.com</strong>.</p>
 <p>Please include the exact page URL and, if you are reporting a score error, the source that shows the correct figure. Data corrections are usually applied in the next build.</p>
 <h2>Corrections policy</h2>
@@ -1101,9 +1175,9 @@ def build_index_pages():
     for conf in ("east", "west"):
         bod += f"<h2>{conf.title()}ern Conference</h2><div class='grid g3'>"
         for t in sorted([x for x in NBA["teams"] if x.get("conf") == conf], key=lambda x: x["name"]):
-            bod += f'<div class="card"><h3><a href="/nba-teams/{t["slug"]}/">{esc(t["name"])}</a></h3><p class="note">{esc(t.get("record") or "")}</p><a href="/nba-teams/{t["slug"]}/schedule/">Schedule &rarr;</a></div>'
+            bod += f'<div class="card"><h3><a href="/nba-teams/{t["slug"]}/">{esc(t["name"])}</a></h3><p class="note">{esc(t.get("record") or "")}</p><a href="/nba-teams/{t["slug"]}/schedule/">View schedule</a></div>'
         bod += "</div>"
-    page(url, "NBA Teams - Schedules and Records", "All 30 NBA team pages.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "NBA Teams - Schedules and Records", "All 30 NBA teams with schedule, results and record pages for the {season} season, grouped by Eastern and Western Conference in Philippine Time.".format(season=D['season']), bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # NBA players leaderboard
     url = "/nba-players/"
@@ -1118,7 +1192,7 @@ def build_index_pages():
     bod += f"<h1>NBA Player Stats {D['season']}</h1>"
     bod += f'<p class="lede">Top 100 by points per game, computed from completed game box scores. Players need at least 6 games and 10 minutes per game to qualify. Last computed {esc(UPDATED)}.</p>'
     bod += f"<div class='tw'><table><thead><tr><th class='num'>#</th><th>Player</th><th>Team</th><th class='num'>GP</th><th class='num'>PPG</th><th class='num'>RPG</th><th class='num'>APG</th></tr></thead><tbody>{rows}</tbody></table></div>"
-    page(url, f"NBA Player Stats {D['season']} - Scoring Leaders", "NBA scoring leaders.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, f"NBA Player Stats {D['season']} - Scoring Leaders", "NBA scoring leaders for the {season} season: the top 100 players by points per game, with rebounds, assists and games played, in Philippine Time.".format(season=D['season']), bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # PVL teams index
     url = "/pvl-teams/"
@@ -1129,7 +1203,7 @@ def build_index_pages():
     for t in PVL["teams"]:
         bod += f'<div class="card"><h3><a href="/pvl-teams/{t["slug"]}/">{esc(t["name"])}</a></h3><p class="note">{t["games"]} matches &middot; {esc(t["first"])} to {esc(t["last"])}</p></div>'
     bod += "</div>"
-    page(url, "PVL Teams - Rosters and Schedules", "All PVL teams.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "PVL Teams - Rosters and Schedules", "All PVL teams with rosters, schedules and results: current and past clubs in our archive, with match history and player profiles for each team.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
     # PVL players index
     url = "/pvl-players/"
@@ -1143,7 +1217,7 @@ def build_index_pages():
         ps = sorted(by_team[team], key=lambda x: (x["position"] or "ZZ", x["name"]))
         links = " &middot; ".join(f'<a href="/pvl-players/{p["slug"]}/">{esc(p["name"])}</a>' for p in ps)
         bod += f"<h2>{esc(team)}</h2><p>{links}</p>"
-    page(url, "PVL Players - Profiles by Team", "PVL player profiles.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "PVL Players - Profiles by Team", "PVL player profiles grouped by team: position, height, school and birthday for every player in our archive, with links to each profile page.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_sitemap_index():
@@ -1163,11 +1237,11 @@ def build_sitemap_index():
     bod += "<h2>NBA teams</h2><ul>" + "".join(f'<li><a href="/nba-teams/{t["slug"]}/">{esc(t["name"])}</a></li>' for t in NBA["teams"]) + "</ul>"
     bod += "<h2>NBA game days</h2><ul>" + "".join(f'<li><a href="/nba-schedule/{d}/">{d}</a></li>' for d in nba_dates) + "</ul>"
     bod += "<h2>PVL teams</h2><ul>" + "".join(f'<li><a href="/pvl-teams/{t["slug"]}/">{esc(t["name"])}</a></li>' for t in PVL["teams"]) + "</ul>"
-    page(url, "Sitemap", "Index of site sections.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
+    page(url, "Sitemap", "Index of every section on this site: NBA and PVL schedules, standings, teams and players, plus game days and the about, privacy and contact pages.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
 def build_404():
-    body = head("Page Not Found", "The page you requested does not exist.", "/404.html")
+    body = head("Page Not Found", "The page you requested does not exist. It may have been part of an older version of the site. Use the homepage to find schedules, scores and standings.", "/404.html")
     body = body.replace('<link rel="canonical" href="https://rgyyui.com/404.html">', '<meta name="robots" content="noindex">')
     body += """<h1>Page not found</h1>
 <p class="lede">This page does not exist. It may have been part of an older version of the site.</p>
