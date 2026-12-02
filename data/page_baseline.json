@@ -1,1 +1,9 @@
-{"nba_games":1266,"nba_players":344,"note":"Reset 2026-12-01 by the preseason-filter fix (RG1). 50 NBA player pages removed on purpose: those players are below the site's own listing rule (6+ games, 10+ min/game) on REGULAR-SEASON games only - 31 with regular-season GP<6, 21 with GP>=6 but MPG<10 (e.g. Edwards 4 GP, Banchero 2 GP, Haliburton 4 GP; their published GP was inflated by preseason boxscores). Verified by direct recomputation from the 286 regular-season boxscore snapshots. They return automatically once they qualify in regular-season play. Standings now regular-season only (Hawks 13-6, Celtics 12-8, 76ers 16-5); H2H regular-season only; preseason game pages kept and labeled. build/guard.py refuses to deploy below these numbers (nba_games/pvl_games = season archive length in site_data.json).","pvl_games":821,"pvl_players":317,"sitemap_urls":3109,"total_html":3110}
+{
+ "total_html": 3124,
+ "sitemap_urls": 3123,
+ "nba_players": 350,
+ "pvl_players": 317,
+ "nba_games": 1268,
+ "pvl_games": 823,
+ "note": "Reset 2026-12-03 by the foundation pass: fresh Dec 2 finals fetched, 6 more NBA players qualified (344->350), 3 new pages (author, methodology, data-sources), footer listing links. 2 NBA games rescheduled by ESPN from Dec 4 to Dec 3 PHT (event ids 401910085, 401910088) - their Dec-4 URLs are legitimately gone; url_baseline.txt regenerated from this sitemap. build/guard.py refuses to deploy below these numbers."
+}

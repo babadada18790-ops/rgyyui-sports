@@ -114,6 +114,9 @@ LLMS_TXT = """# Rgyyui — NBA and PVL Schedules, Scores and Standings in Philip
 - [PVL players](https://rgyyui.com/pvl-players/): /pvl-players/<player-slug>/
 - [About](https://rgyyui.com/about/) and [How we update](https://rgyyui.com/how-we-update/):
   what the site covers, sources and update method
+- [Methodology](https://rgyyui.com/methodology/) and [Data sources](https://rgyyui.com/data-sources/):
+  how scores and standings are compiled, and where every number comes from
+- [Editor](https://rgyyui.com/author/miguel-santos/): Miguel Santos, editor of Rgyyui
 
 ## Data sources and update frequency
 
@@ -237,7 +240,13 @@ def head(title, desc, canonical, schema=None):
     sch = ""
     items = schema if isinstance(schema, list) else ([schema] if schema else [])
     for one in items:
-        sch += '<script type="application/ld+json">' + json.dumps(one, ensure_ascii=False) + "</script>"
+        # Escape "</" inside the JSON so a "</script>" sequence in an upstream
+        # string (team/venue name) cannot terminate this <script> element.
+        # "\/" decodes back to "/" in JSON, so parsers read the same value.
+        # Same for U+2028/U+2029, which are legal in JSON but not in JS strings.
+        raw = json.dumps(one, ensure_ascii=False)
+        raw = raw.replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+        sch += '<script type="application/ld+json">' + raw + "</script>"
     return f"""<!DOCTYPE html>
 <html lang="en-PH">
 <head>
@@ -272,7 +281,7 @@ FOOT = f"""</div></main>
 <footer class="site"><div class="wrap">
 <p><strong>All times Philippine Time (UTC+8).</strong></p>
 <p>NBA data from ESPN public scoreboards. PVL data from the official PVL website. Standings are compiled from completed regular-season games and show the date they were computed. This is an independent information site and is not affiliated with the NBA, the PBA, the PVL or any broadcaster.</p>
-<p class="flinks"><a href="/about/">About</a><a href="/how-we-update/">How we update</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/sitemap/">Sitemap</a></p>
+<p class="flinks"><a href="/about/">About</a><a href="/how-we-update/">How we update</a><a href="/methodology/">Methodology</a><a href="/data-sources/">Data sources</a><a href="/nba-players/">NBA Players</a><a href="/nba-teams/">NBA Teams</a><a href="/pvl-players/">PVL Players</a><a href="/pvl-teams/">PVL Teams</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><a href="/sitemap/">Sitemap</a></p>
 <p class="note">Last data refresh: {UPDATED}</p>
 </div></footer>
 </body></html>
@@ -1127,7 +1136,40 @@ def build_static():
 <li>No news, previews, predictions or rumors.</li>
 <li>No pages without real underlying data.</li>
 </ul>
-<p>We are not affiliated with the NBA, the PVL or any broadcaster.</p>""".replace("{season}", D["season"])),
+<p>We are not affiliated with the NBA, the PVL or any broadcaster.</p>
+<p>Edited by <a href="/author/miguel-santos/">Miguel Santos</a>, who compiles the schedules, scores and standings published here.</p>""".replace("{season}", D["season"])),
+        "/methodology/": ("How This Site Compiles Scores and Standings", "Methodology: how NBA and PVL schedules, scores, player averages and standings are compiled, what counts and what does not, and how often the site updates.",
+                    """<h1>Methodology</h1>
+<p>This page explains how the numbers on this site are produced, so a reader can check them against the official sources.</p>
+<h2>What counts as a game</h2>
+<p><strong>NBA:</strong> only regular-season games count toward standings and player season averages. Preseason games are listed on schedule pages and labelled as preseason, but they do not count: a player who only appeared in preseason games has no player page, and a preseason result never moves the standings.</p>
+<p><strong>PVL:</strong> every match on the official PVL schedule counts, grouped by conference. A match is listed as played only once the official schedule reports set scores.</p>
+<h2>Player season averages (NBA)</h2>
+<p>Season totals and per-game averages are aggregated from the box scores of completed regular-season games. A player gets a page only after playing at least 6 games and averaging at least 10 minutes per game; below that the sample is too small to be a useful season line. Totals are recomputed from the box scores on every build, never copied from a standings feed.</p>
+<h2>Standings</h2>
+<p><strong>NBA:</strong> wins and losses are counted from completed regular-season games in our dataset, then ranked by win percentage and point differential. We do not copy an official standings feed, so figures may lag a live broadcast by a few minutes and may differ slightly from the league&rsquo;s tiebreak order.</p>
+<p><strong>PVL:</strong> match points follow the league system: 3 points for a 3-0 or 3-1 win, 2 points for a 3-2 win, and 1 point for a 2-3 loss. Ties are broken by wins, then set difference.</p>
+<h2>Time zone</h2>
+<p>Every date and time on this site is Philippine Time (UTC+8). Tip-off times arrive in UTC and are converted at build time. A US evening game therefore usually appears on the following Philippine calendar day.</p>
+<h2>Update rhythm</h2>
+<p>Pages are rebuilt three times a day (08:05, 12:05 and 19:05 Philippine Time). A game turns final on the next rebuild after it ends. Scores are never estimated: a scheduled game shows no score until the result is in.</p>
+<h2>Corrections</h2>
+<p>If a score, date or standing is wrong, report it through the <a href="/contact/">contact page</a> with the page URL and the source that shows the correct figure. Corrections are checked against the official source and applied in the next build.</p>"""),
+        "/data-sources/": ("Data Sources", "Where every number on this site comes from: ESPN public scoreboards for the NBA and the official PVL website for PVL schedules, results and rosters.",
+                    """<h1>Data Sources</h1>
+<p>Every number on this site traces to one of the two sources below. We do not buy data, scrape betting sites, or invent figures.</p>
+<h2>NBA: ESPN public scoreboards</h2>
+<p>Schedule, scores, quarter scores and box scores come from ESPN&rsquo;s public scoreboard endpoints, queried by date. The same endpoints supply team names, venues and tip-off times in UTC, which we convert to Philippine Time. Player season averages are our own aggregation of those box scores; ESPN does not supply them.</p>
+<h2>PVL: the official PVL website</h2>
+<p>Schedule, results, set scores, conference standings, team rosters and player profiles come from the official PVL website (pvl.ph). Match pages carry the venue and set scores exactly as the official schedule reports them.</p>
+<h2>What we do not use</h2>
+<ul>
+<li>No betting odds or bookmaker feeds.</li>
+<li>No unofficial aggregators or fan wikis.</li>
+<li>No predictions, rumors or transfer news.</li>
+</ul>
+<h2>Freshness</h2>
+<p>Both sources are re-queried three times a day (08:05, 12:05 and 19:05 Philippine Time). The footer of every page shows the last data refresh. If a source is unreachable, the build keeps the last good data instead of publishing an empty page.</p>"""),
         "/how-we-update/": ("How We Update This Site", "Data sources, update frequency and how to read the standings tables: ESPN scoreboards for the NBA and the official PVL site, refreshed daily.",
                             """<h1>How We Update This Site</h1>
 <h2>Sources</h2>
@@ -1220,6 +1262,32 @@ def build_index_pages():
     page(url, "PVL Players - Profiles by Team", "PVL player profiles grouped by team: position, height, school and birthday for every player in our archive, with links to each profile page.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
+def build_author_page():
+    url = "/author/miguel-santos/"
+    schema = {"@context": "https://schema.org", "@type": "Person",
+              "name": "Miguel Santos", "url": SITE + url,
+              "jobTitle": "Editor, Rgyyui"}
+    bod = head("Miguel Santos - Editor, Rgyyui",
+               "Miguel Santos is the editor of Rgyyui. He compiles the NBA and PVL schedules, scores and standings published on this site.",
+               url, schema)
+    bod += crumb([("Home", "/"), ("About", "/about/"), ("Miguel Santos", None)])
+    bod += """<h1>Miguel Santos</h1>
+<p class="lede">Editor, Rgyyui</p>
+<p>Miguel Santos edits Rgyyui. He compiles the NBA and PVL schedules, scores and standings published on this site: checking each day&rsquo;s results against the official sources, keeping the standings arithmetic honest, and fixing errors readers report.</p>
+<h2>What he is responsible for</h2>
+<ul>
+<li>Daily NBA and PVL results: scores, quarter and set breakdowns, and final status.</li>
+<li>Standings: wins, losses and points counted from completed games only, in Philippine Time.</li>
+<li>Player pages: season averages aggregated from completed regular-season box scores.</li>
+<li>Corrections: every reported error is checked against the official source before it is fixed.</li>
+</ul>
+<p>Questions or corrections go through the <a href="/contact/">contact page</a>.</p>"""
+    page(url, "Miguel Santos - Editor, Rgyyui",
+         "Miguel Santos is the editor of Rgyyui. He compiles the NBA and PVL schedules, scores and standings published on this site.",
+         bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1],
+         schema)
+
+
 def build_sitemap_index():
     # html sitemap
     groups = [
@@ -1228,6 +1296,12 @@ def build_sitemap_index():
                  ("/nba-standings/", "NBA standings"), ("/what-time-is-the-nba-game-today-philippines/", "What time is the game today")]),
         ("PVL", [("/pvl-schedule/", "PVL schedule"), ("/pvl-schedule-today/", "PVL schedule today"),
                  ("/pvl-results-today/", "PVL results today"), ("/pvl-standings/", "PVL standings")]),
+        ("Site", [("/about/", "About this site"), ("/how-we-update/", "How we update"),
+                 ("/methodology/", "Methodology"), ("/data-sources/", "Data sources"),
+                 ("/author/miguel-santos/", "Editor: Miguel Santos"),
+                 ("/nba-players/", "NBA players"), ("/nba-teams/", "NBA teams"),
+                 ("/pvl-players/", "PVL players"), ("/pvl-teams/", "PVL teams"),
+                 ("/privacy/", "Privacy policy"), ("/contact/", "Contact")]),
     ]
     url = "/sitemap/"
     bod = head("Sitemap", "HTML index of every section on this site.", url)
@@ -1296,6 +1370,7 @@ def main():
     build_pvl()
     build_index_pages()
     build_static()
+    build_author_page()
     build_sitemap_index()
     build_404()
 

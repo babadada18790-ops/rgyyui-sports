@@ -23,6 +23,14 @@ def _valid_summary(p):
 
 
 def get(eid):
+    # Event ids come from the ESPN feed and are interpolated into a filesystem
+    # path and a request URL below. Only plain digits are valid: anything else
+    # (a "../" traversal, a "/" absolute path, a "?" query injection) is
+    # rejected before it reaches either sink.
+    eid = str(eid)
+    if not eid.isdigit():
+        print(f"  skip non-numeric event id: {eid!r}")
+        return eid, False
     p = os.path.join(SNAP, eid + ".json")
     if os.path.exists(p) and os.path.getsize(p) > 500 and _valid_summary(p):
         return eid, True
@@ -43,8 +51,8 @@ def main():
     ev = json.load(open(os.path.join(DATA, "nba_events.json")))
     fin = [e for e in ev if e["status"]["type"]["name"] in ("STATUS_FINAL", "STATUS_FINAL_OT")
            and (e.get("season") or {}).get("type") == 2]  # regular season only; preseason boxscores are never fetched
-    ids = [e["id"] for e in fin]
-    print("finished", len(ids))
+    ids = [str(e["id"]) for e in fin if str(e["id"]).isdigit()]
+    print("finished", len(ids), f"({len(fin) - len(ids)} non-numeric ids skipped)")
     ok = 0
     with ThreadPoolExecutor(max_workers=5) as ex:
         for i, (eid, good) in enumerate(ex.map(get, ids), 1):

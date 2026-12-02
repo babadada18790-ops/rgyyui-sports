@@ -10,7 +10,19 @@ os.makedirs(SNAP, exist_ok=True)
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
 
 
+SLUG_RE = re.compile(r"^[a-z0-9-]+$")
+
+
 def get(slug):
+    # Slugs come from committed data/pvl_players.json and are interpolated
+    # into a filesystem path and a request URL below. Only lowercase
+    # alphanumeric slugs with hyphens are valid: anything else (a "../"
+    # traversal, a "/" absolute path, a "?" query injection) is rejected
+    # before it reaches either sink.
+    slug = str(slug)
+    if not SLUG_RE.match(slug):
+        print(f"  skip invalid player slug: {slug!r}")
+        return slug, None
     p = os.path.join(SNAP, slug + ".html")
     if os.path.exists(p) and os.path.getsize(p) > 500:
         return slug, open(p, encoding="utf-8", errors="replace").read()

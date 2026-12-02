@@ -1,0 +1,10 @@
+# Keep the pinned GitHub Actions in .github/workflows/update.yml up to date.
+# Actions are pinned to commit SHAs (security-audit run-1 F5); Dependabot
+# proposes SHA updates so the pins do not rot silently.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 5

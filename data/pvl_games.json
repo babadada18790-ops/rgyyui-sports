@@ -21784,5 +21784,57 @@
   "note": "Battle for Bronze",
   "pdf": "https://dashboard.pvl.ph/assets/match_results/pdf/PVL2627B-W40-NXL-CMF-P2.pdf",
   "played": true
+ },
+ {
+  "conf_id": 21,
+  "conf_name": "2026 All Filipino Conference",
+  "date": "2026-12-01",
+  "venue": "Philsports Arena",
+  "home_code": "CCS",
+  "away_code": "FFF",
+  "home_name": "Creamline Cool Smashers",
+  "away_name": "Farm Fresh Foxies",
+  "home_score": 3,
+  "away_score": 0,
+  "home_sets": [
+   25,
+   25,
+   25
+  ],
+  "away_sets": [
+   17,
+   22,
+   22
+  ],
+  "note": "Championship",
+  "pdf": "https://dashboard.pvl.ph/assets/match_results/pdf/PVL2627B-W43-CCS-FFF-P2.pdf",
+  "played": true
+ },
+ {
+  "conf_id": 21,
+  "conf_name": "2026 All Filipino Conference",
+  "date": "2026-12-01",
+  "venue": "Philsports Arena",
+  "home_code": "CMF",
+  "away_code": "NXL",
+  "home_name": "Choco Mucho Flying Titans",
+  "away_name": "Nxled Chameleons",
+  "home_score": 3,
+  "away_score": 1,
+  "home_sets": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "away_sets": [
+   27,
+   21,
+   14,
+   19
+  ],
+  "note": "Battle for Bronze",
+  "pdf": "https://dashboard.pvl.ph/assets/match_results/pdf/PVL2627B-W42-CMF-NXL-P2.pdf",
+  "played": true
  }
 ]

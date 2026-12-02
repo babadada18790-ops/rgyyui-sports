@@ -63,9 +63,14 @@ def load_existing_players():
             data = json.load(fh)
         players = data.get("nba", {}).get("players") or []
         return [p for p in players if p.get("id")]
-    except Exception as exc:  # corrupt file must not crash the build
-        print("[players] could not read existing site_data.json:", exc)
-        return []
+    except Exception as exc:  # a present-but-corrupt file must fail the build,
+        # not silently carry zero players (guard.py would block the deploy
+        # anyway, but failing here names the cause in the build log).
+        raise SystemExit(
+            "site_data.json exists but could not be parsed ({}): {}\n"
+            "Restore the file and re-run; rebuilding the player list from "
+            "nothing would drop every /nba-players/ page.".format(path, exc)
+        )
 
 
 def published_preseason_filtered():
