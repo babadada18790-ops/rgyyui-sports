@@ -84,6 +84,217 @@ for _p in H2H_PAIRS:
 urls = []          # every canonical page url
 pages_written = 0
 
+# E8 control group (foundation-149, 2026-12-03): these pages get no C1-content
+# additions in this pass. Everything else keeps the new reading sections.
+CONTROL_NO_C1 = {
+    "/nba-players/aaron-gordon/",
+    "/nba-players/aaron-nesmith/",
+    "/nba-players/aaron-wiggins/",
+    "/nba-head-to-head/atlanta-hawks-vs-charlotte-hornets/",
+    "/nba-head-to-head/atlanta-hawks-vs-washington-wizards/",
+    "/pvl-players/abilaine-ann-goc/",
+    "/pvl-players/aduke-ogunsanya/",
+}
+
+
+def _ordinal(n):
+    if 10 <= n % 100 <= 20:
+        suf = "th"
+    else:
+        suf = {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{suf}"
+
+
+def _median(vals):
+    vals = sorted(vals)
+    if not vals:
+        return None
+    m = len(vals) // 2
+    return vals[m] if len(vals) % 2 else (vals[m - 1] + vals[m]) / 2
+
+
+# Per-player league ranks, computed once from the season aggregates in
+# site_data.json. Ranks are by the per-game average, highest first.
+def _rank_map(players, key):
+    order = sorted(players, key=lambda p: (-(p[key] if p[key] is not None else -1), p["name"]))
+    return {p["id"]: i + 1 for i, p in enumerate(order)}
+
+
+NBA_PLAYERS = NBA["players"]
+NBA_N = len(NBA_PLAYERS)
+NBA_RANK = {k: _rank_map(NBA_PLAYERS, k) for k in ("ppg", "rpg", "apg", "mpg")}
+NBA_POS_RANK = {}
+for _pos in ("G", "F", "C"):
+    _group = [p for p in NBA_PLAYERS if p["position"] == _pos]
+    NBA_POS_RANK[_pos] = {k: _rank_map(_group, k) for k in ("ppg", "rpg", "apg", "mpg")}
+NBA_POS_COUNT = {p: len([q for q in NBA_PLAYERS if q["position"] == p]) for p in ("G", "F", "C")}
+NBA_POS_MEDIAN_FG = {p: _median([q["fgpct"] for q in NBA_PLAYERS if q["position"] == p and q["fgpct"] is not None]) for p in ("G", "F", "C")}
+NBA_TEAM_PTS = collections.defaultdict(int)
+for _p in NBA_PLAYERS:
+    NBA_TEAM_PTS[_p["team_id"]] += _p["pts"]
+NBA_TEAM_RANK_PPG = {}
+for _tid in {p["team_id"] for p in NBA_PLAYERS}:
+    _roster = sorted([p for p in NBA_PLAYERS if p["team_id"] == _tid], key=lambda p: -p["ppg"])
+    NBA_TEAM_RANK_PPG.update({_p["id"]: i + 1 for i, _p in enumerate(_roster)})
+NBA_TEAM_STAND = {}
+for _conf in ("east", "west"):
+    for _r in NBA["standings"][_conf]:
+        NBA_TEAM_STAND[_r["id"]] = {"rank": _r["rank"], "w": _r["w"], "l": _r["l"], "conf": _conf}
+
+POS_PLURAL = {"G": "guards", "F": "forwards", "C": "centres"}
+
+
+def nba_player_reading(p):
+    """Two to three sentences plus a rank table, all computed from this
+    player's own season line, his team roster and the league table."""
+    pos = p["position"] or "G"
+    pos_n = NBA_POS_COUNT.get(pos, NBA_N)
+    team_rank = NBA_TEAM_RANK_PPG.get(p["id"])
+    share = (100.0 * p["pts"] / NBA_TEAM_PTS[p["team_id"]]) if NBA_TEAM_PTS.get(p["team_id"]) else None
+    s1 = (f"{p['name']} ranks {_ordinal(NBA_RANK['ppg'][p['id']])} of {NBA_N} qualified players "
+          f"in scoring at {p['ppg']} points per game, {_ordinal(NBA_POS_RANK[pos]['ppg'][p['id']])} "
+          f"among {POS_PLURAL.get(pos, 'players')}.")
+    if team_rank == 1:
+        s1 += f" He leads the {p['team']} in scoring."
+    elif team_rank in (2, 3):
+        s1 += f" He is the {p['team']}'s {_ordinal(team_rank)} scorer."
+    if share is not None:
+        s1 += f" His {p['pts']} points are {share:.1f}% of everything the {p['team']} roster has scored this season."
+    s2_parts = []
+    if NBA_RANK["apg"][p["id"]] <= 30:
+        s2_parts.append(f"his {p['apg']} assists per game rank {_ordinal(NBA_RANK['apg'][p['id']])} in the league")
+    if NBA_RANK["rpg"][p["id"]] <= 30:
+        s2_parts.append(f"his {p['rpg']} rebounds per game rank {_ordinal(NBA_RANK['rpg'][p['id']])}")
+    if p["fgpct"] is not None and NBA_POS_MEDIAN_FG.get(pos) is not None:
+        med = NBA_POS_MEDIAN_FG[pos]
+        s2_parts.append(f"he shoots {p['fgpct']}% from the field against a {med:.1f}% median for {POS_PLURAL.get(pos, 'players')}")
+    s2 = ""
+    if s2_parts:
+        s2 = "Beyond scoring, " + "; ".join(s2_parts) + "."
+    else:
+        s2 = (f"His line is scoring-led: {p['rpg']} rebounds and {p['apg']} assists per game sit "
+              f"outside the league top 30 in both categories.")
+    stand = NBA_TEAM_STAND.get(p["team_id"])
+    s3 = f"He has started {p['gs']} of his {p['gp']} games, averaging {p['mpg']} minutes."
+    if stand:
+        s3 += (f" The {p['team']} are {stand['w']}-{stand['l']}, "
+               f"{_ordinal(stand['rank'])} in the {stand['conf'].title()}ern Conference.")
+    rows = "".join(
+        f"<tr><td>{label}</td><td class='num'>{val}</td>"
+        f"<td class='num'>{_ordinal(NBA_RANK[key][p['id']])} of {NBA_N}</td>"
+        f"<td class='num'>{_ordinal(NBA_POS_RANK[pos][key][p['id']])} of {pos_n} {POS_PLURAL.get(pos, '')}</td></tr>"
+        for label, val, key in (("Points per game", p["ppg"], "ppg"), ("Rebounds per game", p["rpg"], "rpg"),
+                                ("Assists per game", p["apg"], "apg"), ("Minutes per game", p["mpg"], "mpg")))
+    return (f"<h2>Reading the numbers</h2><p>{esc(s1)}</p><p>{esc(s2)}</p><p>{esc(s3)}</p>"
+            f"<div class='tw'><table><thead><tr><th>Stat</th><th class='num'>Per game</th>"
+            f"<th class='num'>League rank</th><th class='num'>Among {POS_PLURAL.get(pos, 'players')}</th></tr></thead>"
+            f"<tbody>{rows}</tbody></table></div>"
+            f"<p class='note'>Ranks cover the {NBA_N} players who qualify for a page "
+            f"(6+ games, 10+ minutes per game). Ranks and shares are recomputed from the "
+            f"box-score aggregates on every build.</p>")
+
+
+def h2h_reading(p, s):
+    """Series judgment from the completed meetings: last result, streak,
+    home edge, scoring averages and the next meeting. Nothing is guessed;
+    every figure comes from the meetings table on the same page."""
+    finals = [g for g in s["meetings"] if g["state"] == "final"]
+    finals.sort(key=lambda x: (x["date"], x["time"]))
+    if not finals:
+        return ""
+    a_name, b_name = p["team_a"], p["team_b"]
+    last = finals[-1]
+    lw = last["home"]["name"] if (last["home"]["score"] or 0) > (last["away"]["score"] or 0) else last["away"]["name"]
+    margin = abs((last["home"]["score"] or 0) - (last["away"]["score"] or 0))
+    s1 = (f"The last meeting was {last['date']}: {last['away']['name']} {last['away']['score']}-"
+          f"{last['home']['score']} {last['home']['name']}. {lw} won by {margin} point{'s' if margin != 1 else ''}.")
+    streak_team, streak_n = None, 0
+    for g in reversed(finals):
+        w = g["home"]["name"] if (g["home"]["score"] or 0) > (g["away"]["score"] or 0) else g["away"]["name"]
+        if streak_team is None:
+            streak_team, streak_n = w, 1
+        elif w == streak_team:
+            streak_n += 1
+        else:
+            break
+    s2 = ""
+    if streak_n >= 2:
+        s2 = f"That made it {streak_n} straight wins for {streak_team} in this series."
+    home_wins = sum(1 for g in finals if (g["home"]["score"] or 0) > (g["away"]["score"] or 0))
+    a_pts = [ (g["away"]["score"] if g["away"]["slug"] == p["slug_a"] else g["home"]["score"]) or 0 for g in finals]
+    b_pts = [ (g["away"]["score"] if g["away"]["slug"] == p["slug_b"] else g["home"]["score"]) or 0 for g in finals]
+    avg_margin = sum(abs((g["home"]["score"] or 0) - (g["away"]["score"] or 0)) for g in finals) / len(finals)
+    s3 = (f"Across the {len(finals)} completed meeting{'s' if len(finals) != 1 else ''}, {a_name} average "
+          f"{sum(a_pts) / len(a_pts):.1f} points per meeting and {b_name} {sum(b_pts) / len(b_pts):.1f}, with an average "
+          f"margin of {avg_margin:.1f} points. The home team has won {home_wins} of {len(finals)}.")
+    nxt = [g for g in s["meetings"] if g["state"] != "final"]
+    nxt.sort(key=lambda x: (x["date"], x["time"]))
+    s4 = ""
+    if nxt:
+        n = nxt[0]
+        s4 = f"They meet again on {n['date']} ({n['time']} PHT)."
+    paras = "".join(f"<p>{esc(x)}</p>" for x in (s1, s2, s3, s4) if x)
+    return f"<h2>Reading the series</h2>{paras}"
+
+
+POS_FULL_PLURAL = {"MB": "middle blockers", "OH": "outside hitters", "S": "setters",
+                   "OP": "opposite hitters", "L": "liberos"}
+
+
+def pvl_player_reading(p, conf_label, stand_row, recent, roster, all_players):
+    """Team-context reading for a PVL player page: the club's standing and
+    recent form, plus where the player sits on the roster (position group
+    size and height against the roster median). PVL profiles carry no
+    per-player match stats, so nothing is claimed about the player's own
+    scoring. Free Agents are not a club, so their comparison pool is every
+    player at the same position in the archive, not a roster."""
+    if stand_row:
+        s1 = (f"{p['name']} plays {p['position'] + ' ' if p.get('position') else ''}for the {p['team']}, who sit "
+              f"{_ordinal(stand_row['rank'])} in the {conf_label} at {stand_row['w']}-{stand_row['l']} "
+              f"({stand_row['pts']} points).")
+    else:
+        s1 = f"{p['name']} plays {p['position'] + ' ' if p.get('position') else ''}for the {p['team']}."
+    s2 = ""
+    if recent:
+        wins = sum(1 for _, res in recent if res == "W")
+        s2 = f"The team have won {wins} of their last {len(recent)} matches in our archive."
+    s3 = ""
+    pos = p.get("position") or ""
+    pool, med_label = roster, "the roster median height"
+    if p["team"] == "Free Agents":
+        pool = [q for q in all_players if q.get("position") == pos]
+        med_label = f"the median height of {POS_FULL_PLURAL.get(pos, 'players')} in our archive"
+    if pos in POS_FULL_PLURAL:
+        if p["team"] == "Free Agents":
+            pool_label = "in our archive"
+        else:
+            pool_label = f"on the {p['team']} roster"
+        same = [q for q in pool if q.get("position") == pos]
+        if len(same) == 1:
+            s3 = f"{p['name']} is the only {POS_FULL_PLURAL[pos][:-1]} {pool_label}."
+        else:
+            s3 = f"{p['name']} is one of {len(same)} {POS_FULL_PLURAL[pos]} {pool_label}."
+    s4 = ""
+    m = re.search(r"(\d+)", (p.get("info") or {}).get("Height") or "")
+    heights = []
+    for q in pool:
+        hm = re.search(r"(\d+)", (q.get("info") or {}).get("Height") or "")
+        if hm:
+            heights.append(int(hm.group(1)))
+    if m and heights:
+        h = int(m.group(1))
+        med = _median(heights)
+        if med is not None:
+            diff = h - med
+            if abs(diff) < 1:
+                s4 = f"At {h} cm, {p['name']} matches {med_label}."
+            elif diff > 0:
+                s4 = f"At {h} cm, {p['name']} is {diff:.0f} cm above {med_label} of {med:.0f} cm."
+            else:
+                s4 = f"At {h} cm, {p['name']} is {-diff:.0f} cm below {med_label} of {med:.0f} cm."
+    paras = "".join(f"<p>{esc(x)}</p>" for x in (s1, s2, s3, s4) if x)
+    return f"<h2>Reading the profile</h2>{paras}"
+
 LLMS_TXT = """# Rgyyui — NBA and PVL Schedules, Scores and Standings in Philippine Time
 
 > Rgyyui publishes structured schedules, results and standings for the NBA
@@ -715,9 +926,11 @@ def build_nba_h2h():
                 f"<td><a href=\"{gurl}\">{esc(a['name'])} at {esc(h['name'])}</a></td>"
                 f"<td class='num'>{esc(score)}</td><td>{esc(res)}</td></tr>"
             )
-        bod += ("<h2>All meetings</h2><div class='tw'><table><thead><tr><th>Date</th><th>Game</th>"
+        bod += (f"<h2>All meetings</h2><div class='tw'><table><thead><tr><th>Date</th><th>Game</th>"
                 "<th class='num'>Score</th><th>Status</th></tr></thead><tbody>"
                 + "".join(rows) + "</tbody></table></div>")
+        if url not in CONTROL_NO_C1:
+            bod += h2h_reading(p, s)
         bod += (f"<h2>Teams</h2><div class='grid g2'>"
                 f"<div class='card'><h3><a href=\"/nba-teams/{p['slug_a']}/\">{esc(a_name)}</a></h3>"
                 f"<p class='note'>Schedule, results and record.</p></div>"
@@ -815,6 +1028,8 @@ def build_nba_players():
 <tr><td>Free throw %</td><td class="num">{p['ftm']}-{p['fta']}</td><td class="num">{ft}</td></tr>
 </tbody></table></div>"""
         bod += f'<p class="note">Averages are calculated from box scores of completed regular-season games in our dataset ({esc(UPDATED)}). Players with fewer than 6 games or under 10 minutes per game are not listed.</p>'
+        if url not in CONTROL_NO_C1:
+            bod += nba_player_reading(p)
         bod += f'<p><a href="/nba-teams/{p["team_slug"]}/">View all {esc(p["team"])} players and schedule</a></p>'
         # Meta description must stay in the 140-160 char band: names vary a lot.
         desc = f"{p['name']} {D['season']} averages: {p['ppg']} PPG, {p['rpg']} RPG, {p['apg']} APG in {p['gp']} games for {p['team']}. Season totals, shooting percentages and minutes played."
@@ -1115,6 +1330,18 @@ def build_pvl():
         tg.sort(key=lambda x: x["date"], reverse=True)
         if tg:
             bod += f"<h2>Team results in our archive</h2>" + pvl_match_table(tg[:10], show_date=True)
+        if url not in CONTROL_NO_C1:
+            _cur = max(confs)
+            _rows = PVL["standings"].get(str(_cur), [])
+            _row = next((r for r in _rows if r["code"] == p["code"]), None)
+            _recent = []
+            for _g in tg[:5]:
+                _mine = _g["home_score"] if _g["home_code"] == p["code"] else _g["away_score"]
+                _theirs = _g["away_score"] if _g["home_code"] == p["code"] else _g["home_score"]
+                _recent.append((_g["date"], "W" if (_mine or 0) > (_theirs or 0) else "L"))
+            bod += pvl_player_reading(p, conf_label[_cur], _row, _recent,
+                                      [q for q in PVL["players"] if q["code"] == p["code"]],
+                                      PVL["players"])
         bod += f'<p class="note">Profile data from the official PVL player pages. Retrieved {esc(UPDATED)}.</p>'
         page(url, re.sub("&ndash;", "-", f"{p['name']} - {p['team']}"), desc, bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
