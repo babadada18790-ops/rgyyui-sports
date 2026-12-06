@@ -6,6 +6,10 @@ name: Update and deploy
 #   11:05 UTC = 19:05 PHT  -> evening games
 #
 # Manual run: Actions -> "Update and deploy" -> Run workflow.
+#
+# Deploy target: Cloudflare Pages (free tier), project "rgyyui".
+# Netlify is kept only as a manual fallback (deploy.sh); the scheduled
+# runs no longer deploy there (quota blocked since 2026-12-01).
 
 on:
   schedule:
@@ -23,8 +27,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     env:
-      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
-      NETLIFY_SITE_ID: 0887b35c-b730-4de2-b09e-50cdef6d2bd4
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       TZ: Asia/Manila
 
     steps:
@@ -48,8 +52,11 @@ jobs:
           restore-keys: |
             snapshots-
 
-      - name: Fetch, rebuild, verify, guard, deploy
+      - name: Fetch, rebuild, verify, guard
         run: bash update.sh
+
+      - name: Deploy to Cloudflare Pages
+        run: npx -y wrangler@4 pages deploy dist --project-name=rgyyui --branch=main --commit-dirty=true
 
       - name: Upload build report
         if: always()
