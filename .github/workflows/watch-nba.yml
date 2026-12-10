@@ -1,0 +1,60 @@
+name: Watch NBA finals
+
+# Event-driven trigger for rgyyui.com. The scheduled "Update and deploy"
+# workflow runs only 3x/day and GitHub's free tier starts it 60-100 minutes
+# late, so a game that ends just after a run can take hours to appear.
+# This watcher polls the ESPN scoreboard every 15 minutes during the NBA
+# window (07:00-16:00 PHT) and dispatches "Update and deploy" the moment
+# a new final appears. Typical latency: poll 15 min + dispatch/build ~5 min.
+#
+# It never touches update.sh or the existing workflow, and it never
+# dispatches on its first run (it only primes data/nba-finals-state.json).
+# PBA is out of scope: rebanse.ph lags 24+ hours, polling cannot fix that.
+
+on:
+  schedule:
+    # 23:00-08:45 UTC = 07:00-16:45 PHT, every 15 minutes
+    - cron: "0,15,30,45 23,0-8 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: rgyyui-watch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Poll ESPN for new finals
+        id: watch
+        run: python3 watch_nba.py
+
+      - name: Commit finals state
+        if: steps.watch.outputs.changed == 'true'
+        run: |
+          if [ -n "$(git status --porcelain data/nba-finals-state.json)" ]; then
+            git config user.name "rgyyui-bot"
+            git config user.email "bot@rgyyui.com"
+            git add data/nba-finals-state.json
+            git commit -m "data: NBA finals state $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash || true
+            git push || echo "state push failed; next tick retries"
+          fi
+
+      - name: Dispatch update workflow
+        if: steps.watch.outputs.dispatch == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "Update and deploy" --ref main
