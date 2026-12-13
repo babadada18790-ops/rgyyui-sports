@@ -24,8 +24,10 @@ DIST = os.path.join(ROOT, "dist")
 BASELINE = os.path.join(ROOT, "data", "page_baseline.json")
 SITE_DATA = os.path.join(ROOT, "data", "site_data.json")
 
-# Below this the build is broken, not merely thinner.
-HARD_FLOOR = 2500
+# Below this the build is broken, not merely thinner. Lowered from 2500
+# for the 2026-12-13 scope cut (fixture pages only 14 days out, ~2,310
+# HTML pages expected); still far above a collapsed build.
+HARD_FLOOR = 2000
 
 
 def html_count():

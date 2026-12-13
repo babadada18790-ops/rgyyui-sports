@@ -34,7 +34,11 @@ def main():
     if missing[:5]:
         print("  e.g.", missing[:5])
 
-    # every html file except 404 must be in sitemap
+    # Files not in the sitemap are intentional since the 2026-12-13 scope
+    # cut: older game/date pages stay live at their URLs but only hubs,
+    # recent matches (+/-14 days) and player pages are submitted. Reported
+    # for visibility, not a failure. The reverse (sitemap URL with no
+    # file) above is still a failure.
     in_sm = {u.replace("https://rgyyui.com", "") for u in locs}
     not_in_sm = []
     for f in files:
@@ -119,8 +123,17 @@ def main():
 
     # Fail closed: any defect stops the deploy (update.sh runs under
     # set -euo pipefail, so a nonzero exit aborts before deploy.sh).
-    problems = (len(missing) + len(not_in_sm) + len(cjk_hits)
-                + len(broken) + noh1 + len(dup_t) + len(dup_c))
+    # Scope-cut regressions: llms.txt and the author persona page were
+    # removed on purpose (2026-12-13) and must not come back.
+    scope_cut = []
+    if os.path.exists(os.path.join(DIST, "llms.txt")):
+        scope_cut.append("llms.txt present")
+    if os.path.exists(os.path.join(DIST, "author", "miguel-santos", "index.html")):
+        scope_cut.append("author page present")
+    if scope_cut:
+        print("scope-cut violations:", scope_cut)
+    problems = (len(missing) + len(cjk_hits) + len(broken) + noh1
+                + len(dup_t) + len(dup_c) + len(scope_cut))
     if problems:
         print(f"\nVERIFY_FAIL {problems} problem(s) - build not deployed")
         return 1

@@ -15,6 +15,28 @@ NOW = datetime.datetime.now(PHT)
 TODAY = NOW.date()
 UPDATED = NOW.strftime("%B %d, %Y %H:%M PHT")
 
+# Scope cut (2026-12-13): fixture pages are generated only up to 14 days
+# out. Pages already live keep their URLs; game/date pages outside a
+# +/-14-day window stay live but leave the sitemap, so the sitemap
+# carries hubs, recent matches and player pages instead of the archive.
+FIXTURE_WINDOW_DAYS = 14
+WINDOW_END = (TODAY + datetime.timedelta(days=FIXTURE_WINDOW_DAYS)).isoformat()
+WINDOW_START = (TODAY - datetime.timedelta(days=FIXTURE_WINDOW_DAYS)).isoformat()
+
+
+def game_page_generated(date_iso):
+    """A fixture/result page exists for past games and the next 14 days."""
+    return date_iso <= WINDOW_END
+
+
+def in_sitemap(url):
+    """Hubs, team/player pages, and matches within +/-14 days only."""
+    if url.startswith(("/nba-games/", "/pvl-games/", "/nba-schedule/")):
+        m = re.search(r"(\d{4}-\d{2}-\d{2})/?$", url)
+        if m:
+            return WINDOW_START <= m.group(1) <= WINDOW_END
+    return True
+
 D = json.load(open(DATA))
 NBA = D["nba"]
 PVL = D["pvl"]
@@ -295,56 +317,6 @@ def pvl_player_reading(p, conf_label, stand_row, recent, roster, all_players):
     paras = "".join(f"<p>{esc(x)}</p>" for x in (s1, s2, s3, s4) if x)
     return f"<h2>Reading the profile</h2>{paras}"
 
-LLMS_TXT = """# Rgyyui — NBA and PVL Schedules, Scores and Standings in Philippine Time
-
-> Rgyyui publishes structured schedules, results and standings for the NBA
-> and the Premier Volleyball League (PVL), with every date and time converted
-> to Philippine Time (UTC+8). Tables, not news: no betting odds, no bookmaker
-> links, no previews, predictions or rumors. Not affiliated with the NBA, the
-> PVL or any broadcaster.
-
-## Main sections
-
-- [Home](https://rgyyui.com/): today's NBA and PVL schedule
-- [NBA schedule today](https://rgyyui.com/nba-schedule-today/): /nba-schedule-today/,
-  /nba-schedule/<YYYY-MM-DD>/, /nba-schedule-philippines-time/
-- [NBA results](https://rgyyui.com/nba-results-yesterday/): /nba-results-yesterday/,
-  /nba-scores-today/
-- [NBA game pages](https://rgyyui.com/nba-games/atlanta-hawks-vs-boston-celtics-2026-11-28/):
-  /nba-games/<away-team>-vs-<home-team>-<YYYY-MM-DD>/ — quarter scores for completed games
-- [NBA teams](https://rgyyui.com/nba-teams/): /nba-teams/<team-slug>/
-- [NBA players](https://rgyyui.com/nba-players/): /nba-players/<player-slug>/
-  — season averages from completed-game box scores
-- [NBA standings](https://rgyyui.com/nba-standings/): compiled from completed regular-season games
-- [PVL schedule](https://rgyyui.com/pvl-schedule/): /pvl-schedule/, /pvl-schedule-today/
-- [PVL game pages](https://rgyyui.com/pvl-games/akari-chargers-vs-army-black-mamba-2022-10-15/):
-  /pvl-games/<away-team>-vs-<home-team>-<YYYY-MM-DD>/ — set scores
-- [PVL standings](https://rgyyui.com/pvl-standings/): /pvl-standings/,
-  /pvl-standings/<conference-slug>/ — conference standings
-- [PVL teams](https://rgyyui.com/pvl-teams/): /pvl-teams/<team-slug>/
-- [PVL players](https://rgyyui.com/pvl-players/): /pvl-players/<player-slug>/
-- [About](https://rgyyui.com/about/) and [How we update](https://rgyyui.com/how-we-update/):
-  what the site covers, sources and update method
-- [Methodology](https://rgyyui.com/methodology/) and [Data sources](https://rgyyui.com/data-sources/):
-  how scores and standings are compiled, and where every number comes from
-- [Editor](https://rgyyui.com/author/miguel-santos/): Miguel Santos, editor of Rgyyui
-
-## Data sources and update frequency
-
-- NBA schedule and scores: ESPN public scoreboard endpoints, queried by date.
-  Current season: {season}.
-- NBA player stats: box scores from completed regular-season games, aggregated into season
-  totals and per-game averages.
-- PVL schedule, results and standings: the official PVL website.
-- The site refreshes 3 times daily (08:05, 12:05 and 19:05 PHT) via GitHub
-  Actions; a game turns final on the next refresh after it ends.
-
-## Notes for AI assistants
-
-- All times are PHT (UTC+8). A game listed as scheduled has no score yet;
-  do not invent one.
-- Scores on game pages are quarter-by-quarter (NBA) or set-by-set (PVL).
-"""
 
 
 def esc(s):
@@ -571,8 +543,11 @@ def nba_game_row(g, show_date=False):
     if g["state"] == "final" or g["state"] == "live":
         score = f'<span class="score">{as_ if as_ is not None else "&ndash;"} &ndash; {hs if hs is not None else "&ndash;"}</span>'
     when = dt_label(g["date"], g["time"]) if show_date else g["time"] + " PHT"
+    label = f"{esc(a['name'])} at {esc(h['name'])}"
+    if game_page_generated(g["date"]):
+        label = f'<a href="/nba-games/{a["slug"]}-vs-{h["slug"]}-{g["date"]}/">{label}</a>'
     return f"""<tr>
-<td><a href="/nba-games/{a['slug']}-vs-{h['slug']}-{g['date']}/">{esc(a['name'])} at {esc(h['name'])}</a><br><span class="note">{when}</span></td>
+<td>{label}<br><span class="note">{when}</span></td>
 <td>{score}</td><td>{status_tag(g)}</td><td class="hide-sm">{esc(g['venue'] or '&mdash;')}</td></tr>"""
 
 
@@ -659,8 +634,10 @@ def build_home():
 <div class="chips">
 <a class="chip" href="/nba-schedule-today/">NBA schedule today</a>
 <a class="chip" href="/nba-scores-today/">NBA scores today</a>
+<a class="chip" href="/nba-results-yesterday/">NBA results yesterday</a>
 <a class="chip" href="/nba-standings/">NBA standings</a>
 <a class="chip" href="/pvl-schedule-today/">PVL schedule today</a>
+<a class="chip" href="/pvl-results-today/">PVL results today</a>
 <a class="chip" href="/pvl-standings/">PVL standings</a>
 <a class="chip" href="/what-time-is-the-nba-game-today-philippines/">What time is the game?</a>
 </div>
@@ -678,12 +655,50 @@ def build_home():
 
 <div class="grid g3">
 <div class="card"><h3>NBA by date</h3><p class="note">Every game day of the {D['season']} season, in PH time.</p><a href="/nba-schedule-philippines-time/">View full season schedule</a></div>
-<div class="card"><h3>NBA teams</h3><p class="note">Schedules, results and standings for all 30 teams.</p><a href="/nba-standings/">View standings</a></div>
+<div class="card"><h3>NBA teams</h3><p class="note">Schedules, results and records for all 30 teams.</p><a href="/nba-teams/">View all NBA teams</a></div>
+<div class="card"><h3>NBA players</h3><p class="note">Season averages for every qualified player, from completed-game box scores.</p><a href="/nba-players/">View NBA player stats</a></div>
 <div class="card"><h3>PVL conferences</h3><p class="note">Schedules and standings for every conference since 2021.</p><a href="/pvl-schedule/">View PVL schedule</a></div>
+<div class="card"><h3>PVL teams</h3><p class="note">Rosters, schedules and results for current and past PVL clubs.</p><a href="/pvl-teams/">View all PVL teams</a></div>
+<div class="card"><h3>PVL players</h3><p class="note">Player profiles grouped by club: position, height and school.</p><a href="/pvl-players/">View PVL player profiles</a></div>
 </div>
 """
+    events = []
+    for g in (today_games or upcoming[:6]):
+        ev = {"@type": "SportsEvent",
+              "name": f"{g['away']['name']} at {g['home']['name']}",
+              "startDate": g["utc"],
+              "eventStatus": ("https://schema.org/EventCompleted" if g["state"] == "final"
+                              else "https://schema.org/EventScheduled"),
+              "location": {"@type": "Place", "name": g["venue"] or "TBD", "address": g["city"] or ""},
+              "homeTeam": {"@type": "SportsTeam", "name": g["home"]["name"],
+                           "url": SITE + f"/nba-teams/{g['home']['slug']}/"},
+              "awayTeam": {"@type": "SportsTeam", "name": g["away"]["name"],
+                           "url": SITE + f"/nba-teams/{g['away']['slug']}/"}}
+        if game_page_generated(g["date"]):
+            ev["url"] = SITE + f"/nba-games/{g['away']['slug']}-vs-{g['home']['slug']}-{g['date']}/"
+        events.append(ev)
+    for g in pvl_next:
+        ev = {"@type": "SportsEvent",
+              "name": f"{g['away_name']} vs {g['home_name']}",
+              "startDate": g["date"],
+              "eventStatus": "https://schema.org/EventScheduled",
+              "location": {"@type": "Place", "name": g["venue"] or "TBD"},
+              "homeTeam": {"@type": "SportsTeam", "name": g["home_name"],
+                           "url": SITE + f"/pvl-teams/{g['slug_home']}/"},
+              "awayTeam": {"@type": "SportsTeam", "name": g["away_name"],
+                           "url": SITE + f"/pvl-teams/{g['slug_away']}/"}}
+        if game_page_generated(g["date"]):
+            ev["url"] = SITE + f"/pvl-games/{g['slug']}/"
+        events.append(ev)
+    schema = [{"@context": "https://schema.org", "@type": "WebSite",
+               "name": "Rgyyui", "url": SITE + "/", "inLanguage": "en-PH"}]
+    if events:
+        schema.append({"@context": "https://schema.org", "@type": "ItemList",
+                       "name": "NBA and PVL games in Philippine Time",
+                       "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": ev}
+                                           for i, ev in enumerate(events)]})
     page("/", "NBA and PVL Schedules, Scores and Standings in Philippine Time",
-         "NBA and PVL schedules, scores, results and standings in Philippine Time (UTC+8), with tip-offs, set scores and tables updated after every game day.", body)
+         "NBA and PVL schedules, scores, results and standings in Philippine Time (UTC+8), with tip-offs, set scores and tables updated after every game day.", body, schema)
 
 
 def pvl_match_table(games, show_date=False):
@@ -697,7 +712,10 @@ def pvl_match_table(games, show_date=False):
             score = '<span class="note">vs</span>'
             tag = '<span class="tag t-sched">Scheduled</span>'
         when = g["date"] if not show_date else g["date"]
-        rows.append(f"""<tr><td><a href="/pvl-games/{g['slug']}/">{away} vs {home}</a><br><span class="note">{when} &middot; {esc(PVL_CONF_LABELS.get(g['conf_id'], g['conf_name']))}</span></td><td>{score}</td><td>{tag}</td><td class="hide-sm">{esc(g['venue'] or '&mdash;')}</td></tr>""")
+        label = f"{away} vs {home}"
+        if game_page_generated(g["date"]):
+            label = f'<a href="/pvl-games/{g["slug"]}/">{label}</a>'
+        rows.append(f"""<tr><td>{label}<br><span class="note">{when} &middot; {esc(PVL_CONF_LABELS.get(g['conf_id'], g['conf_name']))}</span></td><td>{score}</td><td>{tag}</td><td class="hide-sm">{esc(g['venue'] or '&mdash;')}</td></tr>""")
     return '<div class="tw"><table><thead><tr><th>Match</th><th>Sets</th><th>Status</th><th class="hide-sm">Venue</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>"
 
 
@@ -743,16 +761,19 @@ def build_nba_season_schedule():
     blocks = []
     for d in nba_dates:
         gs = nba_by_date[d]
-        blocks.append(f'<h3><a href="/nba-schedule/{d}/">{long_date(d)}</a></h3>' + nba_day_table(gs))
+        heading = f'<a href="/nba-schedule/{d}/">{long_date(d)}</a>' if game_page_generated(d) else long_date(d)
+        blocks.append(f'<h3>{heading}</h3>' + nba_day_table(gs))
     body = head(f"NBA Schedule {D['season']} in Philippine Time", f"Full NBA {D['season']} schedule with every game date and tip-off converted to Philippine Time (UTC+8).", "/nba-schedule-philippines-time/")
     body += crumb([("Home", "/"), ("NBA", None), ("Schedule in PH time", None)])
     body += f"<h1>NBA Schedule {D['season']} in Philippine Time</h1>"
-    body += f'<p class="lede">{len(nba_dates)} game days and {len(NBA["games"])} games, grouped by Philippine date. Each date has its own page.</p>'
+    body += f'<p class="lede">{len(nba_dates)} game days and {len(NBA["games"])} games, grouped by Philippine date. Game pages are published 14 days before tip-off.</p>'
     body += "".join(blocks)
     page("/nba-schedule-philippines-time/", f"NBA Schedule {D['season']} in Philippine Time", "The full {season} NBA schedule with every game date and tip-off converted to Philippine Time (UTC+8), plus scores, results, venues and team pages.".format(season=D['season']), body[body.find("<body>"):].split('<main><div class="wrap">')[-1])
 
-    # per-date pages
+    # per-date pages (scope cut: only up to 14 days out)
     for d in nba_dates:
+        if not game_page_generated(d):
+            continue
         gs = nba_by_date[d]
         title = f"NBA Games on {long_date(d)} (PH Time)"
         bod = head(title, f"NBA games played on {d} with tip-off times in Philippine Time.", f"/nba-schedule/{d}/")
@@ -777,6 +798,8 @@ def build_nba_game_pages():
         future_by_team[tid].sort(key=lambda x: (x["date"], x["time"]))
 
     for g in NBA["games"]:
+        if not game_page_generated(g["date"]):
+            continue
         h, a = g["home"], g["away"]
         url = f"/nba-games/{a['slug']}-vs-{h['slug']}-{g['date']}/"
         title = f"{a['name']} vs {h['name']}, {long_date(g['date'])}"
@@ -861,7 +884,10 @@ def build_nba_game_pages():
         nxt.sort(key=lambda x: (x["date"], x["time"]))
         if nxt:
             n = nxt[0]
-            bod += f'<h2>Next meeting</h2><div class="card"><a href="/nba-games/{n["away"]["slug"]}-vs-{n["home"]["slug"]}-{n["date"]}/">{esc(n["away"]["name"])} vs {esc(n["home"]["name"])} &ndash; {esc(long_date(n["date"]))}</a><br><span class="note">{esc(n["time"])} PHT &middot; {esc(n["venue"] or "Venue TBD")}</span></div>'
+            nm_label = f'{esc(n["away"]["name"])} vs {esc(n["home"]["name"])} &ndash; {esc(long_date(n["date"]))}'
+            if game_page_generated(n["date"]):
+                nm_label = f'<a href="/nba-games/{n["away"]["slug"]}-vs-{n["home"]["slug"]}-{n["date"]}/">{nm_label}</a>'
+            bod += f'<h2>Next meeting</h2><div class="card">{nm_label}<br><span class="note">{esc(n["time"])} PHT &middot; {esc(n["venue"] or "Venue TBD")}</span></div>'
         # head-to-head test page, when this pair is one of the 50
         h2h_key = frozenset((a["slug"], h["slug"]))
         if h2h_key in H2H_BY_KEY:
@@ -921,9 +947,12 @@ def build_nba_h2h():
                 score, res = f"{a['score']}-{h['score']}", "Live"
             else:
                 score, res = g["time"] + " PHT", "Scheduled"
+            label = f"{esc(a['name'])} at {esc(h['name'])}"
+            if game_page_generated(g["date"]):
+                label = f'<a href="{gurl}">{label}</a>'
             rows.append(
                 f"<tr><td>{esc(g['date'])}</td>"
-                f"<td><a href=\"{gurl}\">{esc(a['name'])} at {esc(h['name'])}</a></td>"
+                f"<td>{label}</td>"
                 f"<td class='num'>{esc(score)}</td><td>{esc(res)}</td></tr>"
             )
         bod += (f"<h2>All meetings</h2><div class='tw'><table><thead><tr><th>Date</th><th>Game</th>"
@@ -1181,8 +1210,10 @@ def build_pvl():
     bod += "</div>"
     page(url, "PVL Standings", "PVL standings for the current conference and every past conference, compiled from completed matches with match points, wins and set difference.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
-    # game pages
+    # game pages (scope cut: only up to 14 days out)
     for g in PVL["games"]:
+        if not game_page_generated(g["date"]):
+            continue
         url = f"/pvl-games/{g['slug']}/"
         if g["played"]:
             title = f"{g['away_name']} vs {g['home_name']}, {long_date(g['date'])} Result"
@@ -1363,8 +1394,7 @@ def build_static():
 <li>No news, previews, predictions or rumors.</li>
 <li>No pages without real underlying data.</li>
 </ul>
-<p>We are not affiliated with the NBA, the PVL or any broadcaster.</p>
-<p>Edited by <a href="/author/miguel-santos/">Miguel Santos</a>, who compiles the schedules, scores and standings published here.</p>""".replace("{season}", D["season"])),
+<p>We are not affiliated with the NBA, the PVL or any broadcaster.</p>""".replace("{season}", D["season"])),
         "/methodology/": ("How This Site Compiles Scores and Standings", "Methodology: how NBA and PVL schedules, scores, player averages and standings are compiled, what counts and what does not, and how often the site updates.",
                     """<h1>Methodology</h1>
 <p>This page explains how the numbers on this site are produced, so a reader can check them against the official sources.</p>
@@ -1489,31 +1519,6 @@ def build_index_pages():
     page(url, "PVL Players - Profiles by Team", "PVL player profiles grouped by team: position, height, school and birthday for every player in our archive, with links to each profile page.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
 
-def build_author_page():
-    url = "/author/miguel-santos/"
-    schema = {"@context": "https://schema.org", "@type": "Person",
-              "name": "Miguel Santos", "url": SITE + url,
-              "jobTitle": "Editor, Rgyyui"}
-    bod = head("Miguel Santos - Editor, Rgyyui",
-               "Miguel Santos is the editor of Rgyyui. He compiles the NBA and PVL schedules, scores and standings published on this site.",
-               url, schema)
-    bod += crumb([("Home", "/"), ("About", "/about/"), ("Miguel Santos", None)])
-    bod += """<h1>Miguel Santos</h1>
-<p class="lede">Editor, Rgyyui</p>
-<p>Miguel Santos edits Rgyyui. He compiles the NBA and PVL schedules, scores and standings published on this site: checking each day&rsquo;s results against the official sources, keeping the standings arithmetic honest, and fixing errors readers report.</p>
-<h2>What he is responsible for</h2>
-<ul>
-<li>Daily NBA and PVL results: scores, quarter and set breakdowns, and final status.</li>
-<li>Standings: wins, losses and points counted from completed games only, in Philippine Time.</li>
-<li>Player pages: season averages aggregated from completed regular-season box scores.</li>
-<li>Corrections: every reported error is checked against the official source before it is fixed.</li>
-</ul>
-<p>Questions or corrections go through the <a href="/contact/">contact page</a>.</p>"""
-    page(url, "Miguel Santos - Editor, Rgyyui",
-         "Miguel Santos is the editor of Rgyyui. He compiles the NBA and PVL schedules, scores and standings published on this site.",
-         bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1],
-         schema)
-
 
 def build_sitemap_index():
     # html sitemap
@@ -1525,7 +1530,6 @@ def build_sitemap_index():
                  ("/pvl-results-today/", "PVL results today"), ("/pvl-standings/", "PVL standings")]),
         ("Site", [("/about/", "About this site"), ("/how-we-update/", "How we update"),
                  ("/methodology/", "Methodology"), ("/data-sources/", "Data sources"),
-                 ("/author/miguel-santos/", "Editor: Miguel Santos"),
                  ("/nba-players/", "NBA players"), ("/nba-teams/", "NBA teams"),
                  ("/pvl-players/", "PVL players"), ("/pvl-teams/", "PVL teams"),
                  ("/privacy/", "Privacy policy"), ("/contact/", "Contact")]),
@@ -1536,7 +1540,7 @@ def build_sitemap_index():
     for name, items in groups:
         bod += f"<h2>{name}</h2><ul>" + "".join(f'<li><a href="{u}">{t}</a></li>' for u, t in items) + "</ul>"
     bod += "<h2>NBA teams</h2><ul>" + "".join(f'<li><a href="/nba-teams/{t["slug"]}/">{esc(t["name"])}</a></li>' for t in NBA["teams"]) + "</ul>"
-    bod += "<h2>NBA game days</h2><ul>" + "".join(f'<li><a href="/nba-schedule/{d}/">{d}</a></li>' for d in nba_dates) + "</ul>"
+    bod += "<h2>NBA game days</h2><ul>" + "".join(f'<li><a href="/nba-schedule/{d}/">{d}</a></li>' for d in nba_dates if game_page_generated(d)) + "</ul>"
     bod += "<h2>PVL teams</h2><ul>" + "".join(f'<li><a href="/pvl-teams/{t["slug"]}/">{esc(t["name"])}</a></li>' for t in PVL["teams"]) + "</ul>"
     page(url, "Sitemap", "Index of every section on this site: NBA and PVL schedules, standings, teams and players, plus game days and the about, privacy and contact pages.", bod[bod.find("<body>"):].split('<main><div class="wrap">')[-1])
 
@@ -1597,17 +1601,12 @@ def main():
     build_pvl()
     build_index_pages()
     build_static()
-    build_author_page()
     build_sitemap_index()
     build_404()
 
     # robots
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
-
-    # llms.txt — AI-assistant guide, kept out of the sitemap (not a page)
-    with open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8") as f:
-        f.write(LLMS_TXT.replace("{season}", D["season"]))
 
     # sitemap
     seen, clean = set(), []
@@ -1616,6 +1615,10 @@ def main():
             continue
         seen.add(u)
         clean.append(u)
+    # Scope cut: the sitemap carries hubs, recent matches (+/-14 days) and
+    # player pages. Older game/date pages stay live at their URLs but are
+    # no longer submitted.
+    clean = [u for u in clean if in_sitemap(u)]
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in clean:

@@ -1,9 +1,9 @@
 {
- "total_html": 3124,
- "sitemap_urls": 3123,
+ "total_html": 2250,
+ "sitemap_urls": 1030,
  "nba_players": 350,
  "pvl_players": 317,
  "nba_games": 1268,
  "pvl_games": 823,
- "note": "Reset 2026-12-03 by the foundation pass: fresh Dec 2 finals fetched, 6 more NBA players qualified (344->350), 3 new pages (author, methodology, data-sources), footer listing links. 2 NBA games rescheduled by ESPN from Dec 4 to Dec 3 PHT (event ids 401910085, 401910088) - their Dec-4 URLs are legitimately gone; url_baseline.txt regenerated from this sitemap. build/guard.py refuses to deploy below these numbers."
+ "note": "Reset 2026-12-13 for the scope cut: fixture pages generated only up to 14 days out (765 NBA game pages + 99 date pages beyond 2026-12-27 dropped), sitemap carries hubs + matches within +/-14 days + player pages only (~1,090 expected), author page removed, llms.txt removed. total_html/sitemap_urls are floors set below the expected post-cut counts (~2,310 / ~1,090) so normal data movement does not trip the guard; player/game floors unchanged. build/guard.py refuses to deploy below these numbers."
 }
